@@ -1,0 +1,32 @@
+# Environment
+.env
+
+# SQLite WAL/SHM temp files (the .sqlite itself is committed)
+db/*.sqlite-wal
+db/*.sqlite-shm
+
+# Research run caches
+research/sources/*.html
+research/sources/*.json
+
+# Site build output
+site/dist/
+site/.astro/
+exports/dist/
+
+# Node
+node_modules/
+.pnp/
+.yarn/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/settings.json
+*.swp
