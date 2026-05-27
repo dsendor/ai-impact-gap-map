@@ -5,9 +5,8 @@
 db/*.sqlite-wal
 db/*.sqlite-shm
 
-# Research run caches
-research/sources/*.html
-research/sources/*.json
+# Research run source caches
+research-log/sources/
 
 # Site build output
 site/dist/

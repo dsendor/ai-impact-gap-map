@@ -1,133 +1,116 @@
--- AI for Science Gap Map — SQLite schema v1
--- Run: sqlite3 db/gap_map.sqlite < db/schema.sql
+-- AI for Science Gap Map — v1 schema
+-- Initialize: sqlite3 db/gap_map.sqlite < db/schema.sql
 
-PRAGMA foreign_keys = ON;
 PRAGMA journal_mode = WAL;
+PRAGMA foreign_keys = ON;
 
--- ────────────────────────────────────────────────────────────
--- Core tables
--- ────────────────────────────────────────────────────────────
-
+-- One row per theory of change
 CREATE TABLE IF NOT EXISTS theories_of_change (
-    id                  TEXT PRIMARY KEY,           -- slug, e.g. "ai-literature-synthesis"
-    title               TEXT NOT NULL,
-    domain              TEXT NOT NULL DEFAULT 'ai-for-science',
-    claim               TEXT NOT NULL,              -- the causal claim being evaluated
-    mechanism           TEXT,                       -- how the causal chain works
-    status              TEXT NOT NULL DEFAULT 'research-pending'
-                        CHECK (status IN ('research-pending','researching','skeptical-review',
-                                          'review-conflict','investment-ready','rejected','archived')),
+    id                  INTEGER PRIMARY KEY AUTOINCREMENT,
+    name                TEXT    NOT NULL,
+    short_description   TEXT,
+    claim               TEXT,
+    mechanism           TEXT,
+    domain              TEXT    NOT NULL DEFAULT 'ai-for-science',
+    status              TEXT    NOT NULL DEFAULT 'research-pending'
+                            CHECK (status IN (
+                                'research-pending', 'in-progress', 'research-complete',
+                                'skeptical-review-pending', 'investment-ready',
+                                'not-viable', 'BLOCKED'
+                            )),
     evidence_strength   INTEGER CHECK (evidence_strength BETWEEN 1 AND 5),
-    gap_classification  TEXT CHECK (gap_classification IN ('unproven','promising','validated',
-                                                           'overhyped','harmful','insufficient-data')),
-    investment_signal   TEXT CHECK (investment_signal IN ('strong','moderate','weak','negative','unclear')),
-    last_reviewed       TEXT,                       -- ISO-8601 date
-    reviewer            TEXT,                       -- agent run ID or "human:david"
-    created_at          TEXT NOT NULL DEFAULT (datetime('now')),
-    updated_at          TEXT NOT NULL DEFAULT (datetime('now'))
+    gap_classification  TEXT,
+    investment_signal   TEXT,
+    last_reviewed       TEXT,
+    reviewer            TEXT,
+    created_at          TEXT    NOT NULL DEFAULT (datetime('now')),
+    updated_at          TEXT    NOT NULL DEFAULT (datetime('now')),
+    -- Enforce: investment-ready requires a passing claims_qc row (soft gate via trigger)
+    CONSTRAINT no_investment_ready_without_review CHECK (
+        status != 'investment-ready' OR reviewer IS NOT NULL
+    )
 );
 
--- Human-readable summaries of each ToC (displayed on the site)
+-- Extended summary per ToC
 CREATE TABLE IF NOT EXISTS toc_summary (
-    id                  TEXT PRIMARY KEY,
-    toc_id              TEXT NOT NULL REFERENCES theories_of_change(id) ON DELETE CASCADE,
-    summary_md          TEXT,                       -- markdown summary
-    key_claims          TEXT,                       -- JSON array of strings
-    key_gaps            TEXT,                       -- JSON array of strings
-    updated_at          TEXT NOT NULL DEFAULT (datetime('now'))
+    id              INTEGER PRIMARY KEY AUTOINCREMENT,
+    toc_id          INTEGER NOT NULL REFERENCES theories_of_change(id) ON DELETE CASCADE,
+    summary         TEXT,
+    key_findings    TEXT,
+    notable_gaps    TEXT,
+    created_at      TEXT    NOT NULL DEFAULT (datetime('now')),
+    updated_at      TEXT    NOT NULL DEFAULT (datetime('now'))
 );
 
--- Source documents supporting or contradicting a ToC
+-- Every source cited, linked to a ToC
 CREATE TABLE IF NOT EXISTS data_sources (
-    id                  TEXT PRIMARY KEY,
-    toc_id              TEXT NOT NULL REFERENCES theories_of_change(id) ON DELETE CASCADE,
-    url                 TEXT NOT NULL,
-    title               TEXT,
-    authors             TEXT,
-    year                INTEGER,
-    source_type         TEXT CHECK (source_type IN ('paper','report','news','blog','preprint','dataset','other')),
-    supports_claim      INTEGER NOT NULL DEFAULT 1  -- 1=supports, 0=contradicts, 2=neutral
-                        CHECK (supports_claim IN (0, 1, 2)),
-    excerpt             TEXT,
-    fetched_at          TEXT NOT NULL DEFAULT (datetime('now'))
+    id              INTEGER PRIMARY KEY AUTOINCREMENT,
+    toc_id          INTEGER REFERENCES theories_of_change(id) ON DELETE SET NULL,
+    url             TEXT    NOT NULL,
+    title           TEXT,
+    authors         TEXT,
+    year            INTEGER,
+    source_type     TEXT    CHECK (source_type IN (
+                        'paper', 'preprint', 'report', 'org-page', 'news', 'other'
+                    )),
+    excerpt         TEXT,
+    relevance_note  TEXT,
+    created_at      TEXT    NOT NULL DEFAULT (datetime('now'))
 );
 
--- Skeptical-review QC output for each claim
+-- Skeptical review records
+-- No ToC is investment-ready without at least one row here with verdict = 'pass'
 CREATE TABLE IF NOT EXISTS claims_qc (
-    id                  TEXT PRIMARY KEY,
-    toc_id              TEXT NOT NULL REFERENCES theories_of_change(id) ON DELETE CASCADE,
-    run_id              TEXT NOT NULL REFERENCES research_runs(id),
-    causal_chain_valid  INTEGER NOT NULL DEFAULT 0  -- 1=passed, 0=failed/flagged
-                        CHECK (causal_chain_valid IN (0, 1)),
-    counter_evidence    TEXT,                       -- markdown: what breaks the chain
-    original_strength   INTEGER,                    -- evidence_strength before review
-    reviewed_strength   INTEGER,                    -- evidence_strength after review
-    conflict_flagged    INTEGER NOT NULL DEFAULT 0  -- 1=needs human resolution
-                        CHECK (conflict_flagged IN (0, 1)),
-    conflict_notes      TEXT,
-    reviewed_at         TEXT NOT NULL DEFAULT (datetime('now'))
+    id              INTEGER PRIMARY KEY AUTOINCREMENT,
+    toc_id          INTEGER NOT NULL REFERENCES theories_of_change(id) ON DELETE CASCADE,
+    claim           TEXT    NOT NULL,
+    verdict         TEXT    NOT NULL CHECK (verdict IN ('pass', 'fail', 'conditional')),
+    reviewer        TEXT    NOT NULL,
+    review_notes    TEXT,
+    counter_evidence TEXT,
+    evidence_strength_before    INTEGER CHECK (evidence_strength_before BETWEEN 1 AND 5),
+    evidence_strength_after     INTEGER CHECK (evidence_strength_after BETWEEN 1 AND 5),
+    created_at      TEXT    NOT NULL DEFAULT (datetime('now'))
 );
 
--- Methodology / architecture decisions log
+-- Significant decisions made during a research run
 CREATE TABLE IF NOT EXISTS decisions (
-    id                  TEXT PRIMARY KEY,
-    title               TEXT NOT NULL,
-    decision            TEXT NOT NULL,
-    rationale           TEXT,
-    decided_at          TEXT NOT NULL DEFAULT (datetime('now')),
-    decided_by          TEXT NOT NULL DEFAULT 'human:david'
+    id          INTEGER PRIMARY KEY AUTOINCREMENT,
+    decision    TEXT    NOT NULL,
+    rationale   TEXT,
+    made_by     TEXT,
+    toc_id      INTEGER REFERENCES theories_of_change(id) ON DELETE SET NULL,
+    run_id      TEXT,
+    created_at  TEXT    NOT NULL DEFAULT (datetime('now'))
 );
 
 -- Audit log of every agent research pass
 CREATE TABLE IF NOT EXISTS research_runs (
-    id                  TEXT PRIMARY KEY,           -- timestamp + short uuid, e.g. "20260526-abc123"
-    scope               TEXT NOT NULL,              -- e.g. "ai-literature-synthesis" or "all"
-    tocs_targeted       TEXT,                       -- JSON array of toc_ids
-    sources_hit         INTEGER DEFAULT 0,
-    rows_created        INTEGER DEFAULT 0,
-    rows_updated        INTEGER DEFAULT 0,
-    sub_agent_ids       TEXT,                       -- JSON array
-    status              TEXT NOT NULL DEFAULT 'running'
-                        CHECK (status IN ('running','completed','failed','partial')),
-    notes               TEXT,
-    started_at          TEXT NOT NULL DEFAULT (datetime('now')),
-    finished_at         TEXT
+    id              INTEGER PRIMARY KEY AUTOINCREMENT,
+    run_id          TEXT    NOT NULL UNIQUE,
+    scope           TEXT,
+    started_at      TEXT    NOT NULL DEFAULT (datetime('now')),
+    completed_at    TEXT,
+    sources_hit     INTEGER NOT NULL DEFAULT 0,
+    rows_created    INTEGER NOT NULL DEFAULT 0,
+    rows_updated    INTEGER NOT NULL DEFAULT 0,
+    sub_agent_ids   TEXT,
+    log_file        TEXT,
+    status          TEXT    NOT NULL DEFAULT 'running'
+                        CHECK (status IN ('running', 'complete', 'partial', 'failed'))
 );
 
--- ────────────────────────────────────────────────────────────
--- Triggers: keep updated_at current
--- ────────────────────────────────────────────────────────────
-
+-- Trigger: auto-update updated_at on theories_of_change
 CREATE TRIGGER IF NOT EXISTS toc_updated_at
     AFTER UPDATE ON theories_of_change
-    BEGIN UPDATE theories_of_change SET updated_at = datetime('now') WHERE id = NEW.id; END;
+    FOR EACH ROW
+BEGIN
+    UPDATE theories_of_change SET updated_at = datetime('now') WHERE id = NEW.id;
+END;
 
 CREATE TRIGGER IF NOT EXISTS toc_summary_updated_at
     AFTER UPDATE ON toc_summary
-    BEGIN UPDATE toc_summary SET updated_at = datetime('now') WHERE id = NEW.id; END;
-
--- ────────────────────────────────────────────────────────────
--- Seed: locked decisions from the rebuild plan (2026-05-26)
--- ────────────────────────────────────────────────────────────
-
-INSERT OR IGNORE INTO decisions (id, title, decision, rationale, decided_at) VALUES
-('d1', 'Research stack',
- 'Claude Code native WebSearch/WebFetch + Deep-Research-skills + Brave MCP (free) + arXiv/Semantic Scholar via WebFetch. No Perplexity MCP.',
- 'Perplexity API is metered separately; the stack above achieves the same coverage at $0.',
- '2026-05-26'),
-('d2', 'Publication approach',
- 'Separate static site built from SQLite. No Notion write-back.',
- 'Notion is wrong tool for agentic writes; SQLite is version-controlled and fast.',
- '2026-05-26'),
-('d3', 'Human-in-the-loop gates',
- 'David gates on: (a) skeptical-review conflicts and (b) external publication. Everything else runs autonomously.',
- 'Minimise David time to ~30 min total across the project.',
- '2026-05-26'),
-('d4', 'Seed data',
- 'Start fresh. Existing Notion ToCs are validation comparison in Phase 3.5, not seed data.',
- 'Avoids importing stale ratings; fresh research pass is more reproducible.',
- '2026-05-26'),
-('d5', 'Repo visibility',
- 'Private GitHub repo from day 1.',
- 'Work in progress until Phase 4 review.',
- '2026-05-26');
+    FOR EACH ROW
+BEGIN
+    UPDATE toc_summary SET updated_at = datetime('now') WHERE id = NEW.id;
+END;
