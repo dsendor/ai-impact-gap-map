@@ -1,14 +1,14 @@
-# Research Protocol for Theories of Change
+# Initial Research Protocol for Theories of Change
 
-*Source: Initial Research Protocol for Theories of Change (Notion). Do not rewrite — reference.*
+*Ported from the Notion ground-truth page "Initial Research Protocol for Theories of Change". This is the Phase 2 (research and evidence gathering) protocol. Phase 3 (skeptical review) is a separate process run by an independent sub-agent using `skeptical-review.md`.*
 
-This is Phase 2 (research and evidence gathering). Phase 3 (skeptical review) is a separate process run by an independent sub-agent using `methodology/skeptical-review.md`.
+A repeatable process for conducting deep research on a Theory of Change and producing a fully populated ToC entry in the gap map (the `theories_of_change` summary row plus one `claims` row per step in `db/gap_map.sqlite`).
 
 ---
 
 ## Purpose
 
-Given a Theory of Change hypothesis, this protocol produces:
+Given a ToC hypothesis (a causal chain claiming AI will produce a benefit or harm), this protocol produces:
 
 1. A fully defined causal chain (3–6 steps)
 2. Per-step evidence assessment with cited sources
@@ -19,218 +19,176 @@ Given a Theory of Change hypothesis, this protocol produces:
 7. Key confounders (step-level and chain-negating)
 8. An investable insight and recommended action
 9. A summary chain table
-10. Rows written to `db/gap_map.sqlite`
+10. Individual claim rows for each step in the chain
+
+The initial research should be thorough and honest. The explicit adversarial posture is reserved for Phase 3.
 
 ---
 
 ## Inputs
 
-Before starting a ToC research pass, confirm:
+Before starting, you need:
 
-- **ToC hypothesis** — short description of the causal chain (e.g., "AI-assisted literature synthesis → faster research cycles")
-- **Domain** — for this project: `ai-for-science`
+- **ToC hypothesis** — a short description of the causal chain (e.g., "AI Tutoring → Personalized Learning → Better Outcomes")
+- **Domain** — which domain this falls under (see the canonical domain list in `db/schema.sql`)
 - **Type** — Benefit, Harm, or Mitigation
-- **Geographic scope** — default: global
-- **Seed context** — initial notes, key questions, known data points
+- **Geographic scope** — Global or other
+- **Any seed context** — initial notes, key questions, or known data points
 
 ---
 
-## Step-by-Step Process
+## Step-by-step process
 
 ### Step 1: Define the causal chain
 
-Break the ToC into 3–6 discrete causal steps. Each step must be:
-
-- A **testable claim** (not a vague aspiration)
-- **Causally connected** to the next step (if Step N fails, Step N+1 cannot happen)
-- **Specific enough to evaluate** with evidence
+Break the ToC into 3–6 discrete causal steps. Each step should be a **testable claim** (not a vague aspiration), **causally connected** to the next step (if step N fails, step N+1 cannot happen), and **specific enough to evaluate** with evidence.
 
 Guidelines:
-- Start with the AI capability (what the technology does)
-- End with the societal outcome (what changes for people)
-- For Benefit chains: end with a measurable positive outcome
-- For Harm chains: end with a measurable negative outcome
-- For Mitigation chains: end with a reduction of a specific harm
+- Start with the AI capability (what the technology does) and end with the societal outcome (what changes for people).
+- Each intermediate step should represent a meaningful causal link, not a restatement.
+- Benefit chains end with a measurable positive outcome; harm chains with a measurable negative outcome; mitigation chains with a reduction of a specific harm.
 
-**Quality check:** Read the chain backwards. Does each step *require* the previous step?
-
----
+**Quality check:** Read the chain backwards. Does each step *require* the previous step? If step 3 could happen without step 2, the chain is poorly constructed.
 
 ### Step 2: Research evidence for each step
 
-For each step, search for:
-- Academic studies (peer-reviewed, preprints via arXiv, Semantic Scholar)
-- Government/institutional reports (WHO, OECD, NSF, NIH, etc.)
-- Industry data (market reports, company disclosures)
-- Investigative journalism (for emerging or under-studied areas)
-- Existing meta-analyses or systematic reviews (strongest evidence)
+For each step, conduct deep research across academic studies (peer-reviewed and preprints), government/institutional reports, industry data, investigative journalism, and existing meta-analyses or systematic reviews (strongest evidence).
 
-Use `WebSearch` for broad lookups, `WebFetch` for specific papers and pages. Brave Search MCP (`.mcp.json`) is available as a backstop.
+For each piece of evidence, record: source name and URL, key finding (one sentence), study type (RCT, observational, case study, expert opinion, etc.), sample size and population, date published, and limitations or caveats. Store these as `data_sources` rows linked to the claim.
 
-For each piece of evidence, record:
-- Source name and URL
-- Key finding (one sentence)
-- Study type (RCT, observational, case study, expert opinion, etc.)
-- Sample size and population
-- Date published
-- Limitations or caveats
-
-**Rules:**
-- Prioritize evidence that tests the *causal link* between steps, not just evidence that each step exists independently
-- Look for evidence *against* the claim, not just in favor
-- Note the comparison group: compared to nothing, the status quo, or the best alternative?
-
----
+Important rules:
+- Prioritize evidence that tests the *causal link* between steps, not just evidence that each step exists independently.
+- Look for evidence *against* the claim, not just in favor.
+- Note the comparison group: is this compared to nothing, to the status quo, or to the best alternative?
 
 ### Step 3: Rate evidence strength per step
 
-Use the `evidence_strength` field (1–5 scale) per `methodology/scoring-rubric.md`:
+Assign one of the four named Evidence Levels — **Strong, Moderate, Speculative, None** — defined in `scoring-rubric.md`. There is no numeric scale.
 
-| Rating | Label |
-|---|---|
-| 5 | Strong — replicated, regulatory-grade, or large-scale empirical |
-| 4 | Moderate — single well-designed study or expert consensus with data |
-| 3 | Speculative — expert opinion, theory, anecdote, vendor claims |
-| 2 | Weak — preliminary signals only |
-| 1 | None — no evidence specific to this claim exists |
-
-**Common pitfalls:**
-- Don't rate Strong just because the technology works. The question is whether the *causal link* to the next step is supported.
-- Vendor-sponsored research flags for conflict of interest in evidence level.
-- "Widely believed" is not evidence.
-
----
+Common pitfalls:
+- Do not rate a step Strong just because the technology works. The question is whether the *causal link to the next step* is supported.
+- Vendor-sponsored research counts toward Investment Level but should be flagged for conflict of interest when assessing Evidence Level.
+- "Widely believed" is not evidence. If everyone assumes it but no one has tested it, the level is Speculative or None.
 
 ### Step 4: Assess investment level per step
 
-Count ALL capital sources: private industry R&D, VC/startup funding, federal/government programs, philanthropy, international bodies.
+Assign one of the Investment Levels — **Heavy, Moderate, Light, Minimal/None, Unknown** — defined in `scoring-rubric.md`.
 
-Use `Heavy / Moderate / Light / Minimal-None` per `methodology/scoring-rubric.md`. Record capital sources in parenthetical format: `Heavy ($X industry R&D + $Y AI VC)`.
+**Count ALL capital sources.** For each step, explicitly identify private industry R&D, VC/startup funding, federal/government programs, philanthropy, and international bodies. If a rating reflects only one category (e.g., AI-native VC), it is probably wrong. In domains like pharma or energy, incumbent industry R&D is often the dominant capital flow.
 
----
+Record capital sources in parenthetical form in `investment_notes`: `Heavy ($X industry R&D + $Y AI VC)` or `Light (AI-native VC only; industry R&D not counted)`.
 
 ### Step 5: Classify gap type
 
-For each step and the overall chain, assign `gap_classification` per `methodology/scoring-rubric.md`:
+For each step, and for the chain overall, assign a **Gap Type** from the canonical eight-option set defined in `scoring-rubric.md`: Needs Evidence, Needs Capital, Needs Time, Needs Evidence + Time, Needs Evidence + Capital, Needs Capital + Time, Needs Evidence + Capital + Time, Not a Gap.
 
-- **Needs Evidence** — commission research
-- **Needs Capital** — fund deployment
-- **Needs Evidence + Capital** — fund pilots with built-in measurement
-- **Needs Evidence + Time** — start measurement infrastructure now
-- **Harm Unmeasured** — mandate monitoring
-- **No Gap** — monitor, no action needed
-
-The primary gap type for the chain is determined by the weakest link.
-
----
+Set the `gap` boolean to 1 for any step that is a genuine evidence or implementation gap. The **primary gap type** for the chain is determined by the weakest link — the step with the most critical gap.
 
 ### Step 6: Identify key confounders
 
 List confounders at two levels:
 
-**Step-level confounders:** Variables that could weaken a specific step's causal link.
+- **Step-level confounders** — variables that could weaken a specific step's causal link.
+- **Chain-negating confounders** — variables that could invalidate the entire chain. These are the most important. Look specifically for:
+  - Does the technology itself create a countervailing problem? (e.g., AI energy demand vs. AI grid savings)
+  - Does the chain assume institutional/regulatory conditions that do not exist?
+  - Does the chain assume the target population will behave as modeled?
+  - Is there a competing ToC in this map (benefit vs. harm) that directly conflicts?
 
-**Chain-negating confounders:** Variables that could invalidate the entire chain. Look specifically for:
-- Does the technology itself create a countervailing problem?
-- Does the chain assume institutional/regulatory conditions that don't exist?
-- Does the chain assume the target population will behave as modeled?
-- Is there a competing ToC in the same map (benefit vs. harm) that directly conflicts?
-
-For each confounder, note: which step(s) it affects, the mechanism (how it breaks the chain), and whether it's controlled for in existing evidence.
-
----
+For each confounder, note which step(s) it affects, the mechanism (how it breaks the chain), and whether it is controlled for in existing evidence.
 
 ### Step 7: Write the chain narrative
 
-Write 3–5 sentences that:
-- State the chain's core claim
-- Identify where evidence is strongest
-- Identify where the chain weakens or breaks
-- Note the key tension or insight
+Write a 3–5 sentence narrative that states the chain's core claim, identifies where evidence is strongest, identifies where the chain weakens or breaks, and notes the key tension or insight.
 
-**Example:**
-> This chain claims AI-assisted literature synthesis can reduce the time for researchers to identify relevant prior work from weeks to hours, potentially accelerating research cycles across all science domains. Evidence is strongest at the capability level: large language models demonstrate strong performance on scientific question-answering benchmarks. The chain weakens at Steps 3–4: there is no longitudinal evidence that synthesis tool adoption measurably accelerates publication rates or discovery, and most evidence concentrates on accuracy benchmarks rather than downstream research productivity.
+> Example (AI Tutoring): This chain claims AI tutoring can democratize personalized instruction for ~1.6B students, addressing Bloom's 2-sigma problem at near-zero marginal cost. Evidence is strongest at the endpoints: AI tutors deliver measurable learning gains (0.2–0.6 SD in meta-analyses) and education quality reliably predicts life outcomes. The chain weakens in the middle: no longitudinal evidence that gains persist or transfer, and most evidence is concentrated in math/reading for K–12.
 
----
+### Step 8: Define the impact estimate
 
-### Step 8: Define impact estimate
+Quantify the potential impact: the **population affected** (be specific — name the population), the **Impact Scale** (Transformational / Large / Moderate / Small), a **key statistic** that sizes the opportunity or threat, and the **market/investment context**.
 
-Quantify the potential impact:
-- **Population affected** — how many researchers, patients, or others could this benefit/harm?
-- **Impact scale** — Transformational / Large / Moderate / Small per rubric
-- **Key statistic** — one anchor number that sizes the opportunity or threat
-- **Market/investment context** — how much is flowing into this space?
+> Example: ~1.6B students in primary/secondary education globally. Bloom's 2-sigma problem (1984) showed 1-on-1 tutoring produces a 2 SD improvement; AI could democratize this at near-zero marginal cost. Market projected at $6B+ by 2030, but societal value is orders of magnitude larger.
 
----
+### Step 9: Define the investable insight and investment case
 
-### Step 9: Define investable insight
-
-The investable insight answers: **"If a funder wanted to act on this ToC, what specifically should they do?"**
+The **investable insight** answers: if a funder wanted to act on this ToC, what specifically should they do?
 
 Rules:
-- Be specific. "Fund more research" is not an investable insight.
+- Be specific. "Fund more research" is not an investable insight. "Fund longitudinal tracking infrastructure embedded in existing platforms with millions of users" is.
 - Map the action to the specific gap type and the specific step where the chain breaks.
-- Check feasibility: is this action actually possible given the domain's regulatory structure?
-- If the real blockers are policy or infrastructure, say so — don't default to "fund a study."
+- Check feasibility given the domain's regulatory and institutional structure.
 - Estimate a dollar range if possible.
 
----
+The **investment case** is a 2–3 sentence version a non-expert could understand — the elevator pitch for the ToC.
 
 ### Step 10: Build the summary chain table
 
-Create a 7-column table for the research log:
+Create a table with these seven columns:
 
 | Step | What it claims | Evidence Level | Value if we stop here | Investment Level | Key Bottleneck | AI changes this? |
 |---|---|---|---|---|---|---|
-| 1 | ... | Strong/Moderate/Speculative/None | **Impact level** for beneficiary pop | Heavy/Moderate/Light/Minimal (sources) | Primary barrier | ✅ Yes / ⚠️ Partially / ❓ Unknown / ❌ No |
 
-Highlight the bottleneck row (weakest link). After the table, add a structural insight: the single most important finding from this chain.
+- **Value if we stop here** — bold the impact level and name the beneficiary population.
+- **Investment Level** — with a parenthetical noting key funders or dollar amounts.
+- **Key Bottleneck** — the primary barrier blocking this step.
+- **AI changes this?** — Yes / Partially / Unknown / No, with a short explanation. This distinguishes steps where AI is the solution from steps where AI is irrelevant to the actual bottleneck.
 
----
+Highlight the bottleneck row (the weakest link). After the table, add a one-to-three-sentence structural insight: the single most important finding.
 
-### Step 11: Write rows to the database
+### Step 11: Create the investment opportunity summary
 
-Write results to `db/gap_map.sqlite`:
+Capture a short investment-opportunity framing for the ToC: a one-sentence statement of the gap, the specific dollar range and what it funds, why it is not already being done, and the investment type (philanthropy / government / private sector / mix).
 
-```sql
--- Main ToC row
-INSERT INTO theories_of_change (
-    name, short_description, claim, mechanism, domain, status,
-    evidence_strength, gap_classification, investment_signal,
-    last_reviewed, reviewer
-) VALUES (?, ?, ?, ?, 'ai-for-science', 'skeptical-review-pending', ?, ?, ?, datetime('now'), ?);
+### Step 12: Write the claim rows
 
--- Sources
-INSERT INTO data_sources (toc_id, url, title, authors, year, source_type, excerpt, relevance_note)
-VALUES (?, ?, ?, ?, ?, ?, ?, ?);
+For each step in the chain, write a row to the `claims` table in `db/gap_map.sqlite` with: `causal_claim`, `theory_of_change`, `step`, `domain`, `type`, `evidence_level`, `gap`, `gap_type`, `impact_scale`, `impact_estimate`, `time_horizon`, `key_evidence`, `source`, `notes`, `value_if_we_stop_here`, `investment_level`, `investment_notes`, and the `toc_id` linking back to the summary row. Attach `data_sources` rows for every cited source (URLs required). The Diagnostics chain in `causal-dag-template.md` is the worked reference for the level of depth expected.
 
--- Summary
-INSERT INTO toc_summary (toc_id, summary, key_findings, notable_gaps)
-VALUES (?, ?, ?, ?);
+### Step 13: Populate the ToC summary row
 
--- Log decision
-INSERT INTO decisions (decision, rationale, made_by, toc_id, run_id)
-VALUES (?, ?, ?, ?, ?);
-```
-
-**Status after initial research:** Set `status = 'skeptical-review-pending'`. Do NOT set `investment-ready` — that requires a passing `claims_qc` row from the skeptical review.
+Write or update the `theories_of_change` row with: `theory_of_change` (name), `domain`, `type`, `impact_scale`, `impact_estimate`, `weakest_evidence_level` (the weakest link across all steps), `investment_level` (weakest link across all steps), `primary_gap_type`, `chain_narrative`, `investable_insight`, `investment_case`, `key_confounders`, `num_steps`, `num_gaps`, and `time_horizon`. Set `status` to `research-complete` (it cannot become `investment-ready` until Phase 3 produces a passing `claims_qc` row).
 
 ---
 
-## Output Checklist
+## Output checklist
 
-Before handing off to skeptical review:
+Before marking a ToC research-complete:
 
 - [ ] Causal chain defined (3–6 steps, each testable)
-- [ ] Evidence researched and cited for every step (URLs required)
-- [ ] Evidence Strength rated per step
+- [ ] Evidence researched and cited for every step (with URLs)
+- [ ] Evidence Level rated per step (named values only)
 - [ ] Investment Level rated per step with capital sources
-- [ ] Gap Type classified per step and overall
+- [ ] Gap Type classified per step and overall (canonical eight-option set)
 - [ ] Key confounders listed (step-level and chain-negating)
 - [ ] Chain narrative written (3–5 sentences)
 - [ ] Impact estimate quantified with population and scale
 - [ ] Investable insight defined (specific, actionable, feasible)
 - [ ] Summary chain table created (7 columns, bottleneck highlighted)
-- [ ] Rows written to `db/gap_map.sqlite` (status = `skeptical-review-pending`)
-- [ ] All sources have URLs in `data_sources` table
-- [ ] Entry in `research_runs` updated with rows_created count
+- [ ] Claim rows written to the `claims` table
+- [ ] ToC summary row populated, `status = research-complete`
+- [ ] All sources have URLs
+
+---
+
+## What this protocol does NOT cover
+
+The following are handled by `skeptical-review.md` (Phase 3, run by an independent sub-agent):
+
+- Pre-mortem analysis
+- Adversarial challenge of evidence ratings
+- Confounder completeness check
+- Investable insight stress test
+- Adjacent investment reality check
+- Investment level verification (Checks 4a / 4b)
+- Feasibility of the end state
+- Causal DAG construction (see `causal-dag-template.md`)
+- The "What's Broken" and "What's Salvageable" sections
+
+---
+
+## Reference files
+
+- Scoring definitions: `scoring-rubric.md`
+- Skeptical review (Phase 3): `skeptical-review.md`
+- Causal DAG construction: `causal-dag-template.md`
+- Worked example (gold standard): the Diagnostics chain in `causal-dag-template.md`
+- Schema and canonical option sets: `db/schema.sql`

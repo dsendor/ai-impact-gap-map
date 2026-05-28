@@ -29,19 +29,22 @@ ai-science-gap-map/
 
 ## Database schema (v1)
 
-Six tables:
+Six tables — a two-layer model (mirroring the live Notion databases) plus supporting tables:
 
 | Table | Purpose |
 |---|---|
-| `theories_of_change` | One row per ToC; carries status, evidence_strength (1–5), gap_classification, investment_signal |
-| `toc_summary` | Extended summary and key findings per ToC |
-| `data_sources` | Every source cited, linked to a ToC by toc_id |
-| `claims_qc` | Skeptical review records; a ToC cannot be `investment-ready` without a passing row here |
+| `theories_of_change` | ToC summary layer — one row per causal chain. Carries status, impact_scale, weakest_evidence_level, primary_gap_type, investment_level, chain_narrative, investable_insight |
+| `claims` | Causal-claim layer — one row per chain step. Carries the 14 Methodology fields (causal_claim, evidence_level, gap, gap_type, …) plus value_if_we_stop_here, investment_level, investment_notes, last_reviewed, reviewer |
+| `data_sources` | Every source cited, linked to a ToC and (optionally) a specific claim |
+| `claims_qc` | Skeptical review records; a ToC cannot be `investment-ready` without a passing row here (enforced by a trigger) |
 | `decisions` | Significant research decisions made during a run |
 | `research_runs` | Audit log of every agent pass: scope, sub-agent IDs, rows created/updated |
 
-Initialize or re-initialize:
+Scoring uses **named values only — no numeric scale.** Evidence Level is Strong / Moderate / Speculative / None. Gap Type is the canonical eight-option set (see `methodology/scoring-rubric.md`). The schema's column names and option sets derive from the live "AI Impact: Theories of Change" Notion database plus the Methodology & Scoring Guide — those pages are the source of truth, not any fixture file.
+
+Initialize or re-initialize (destructive — the schema uses `CREATE TABLE IF NOT EXISTS`, so rebuild from a clean file to pick up structural changes):
 ```bash
+rm -f db/gap_map.sqlite db/gap_map.sqlite-wal db/gap_map.sqlite-shm
 sqlite3 db/gap_map.sqlite < db/schema.sql
 ```
 

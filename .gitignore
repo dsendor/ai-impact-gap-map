@@ -8,6 +8,10 @@ db/*.sqlite-shm
 # Research run source caches
 research-log/sources/
 
+# Reference rows are managed out-of-band, not tracked in the repo
+evaluation/reference-rows.json
+evaluation/runs/
+
 # Site build output
 site/dist/
 site/.astro/
