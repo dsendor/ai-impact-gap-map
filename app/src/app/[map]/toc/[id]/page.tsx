@@ -82,11 +82,25 @@ export default async function TocPage({
         </Card>
       )}
 
-      <section>
-        <h2 className="mb-3 text-lg font-semibold">Causal DAG</h2>
-        <DagExplorer claims={theory.claims} weakestStep={result.weakestStep} />
-      </section>
+      {theory.provenance.modelUsed === 'human-baseline' && (
+        <section className="rounded-xl border border-[#c9a227]/40 bg-[#c9a227]/10 p-4 text-sm">
+          <span className="font-semibold text-[#e0c460]">Human-reviewed baseline.</span> This
+          theory of change was imported from the existing human-reviewed map as a baseline — the
+          summary ratings are David&apos;s, not fresh research from this run. The per-claim evidence
+          layer, causal DAG, and an independent skeptical review are the divergence work pending
+          research capacity. The figures below are a baseline estimate derived from the chain&apos;s
+          weakest evidence level only.
+        </section>
+      )}
 
+      {steps.length > 0 && (
+        <section>
+          <h2 className="mb-3 text-lg font-semibold">Causal DAG</h2>
+          <DagExplorer claims={theory.claims} weakestStep={result.weakestStep} />
+        </section>
+      )}
+
+      {steps.length > 0 && (
       <section>
         <h2 className="mb-3 text-lg font-semibold">Chain summary</h2>
         <div className="overflow-x-auto rounded-xl border border-border panel-scroll">
@@ -131,6 +145,7 @@ export default async function TocPage({
           </p>
         )}
       </section>
+      )}
 
       {/* Skeptical review — the gate is part of the product */}
       <section>

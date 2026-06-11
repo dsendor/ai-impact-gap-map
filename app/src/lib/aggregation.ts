@@ -175,7 +175,38 @@ export function aggregateChain(
     .sort((a, b) => (a.step ?? 0) - (b.step ?? 0));
 
   // Tier-1 standalone (no steps): treat the single claim as a one-step chain.
-  const effective = steps.length > 0 ? steps : theory.claims;
+  // Summary-only baseline ToCs (imported, no claim layer): synthesize a single
+  // pseudo-step from the chain's weakest evidence level so the map renders an
+  // honest baseline estimate rather than zero — flagged in the UI as baseline.
+  let effective = steps.length > 0 ? steps : theory.claims;
+  if (effective.length === 0 && theory.weakestEvidenceLevel) {
+    effective = [
+      {
+        id: -theory.id,
+        step: 1,
+        name: `${theory.name} (baseline, weakest-link only)`,
+        evidenceLevel: theory.weakestEvidenceLevel,
+        investmentLevel: theory.investmentLevel,
+        impactScale: theory.impactScale,
+        valueIfWeStopHere: null,
+        whoBenefits: null,
+        gapType: theory.primaryGapType,
+        isGap: (theory.numberOfGaps ?? 0) > 0,
+        timeHorizon: theory.timeHorizon,
+        keyEvidence: null,
+        investmentNotes: null,
+        keyBottleneck: null,
+        aiChangesThis: null,
+        evidenceGeography: null,
+        transferabilityDiscount: null,
+        source: null,
+        notes: null,
+        refusalFlag: false,
+        modelUsed: theory.provenance.modelUsed,
+        sources: [],
+      },
+    ];
+  }
   if (effective.length === 0) {
     return {
       pLow: 0, pCentral: 0, pHigh: 0, eiLow: 0, eiCentral: 0, eiHigh: 0,

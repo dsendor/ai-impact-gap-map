@@ -80,6 +80,17 @@ export default async function MapPage({ params }: { params: Promise<{ map: strin
         <p className="mt-2 max-w-3xl text-muted">{mapMeta.description}</p>
       </header>
 
+      {items.every((c) => c.theory.provenance.modelUsed === 'human-baseline') && items.length > 0 && (
+        <div className="rounded-xl border border-[#c9a227]/40 bg-[#c9a227]/10 p-4 text-sm">
+          <span className="font-semibold text-[#e0c460]">Human-reviewed baseline.</span> These{' '}
+          {items.length}{' '}theories of change were imported from David&apos;s existing human-reviewed
+          map as a baseline — summary ratings only, not re-researched in this run. Chain-success and
+          expected-impact figures are baseline estimates from each chain&apos;s weakest evidence
+          level. Refreshing the per-claim layer and producing the divergence diff against these rows
+          is the next research pass.
+        </div>
+      )}
+
       <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         <StatCard label="Theories of change" value={summary.tocCount}
           sub={`${summary.benefitCount} benefit · ${summary.harmCount} harm · ${summary.mitigationCount} mitigation`} />
