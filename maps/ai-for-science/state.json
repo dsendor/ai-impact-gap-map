@@ -1,0 +1,8 @@
+{
+  "map": "ai-for-science",
+  "phase": "phase-1-methodology",
+  "status": "in-progress",
+  "tocs": {},
+  "notes": "State machine: phase-0-scaffold \u2192 phase-1-methodology \u2192 research \u2192 review \u2192 aggregate \u2192 shipped. Each ToC: pending \u2192 screened \u2192 researching \u2192 researched \u2192 reviewing \u2192 reviewed \u2192 aggregated | BLOCKED | EXCLUDED-RISK.",
+  "updated_at": "2026-06-11T00:54:15.491786+00:00"
+}

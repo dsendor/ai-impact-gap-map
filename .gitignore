@@ -33,3 +33,5 @@ __pycache__/
 # Editor
 .vscode/settings.json
 *.swp
+.vercel
+.playwright-mcp/

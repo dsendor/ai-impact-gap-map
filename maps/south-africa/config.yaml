@@ -1,0 +1,42 @@
+# Map instance: South Africa (priority 2 — tests "any country, any funder")
+id: south-africa
+name: South Africa
+priority: 2
+geography: South Africa
+domain_scope:
+  - Healthcare
+  - Agriculture/Water
+  - Climate/Energy
+  - Education
+  - Government/Public Services
+  - Labor/Employment
+  - Conservation/Environment
+description: >
+  Geography-scoped map. Tests whether the framework generalizes to a single
+  country's funding context. Evidence scarcity is expected and is itself a
+  finding; methodology/transferability.md governs when evidence from other
+  countries counts and at what discount.
+
+# Candidate ToC seeds from the v3 plan Phase 3 list.
+seeds:
+  - AI TB/HIV Diagnostics in Public Clinics → Earlier Treatment → Reduced Mortality
+  - AI Agricultural Advisory → Smallholder Yields → Food Security
+  - AI Grid Management → Reduced Load-Shedding Impact → Economic Stability
+  - AI Low-Resource-Language Tutoring → Learning Outcomes → Reduced Inequality
+  - AI Government Service Delivery → Reduced Queues & Leakage → Citizen Trust
+  - AI Labor Displacement (Mining, Call Centers, Financial Services) → Job Losses → Deepened Unemployment  # Harm
+  - AI Conservation Monitoring → Anti-Poaching Effectiveness → Biodiversity Preservation
+  - AI Reskilling Programs → Absorbed Displacement → Protected Livelihoods  # Mitigation
+
+preferred_sources:
+  - South Africa National AI Policy / Dept. of Communications & Digital Technologies
+  - Stats SA
+  - HSRC (Human Sciences Research Council)
+  - CSIR
+  - World Bank / African Development Bank
+  - SAMRC (SA Medical Research Council), NICD
+  - University research (Wits, UCT, Stellenbosch)
+
+exclusions: methodology/exclusions.md
+transferability: methodology/transferability.md   # the load-bearing doc for this map
+weights_preset: sa-local-priorities

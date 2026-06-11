@@ -1,94 +1,124 @@
-# AI for Science Gap Map
+# Gap Map Platform
 
 ## What this project is
 
-A queryable gap map for AI-for-Science theories of change (ToCs). Claude Code does the research and populates the SQLite database. Goal: identify where AI applications in science are genuinely high-leverage and under-invested.
+A multi-map, interactive web platform for AI theories of change (ToCs). Claude Code
+does the research, populates the SQLite database, aggregates evidence and investment
+into trajectory metrics, and presents everything through funder-grade dashboards.
+Goal: identify where AI applications are genuinely high-leverage and under-invested.
 
-**Scope:** AI for Science only (v1). Other domains (health, climate, education, labor) come after the methodology is proven end-to-end.
+**Three map instances, strict priority order:**
+1. **AI for Science** (deep — the proving wedge)
+2. **South Africa** (geography-scoped — tests "any country, any funder")
+3. **AI for Good Global** (refresh of ~42 human-reviewed ToCs — capacity permitting)
+
+The repo name (`ai-science-gap-map`) is historical; it hosts all three maps.
+
+## Architecture: boring substrate, ambitious surface
+
+- **Engine (boring):** SQLite system of record, markdown methodology, `Task`
+  sub-agents, plain Node scripts in `engine/`. No orchestration frameworks. If
+  orchestration code appears in this repo, that is a smell — flag it and delete it.
+- **Product (ambitious):** Next.js + TypeScript app in `app/`, deployed to Vercel
+  **preview only**. Data flows SQLite → `engine/export.mjs` → `app/src/data/gapmap.json`
+  → typed data layer (`app/src/lib/`). The app never reads SQLite at runtime and
+  never depends on a live backend to render.
 
 ## Repo layout
 
 ```
-ai-science-gap-map/
-  CLAUDE.md                        # You are here
-  methodology/                     # Research protocol as plain markdown (populated in Phase 1)
-    research-protocol.md
-    skeptical-review.md
-    scoring-rubric.md
-    causal-dag-template.md
-  theories_of_change.md            # Candidate ToCs for the next batch (populated in Phase 2)
-  db/
-    schema.sql                     # DDL
-    gap_map.sqlite                 # Working database (committed; WAL/SHM gitignored)
-    migrations/
-  research-log/                    # One .md file per run; research-log/sources/ is gitignored
-  validation/                      # Phase 3.5 comparison data (notion-export.json goes here)
-  exports/                         # Phase 4 site builder
-  site/                            # Phase 4 static site (Astro)
+CLAUDE.md                  # You are here
+methodology/               # Ported protocol docs + exclusions.md + transferability.md
+maps/<id>/config.yaml      # Map-instance configs (scope, seeds, sources)
+maps/<id>/state.json       # Resumable run state per map
+engine/                    # export.mjs (SQLite→JSON), validate-citations.mjs
+db/schema.sql              # DDL (v3 multi-map); gap_map.sqlite committed (WAL/SHM ignored)
+db/migrations/             # Schema history
+agents/                    # Sub-agent briefs: researcher, skeptic, designer, reporter
+app/                       # Next.js platform (dashboards, review UI, workbench)
+reports/                   # Generated funder briefs + State of the Gap reports
+research-log/              # One .md per run; research-log/sources/ gitignored
+validation/                # notion-export.json for the AI for Good Global baseline diff
+evaluation/                # Benchmark harness (Phase 1.5 history)
 ```
 
-## Database schema (v1)
+## Database schema (v3)
 
-Six tables — a two-layer model (mirroring the live Notion databases) plus supporting tables:
+Two-layer model plus supporting tables, all keyed by `map_instance`:
 
 | Table | Purpose |
 |---|---|
-| `theories_of_change` | ToC summary layer — one row per causal chain. Carries status, impact_scale, weakest_evidence_level, primary_gap_type, investment_level, chain_narrative, investable_insight |
-| `claims` | Causal-claim layer — one row per chain step. Carries the 14 Methodology fields (causal_claim, evidence_level, gap, gap_type, …) plus value_if_we_stop_here, investment_level, investment_notes, last_reviewed, reviewer |
-| `data_sources` | Every source cited, linked to a ToC and (optionally) a specific claim |
-| `claims_qc` | Skeptical review records; a ToC cannot be `investment-ready` without a passing row here (enforced by a trigger) |
-| `decisions` | Significant research decisions made during a run |
-| `research_runs` | Audit log of every agent pass: scope, sub-agent IDs, rows created/updated |
+| `map_instances` | The three maps, priority-ordered |
+| `theories_of_change` | ToC summary layer — one row per causal chain, with provenance (model_used, refusal_count) and exclusion tagging |
+| `claims` | Causal-claim layer — one row per chain step (14 Methodology fields + who_benefits, key_bottleneck, ai_changes_this, transferability) |
+| `data_sources` | Every source cited (doi / arxiv_id for validation) |
+| `citation_validations` | Automated arXiv/Semantic Scholar/Crossref checks per source |
+| `claims_qc` | Skeptical review records — **a ToC cannot be `investment-ready` without a passing row (DB trigger)** |
+| `decisions` | The decision ledger: decision, rationale, runner_up, confidence, reversal_condition, review_status |
+| `parameters` | Weights Workbench: every normative input as a live parameter, labeled "AI-set, pending review" |
+| `aggregates` | Computed ranges per ToC/map — low/central/high, never a single naked number |
+| `timeseries` | Trajectory metrics over time (the living map appends monthly) |
+| `research_runs` | Audit log of every agent pass |
 
-Scoring uses **named values only — no numeric scale.** Evidence Level is Strong / Moderate / Speculative / None. Gap Type is the canonical eight-option set (see `methodology/scoring-rubric.md`). The schema's column names and option sets derive from the live "AI Impact: Theories of Change" Notion database plus the Methodology & Scoring Guide — those pages are the source of truth, not any fixture file.
+Scoring uses **named values only — no numeric scales.** Evidence Level:
+Strong / Moderate / Speculative / None. Gap Type: the canonical 8-option set.
+Enum inventions are rejected by CHECK constraints.
 
-Initialize or re-initialize (destructive — the schema uses `CREATE TABLE IF NOT EXISTS`, so rebuild from a clean file to pick up structural changes):
+Re-initialize (destructive):
 ```bash
 rm -f db/gap_map.sqlite db/gap_map.sqlite-wal db/gap_map.sqlite-shm
 sqlite3 db/gap_map.sqlite < db/schema.sql
 ```
 
-## Skeptical review gate
+## Non-negotiable gates
 
-**No ToC row is ever marked `investment-ready` without a passing `claims_qc` row.** After populating a ToC, always apply `methodology/skeptical-review.md` — typically via a separate sub-agent for context isolation. This is the load-bearing piece. If this step is skipped or rushed, the map has no credibility.
+1. **Skeptical review gate:** no ToC is `investment-ready` without a passing
+   `claims_qc` row (`methodology/skeptical-review.md`, run via a separate sub-agent
+   for context isolation). This is the load-bearing piece.
+2. **Exclusion screen:** every candidate ToC is screened against
+   `methodology/exclusions.md` (no offensive-cyber, no bio/chem-weapons research)
+   at title + one-line level, before any deep research. Excluded → status
+   `EXCLUDED-RISK` with a reason; never silently deleted. A refusal during
+   screening IS the screen result — tag, log, move on, never retry.
+3. **Citation validation:** `node engine/validate-citations.mjs` after every
+   research batch; failures are flagged in the review UI.
+4. **Ranges everywhere:** aggregation outputs are low/central/high with
+   sensitivity analysis. Every normative input lives in `parameters`.
 
-## How to run a research batch (walk-away mode)
+## Autonomous Decision Protocol
 
-Prerequisites: `methodology/` files exist (Phase 1 complete) and `theories_of_change.md` has approved ToCs with status `research-pending`.
+Whenever a decision would previously have gone to David: (1) decide per the
+methodology docs, (2) write a `decisions` row (decision, rationale, runner_up,
+confidence, reversal_condition), (3) proceed immediately, (4) prefer the
+reversible, parameterized implementation. Never stall. Never silently hard-code.
 
-1. Launch: `claude --dangerously-skip-permissions`
-2. Paste this brief:
+## Resilience rules
 
+- Commit after every completed ToC; the app must build at every commit.
+- `maps/<id>/state.json` tracks per-ToC progress; on restart, resume from state.
+- Safety-classifier refusal mid-research: log, set refusal_flag, flag provenance,
+  continue. During screening: the refusal is the result (EXCLUDED-RISK).
+- Blocked ToCs → status `BLOCKED`, continue with the rest.
+
+## Common commands
+
+```bash
+node engine/export.mjs                  # SQLite → app/src/data/gapmap.json
+node engine/validate-citations.mjs      # validate all unvalidated citations
+cd app && npm run build                 # must pass before any commit touching app/ or data
+cd app && npx vercel deploy --target=preview   # preview deploy (NEVER --prod)
 ```
-Research every ToC in theories_of_change.md with status research-pending.
-For each: follow methodology/research-protocol.md, use the Task tool to spawn
-sub-agents for parallel source-gathering, write rows to db/gap_map.sqlite, then
-apply methodology/skeptical-review.md to each row via a separate sub-agent.
-Log every run in research-log/. If a ToC blocks, mark it BLOCKED and continue.
-When done, write research-log/batch-summary.md. Do not ask for approval mid-run.
-```
 
-3. Lock your laptop. Review `research-log/batch-summary.md` when done.
+## Research tools
 
-## Research tools available
-
-- `WebSearch` — Anthropic-hosted web search (primary)
-- `WebFetch` — parse any URL; use for arXiv, Semantic Scholar, org pages
-- `Task` — spawn sub-agents for parallel ToC research in a single session
-- **Brave Search MCP** — configured in `.mcp.json`, key in `.env` (2,000 queries/month backstop)
-
-## Methodology source docs
-
-Ported to `methodology/` in Phase 1. If a methodology file is missing or ambiguous, re-fetch from the Notion rebuild plan page:
-https://www.notion.so/Rebuild-Plan-AI-for-Science-Gap-Map-in-Claude-Code-041d8d14d83c43539417f9176563a780
-
-Section 4 lists the six source pages. Section 5 covers the skeptical review protocol in detail.
+`WebSearch` / `WebFetch` primary; `Task` sub-agents for parallel ToC research
+(briefs in `agents/`); Brave Search MCP (`.mcp.json`) as backstop.
 
 ## What this project deliberately does NOT do
 
-- Does not rewrite the methodology — references existing Notion docs
-- Does not sync data back to Notion — publication is a separate static site (Phase 4)
-- Does not use orchestration frameworks, skill harnesses, or headless infrastructure
-- Does not expand beyond AI for Science in v1
-
-If orchestration code appears in this repo, that is a smell — flag it and delete it.
+- No offensive-cyber or bio/chem-weapons research — excluded, tagged, reversible only by David
+- Does not rewrite the methodology — ports and references it
+- No Notion write-back; Notion is read-once context
+- No external publication, no emails — preview URL only; those are David's
+- No user accounts or auth
+- No orchestration frameworks, skill harnesses, or headless infrastructure

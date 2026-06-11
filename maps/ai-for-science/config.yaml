@@ -1,0 +1,38 @@
+# Map instance: AI for Science (priority 1 — the proving wedge)
+id: ai-for-science
+name: AI for Science
+priority: 1
+geography: Global
+domain_scope:
+  - Scientific Research
+description: >
+  Deep map of AI-for-Science theories of change. Identifies where AI applications
+  in science are genuinely high-leverage and under-invested. Scope unchanged from
+  the Rebuild Plan.
+
+# Candidate ToC seeds (Rebuild Plan Phase 2 starter list; refined before research).
+# Every candidate passes exclusion screening (methodology/exclusions.md) before research.
+seeds:
+  - AI Literature Synthesis → Faster Research Cycles → Accelerated Discovery
+  - AI Protein Structure Prediction → Faster Drug Discovery → More Treatments
+  - AI Materials Discovery → Clean Energy Deployment → Emissions Reduction
+  - AI Hypothesis Generation → Novel Biology Discoveries → Therapeutic Breakthroughs
+  - AI Math & Proof Assistance → Verified Mathematics → Stronger Foundations for Science
+  - AI Lab Automation → Reproducible Experiments → Trustworthy Science
+  - AI Peer Review Assistance → Faster Quality Control → Healthier Science
+  - AI Weather & Climate Modeling → Better Forecasts → Disaster Resilience
+  # Harm / mitigation candidates (the map holds benefits and harms in tension)
+  - AI-Generated Research Fraud → Polluted Literature → Eroded Scientific Trust   # Harm
+  - AI Research Synthesis Errors → Propagated Mistakes → Misallocated Research Funding  # Harm
+  - Provenance Standards for AI Science → Detectable Fraud → Preserved Trust       # Mitigation
+
+preferred_sources:
+  - arXiv / bioRxiv / medRxiv
+  - Semantic Scholar
+  - Nature / Science news and policy desks
+  - NIH / NSF / DOE / ARPA-E program data
+  - Crunchbase-style VC announcements (via web search)
+  - GiveWell / Open Philanthropy science-funding analyses
+
+exclusions: methodology/exclusions.md
+transferability: not-applicable   # global map; no geography discount

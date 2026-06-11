@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "exportedAt": "2026-06-11T00:54:15.564Z",
+    "tocCount": 0,
+    "claimCount": 0,
+    "sourceCount": 0,
+    "decisionCount": 5
+  },
+  "maps": [
+    {
+      "id": "ai-for-science",
+      "name": "AI for Science",
+      "description": "Deep proving wedge — AI applications in scientific research",
+      "geography": "Global",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "id": "south-africa",
+      "name": "South Africa",
+      "description": "Geography-scoped map — does the framework generalize to any country, any funder",
+      "geography": "South Africa",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "id": "ai-for-good-global",
+      "name": "AI for Good Global",
+      "description": "Broad refresh of the ~42 human-reviewed ToCs across all domains",
+      "geography": "Global",
+      "priority": 3,
+      "status": "pending"
+    }
+  ],
+  "domains": [],
+  "theories": [],
+  "decisions": [
+    {
+      "id": 1,
+      "map": null,
+      "type": "engineering",
+      "decision": "Product stack: Next.js 16 + TypeScript + Tailwind in app/, @xyflow/react for the DAG explorer, Recharts for charts; data is build-time JSON from engine/export.mjs; Monte Carlo runs client-side from precomputed per-claim components so the Weights Workbench recomputes live without a re-run.",
+      "rationale": "Matches the v3 plan architecture (SQLite -> typed JSON -> app). Client-side simulation is what makes every normative input a live control. React Flow is the standard for interactive node graphs; Recharts is boring and reliable.",
+      "runnerUp": "Custom D3 for both graph and charts (more control, much more code and risk).",
+      "confidence": "high",
+      "reversalCondition": "If React Flow cannot render confounder DAGs legibly or perform on 12+ node chains, fall back to static Mermaid per ToC (named Tier 1 fallback).",
+      "reviewStatus": "pending",
+      "aggregateImpact": "low",
+      "madeBy": "claude-fable-5",
+      "tocId": null,
+      "createdAt": "2026-06-11 00:54:03"
+    },
+    {
+      "id": 2,
+      "map": null,
+      "type": "engineering",
+      "decision": "No Supabase. The app is fully static/precomputed; Decision Review UI state (approve/flag/reverse) persists to localStorage with JSON export for write-back into the DB on the next run.",
+      "rationale": "The plan says the app must never depend on Supabase to render; with no runtime-write feature required for the deliverable, the simplest reliable implementation is none. Review actions remain capturable via exported JSON.",
+      "runnerUp": "Supabase free tier for review write-back and saved scenarios.",
+      "confidence": "medium",
+      "reversalCondition": "If David wants review actions persisted across devices without manual export, add Supabase behind the same interface.",
+      "reviewStatus": "pending",
+      "aggregateImpact": "low",
+      "madeBy": "claude-fable-5",
+      "tocId": null,
+      "createdAt": "2026-06-11 00:54:03"
+    },
+    {
+      "id": 3,
+      "map": null,
+      "type": "engineering",
+      "decision": "Engine scripts are plain Node (.mjs) using the built-in node:sqlite module — zero npm dependencies in the engine.",
+      "rationale": "Node 26 is present and node:sqlite removes the native-module install risk; local Python is 3.9 (old). Keeps the substrate boring.",
+      "runnerUp": "Python scripts with the sqlite3 stdlib module.",
+      "confidence": "high",
+      "reversalCondition": "If node:sqlite hits a correctness/perf wall, switch to better-sqlite3.",
+      "reviewStatus": "pending",
+      "aggregateImpact": "low",
+      "madeBy": "claude-fable-5",
+      "tocId": null,
+      "createdAt": "2026-06-11 00:54:03"
+    },
+    {
+      "id": 4,
+      "map": null,
+      "type": "engineering",
+      "decision": "Brave API key stays inline in .mcp.json and is committed (private repo), matching how David configured it pre-flight; the same key also lives in gitignored .env.",
+      "rationale": "The v3 plan pre-flight step says \"add your Brave key to .mcp.json\"; an env-var reference broke MCP startup for unattended runs. Private repo bounds the exposure.",
+      "runnerUp": "Restore ${BRAVE_API_KEY} placeholder and require the env var exported in the shell profile.",
+      "confidence": "medium",
+      "reversalCondition": "If the repo ever goes public: rotate the key immediately and switch to the env-var form.",
+      "reviewStatus": "pending",
+      "aggregateImpact": "low",
+      "madeBy": "claude-fable-5",
+      "tocId": null,
+      "createdAt": "2026-06-11 00:54:03"
+    },
+    {
+      "id": 5,
+      "map": null,
+      "type": "engineering",
+      "decision": "Vercel deploys run from app/ with its own project link; all deploys use --target=preview. The accidental first production deployment was removed.",
+      "rationale": "The repo root is not the Next.js root and the project root-directory setting is \".\"; linking inside app/ avoids changing dashboard settings. Preview-only honors the no-external-publication rule; Vercel deployment protection (401 for anonymous visitors) keeps previews private to David's login.",
+      "runnerUp": "Set rootDirectory=app on the Vercel project and deploy from repo root.",
+      "confidence": "high",
+      "reversalCondition": "If preview URLs need to be shared with reviewers without Vercel logins, David can enable a shareable link himself.",
+      "reviewStatus": "pending",
+      "aggregateImpact": "low",
+      "madeBy": "claude-fable-5",
+      "tocId": null,
+      "createdAt": "2026-06-11 00:54:03"
+    }
+  ],
+  "parameters": [],
+  "mapAggregates": [],
+  "timeseries": []
+}

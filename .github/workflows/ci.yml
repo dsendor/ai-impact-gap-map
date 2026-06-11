@@ -1,0 +1,28 @@
+name: CI — app stays deployable
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - name: Regenerate dashboard JSON from SQLite
+        run: node engine/export.mjs
+      - name: Install app dependencies
+        run: npm ci
+        working-directory: app
+      - name: Lint
+        run: npm run lint --if-present
+        working-directory: app
+      - name: Build
+        run: npm run build
+        working-directory: app
