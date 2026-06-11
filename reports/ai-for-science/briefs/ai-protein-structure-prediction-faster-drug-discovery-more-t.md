@@ -1,0 +1,45 @@
+# Funder brief — AI Protein Structure Prediction → Faster Drug Discovery → More Treatments
+
+*AI for Science · Scientific Research · Benefit · status: research-complete*
+
+**Chain-success probability:** 2% (P10–P90: 1%–4%)
+**Expected impact:** 10.0M people-equivalent/yr (3.9M – 23.5M)
+**Impact scale:** Transformational (achievable: Large)
+**Weakest link:** None · **Primary gap:** Needs Evidence + Time
+
+## The chain
+
+This chain claims AI structure prediction (AlphaFold2/3, ESMFold, RoseTTAFold) and AI-driven discovery accelerate the path from biology to approved therapies, ultimately producing more treatments. Evidence is strongest at the front end: AlphaFold2 achieved near-experimental backbone accuracy at CASP14 (median 0.96 Å RMSD), a genuinely solved structure-prediction problem. The chain weakens immediately downstream — a static, accurate fold is NOT a binding-competent active-site pocket, and docking to AlphaFold models is no better than docking to homology models and far worse than to experimental ligand-bound structures (Karelina et al., 2023). It weakens further at clinical translation: AI-discovered molecules show an encouraging ~80-90% Phase I success rate (n=24) but fall back to the historic ~40% in Phase II, the efficacy-testing phase where biology, not chemistry, decides. The chain BREAKS at the terminal step: as of December 2025, zero AI-discovered drugs have received FDA approval and no Phase III efficacy readout has confirmed better clinical outcomes — the 'more approved treatments' endpoint is assumed, not tested.
+
+## Steps
+
+| Step | Claim | Evidence | Value if we stop here | AI changes this? |
+|---|---|---|---|---|
+| 1 | AI structure prediction (AlphaFold2/3, ESMFold, RoseTTAFold) produces protein 3D structures at accuracy approaching experimental methods. | Strong | Large (Large for structural biologists, basic researchers, and the whole downstream proteomics/drug-discovery community (>200M structures released) — but this value is for BASIC SCIENCE, not the drug-approval endpoint the ToC claims.) | Yes |
+| 2 | Accurate AI-predicted structures improve target identification, druggability assessment, and structure-based drug design (binding-pocket characterization, hit finding). | Speculative | Low (Low realized value. Intended for pharma/biotech discovery teams, but Karelina 2023 shows AI apo structures do not improve drug-relevant docking over homology models — the druggability benefit is largely unrealized.) | Partially |
+| 3 | AI-driven discovery (de novo generative design, lead optimization) shortens the time and cost to identify a viable drug candidate ready for the clinic. | Moderate | Large (Large for drug developers and AI-native biotech (Insilico, Recursion, Isomorphic, Exscientia) who capture a real speed/cost gain. Patients benefit only contingently — speed-to-candidate is the cheap part of drug development.) | Yes |
+| 4 | AI-discovered candidates succeed in clinical trials at rates at least matching conventionally discovered drugs (i.e., the speed gain does not come at the cost of efficacy). | Speculative | Low (Low realized value. Intended for patients (more shots on goal) and sponsors/investors, but Phase II reverts to ~40% baseline and the Phase I uplift (n=24) is survivorship measuring chemistry, not efficacy. Recursion REC-994 discontinued May 2025 confirms the break.) | Partially |
+| 5 | Faster, cheaper AI-driven discovery ultimately yields MORE FDA-approved treatments and measurably better clinical/patient outcomes. | None | No Value (No value realized by anyone as of June 2026. Patients across indications are the INTENDED ultimate beneficiary IF the chain completes — but zero AI-discovered drugs are FDA-approved, first projected 2027-2028, and no Phase III efficacy readout has confirmed better outcomes.) | Unknown |
+
+## The ask
+
+Do NOT fund more structure prediction (solved, Heavy) or molecule generation (crowded, ~$3.8B/yr VC, Heavy). The chain breaks at two confounders capital is not addressing: the structure->function gap (C1) and the clinical-efficacy/attribution gap (C2/C4). Highest-leverage under-funded action: a $50-150M independent, prospective efficacy-benchmarking registry — a 'J-PAL for AI drug discovery' — that tracks AI-discovered candidates through Phase II/III against matched conventional comparators, plus open holo/protein-ligand datasets to close the docking-accuracy gap. This single intervention addresses selection bias (C3), efficacy attribution (C2), and the incumbent-R&D counterfactual (C4) at once. It is a public good no individual sponsor is incentivized to fund. Needs Evidence + Time, not Needs Capital — it can prove or kill the chain, not complete it.
+
+AI has solved protein structure prediction (S1, Strong) and demonstrably compresses the discovery phase (S3, Moderate) — that sub-story is genuinely Large for drug developers and worth backing on its own terms. But the chain's headline claim, 'more approved treatments,' is unproven: zero AI-discovered drugs are FDA-approved as of June 2026 (first projected 2027-2028), Recursion's lead REC-994 was discontinued in May 2025, and the flattering Phase I numbers are survivorship measuring chemistry, not efficacy. Clinical failure is biology-limited, the one thing faster discovery cannot fix, and any future approval is un-attributable against ~$288B/yr of incumbent R&D. Funders should NOT add capital to the already-Heavy discovery steps; they should fund the independent clinical-efficacy evidence and open holo-structure datasets that would actually prove or kill the chain. Achievable impact today: Large (discovery acceleration, benefiting pharma/VC). Full-chain Transformational ('more treatments for patients') remains a forecast gated on non-AI biology and trial-system constraints.
+
+## What the skeptical review found
+
+> 1) The chain's only Strong link (S1, structure prediction) is severed from the rest by confounder C1: a predicted apo fold is not a binding-competent holo pocket. Karelina et al. 2023 show docking to AlphaFold models is no better than homology models and far worse than experimental holo structures. The 'AlphaFold solved it' headline is true for basic biology and nearly irrelevant to the drug-APPROVAL endpoint the ToC claims. The S1->S2 transition is therefore Speculative, not a smooth hand-off. 2) The terminal step S5 ('more approved treatments') is rated None and the rating is correct: as of June 2026 zero AI-discovered drugs are FDA-approved (first projected 2027-2028), no Phase III efficacy readout has confirmed better outcomes, and Recursion's lead REC-994 was DISCONTINUED in May 2025 after long-term data failed to confirm efficacy. The endpoint is assumed, not tested. 3) The flattering Phase I success number (80-90%, n=24) that makes the chain look survivable is survivorship/selection bias (C3) measuring drug-like CHEMISTRY, not EFFICACY — and it reverts to the historic ~40% at Phase II, the biology wall AI does not touch. 4) The chain is biology-limited where it claims to be discovery-limited: the rate-limiting cost of drug development is clinical efficacy and translational failure (C2), the one part faster AI discovery cannot accelerate. 5) Attribution is structurally impossible against the ~$288B/yr incumbent-R&D counterfactual (C4) — even a future approval cannot be credited to AI without a matched comparator nobody is running. The Transformational impact_scale is therefore unearned; achievable impact is Large at best, and only for the discovery-acceleration sub-story (S1 + S3), benefiting pharma/VC, not yet patients.
+
+## Sources
+
+- [Highly accurate protein structure prediction with AlphaFold](https://www.nature.com/articles/s41586-021-03819-2)
+- [High-accuracy protein structure prediction in CASP14](https://onlinelibrary.wiley.com/doi/10.1002/prot.26171)
+- [How accurately can one predict drug binding modes using AlphaFold models?](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10746139/)
+- [Target Identification and Assessment in the Era of AI (Nature Reviews Drug Discovery)](https://insilico.com/news/3fymrymsu1-nature-reviews-drug-discovery-target-ide)
+- [AI Meets IPF: Taking an AI-Designed Drug from Target Discovery to Phase IIa (Rentosertib, Nature Medicine)](https://communities.springernature.com/posts/ai-meets-ipf-taking-an-ai-designed-drug-from-target-discovery-to-phase-iia)
+- [AI Applications in the Drug Development Pipeline](https://intuitionlabs.ai/articles/ai-drug-development-pipeline)
+- [How successful are AI-discovered drugs in clinical trials? A first analysis and emerging lessons](https://www.sciencedirect.com/science/article/pii/S135964462400134X)
+- [AI in drug discovery: 2025 in review](https://www.drugtargetreview.com/article/192951/ai-in-drug-discovery-2025-in-review/)
+- [Artificial Intelligence in Small-Molecule Drug Discovery: A Critical Review of Methods, Applications, and Real-World Outcomes](https://pmc.ncbi.nlm.nih.gov/articles/PMC12472608/)
+- [AI in drug discovery: predictions for 2026](https://www.drugtargetreview.com/ai-in-drug-discovery-predictions-for-2026/1865962.article)
