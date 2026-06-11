@@ -1,0 +1,236 @@
+{
+  "theory_of_change": "Provenance Standards for AI Science → Detectable Fraud → Preserved Trust",
+  "map_instance": "ai-for-science",
+  "domain": "Scientific Research",
+  "type": "Mitigation",
+  "model_used": "claude-fable-5",
+  "status": "research-complete",
+  "refusal_count": 0,
+  "geography": "Global",
+  "impact_scale": "Large",
+  "impact_estimate": "~10,000 retractions logged in 2023 alone (Nature/Retraction Watch), with an estimated 13.5% of 2024 PubMed abstracts showing LLM-generation signatures across ~1.5M papers/year. The addressable harm is the integrity of the global scientific literature (~3M articles/year, tens of billions in annual research funding allocated on its basis). Anchor: Nature reports ~10,000 retractions in 2023, roughly matching the entire 2020–2022 total. Source: Van Noorden, Nature news 2023/2024; Kobak et al. (LLM-fingerprint study, ~15M PubMed abstracts).",
+  "chain_narrative": "This MITIGATION chain claims that a stack of provenance and integrity infrastructure — content credentials/watermarking, registered reports and preregistration, data/code-availability mandates, and automated integrity screening (Proofig, ImageTwin, Papermill Alarm) — makes AI-generated and fabricated science detectable, which preserves trust in the literature. Evidence is strongest at the front (registered reports demonstrably shift positive-result rates from ~96% to ~44% and screening tools catch image duplication in ~4% of submissions) and weakest at the back: the link from detection to preserved trust is essentially untested, and the detection-vs-evasion arms race plus uneven mandate enforcement undermine the whole stack. The load-bearing failure is enforcement and durability: watermarks are removable by the same diffusion models that generate fakes, data-availability statements are mandated but only ~20% point to a real repository, and a mitigation that exists on paper but is not enforced delivers little. The honest read is that the upstream integrity practices (preregistration, screening) work as intended where applied, but the headline promise — 'detectable fraud preserves trust' — is a Speculative leap dependent on universal enforcement that does not exist.",
+  "investable_insight": "Do not fund another watermarking standard — watermarking is a losing arms race against diffusion editing. Fund the enforcement layer: independent, funder/publisher-agnostic integrity-screening utilities run at submission across ALL journals (not just elite ones), plus compliance auditing of existing data/code mandates. A ~$20–50M philanthropic/funder pool to build a shared screening-and-audit infrastructure (analogous to Crossref/Retraction Watch as public goods) targets the actual gap — uneven enforcement — rather than re-litigating detection science.",
+  "investment_case": "Billions are spent on research whose trustworthiness now depends on catching AI-fabricated and manipulated papers, but the catching is uneven: a few elite publishers run image screening while most journals run none, and mandates are written but not enforced. The cheapest high-leverage move is not more detection R&D but a shared, mandatory enforcement-and-audit utility that makes existing tools and mandates actually bite across the whole literature.",
+  "key_confounders": "(1) CHAIN-NEGATING — detection/watermark arms race: the same generative models that produce fraud (and diffusion editors, arXiv:2510.05978) remove robust watermarks and rewrite 'tortured phrases', so any detector advantage is temporary; a mitigation that decays as fast as the threat evolves cannot durably preserve trust. (2) CHAIN-NEGATING — mandate enforcement gap: data-availability and screening requirements exist on paper but are unevenly applied (only ~20% of PLOS data statements point to a real repository; most journals run no image screening), so 'detectable in principle' is not 'detected in practice'. (3) The final link (detection → preserved trust) is untested — more visible retractions could equally erode public trust ('science is full of fraud') rather than preserve it; signaling trustworthiness may substitute for, not cause, real integrity (Vazire/Holcombe, PNAS 2016). (4) Performativity: registered reports and preregistration can confer a 'false sense of credibility' without improving underlying quality, per the trust registered report (Field et al., PMC7211853).",
+  "num_steps": 5,
+  "num_gaps": 4,
+  "time_horizon": "Medium-term",
+  "weakest_evidence_level": "None",
+  "investment_level": "Moderate",
+  "primary_gap_type": "Needs Evidence + Capital",
+  "claims": [
+    {
+      "step": 1,
+      "causal_claim": "Provenance and integrity infrastructure (content credentials/C2PA + watermarking, preregistration/registered reports, data & code-availability mandates, ORCID/verified authorship) can be specified and deployed at scale across scientific publishing.",
+      "evidence_level": "Strong",
+      "gap": 0,
+      "gap_type": "Not a Gap",
+      "value_if_we_stop_here": "Low",
+      "who_benefits": "Publishers, funders, and standards bodies; indirectly the research community that gains shared rails.",
+      "key_bottleneck": "Coordination/adoption across thousands of heterogeneous journals and tool vendors; standards exist but uptake is fragmented.",
+      "ai_changes_this": "Partially — AI is the threat driving adoption, and AI/CV underpins some tools, but the standards layer (C2PA, registered-report formats, ORCID) is largely conventional infrastructure, not AI.",
+      "time_horizon": "Established",
+      "evidence_geography": "Global",
+      "transferability_discount": null,
+      "impact_scale": "Large",
+      "impact_estimate": "C2PA content-credential standard is published and adopted by major camera/AI vendors; ORCID has >20M registered IDs; preregistration/registered-report formats offered by 300+ journals.",
+      "key_evidence": "C2PA technical standard exists and is widely cited; SynthID deployed at internet scale (arXiv:2510.09263); registered-report format offered across hundreds of journals (COS).",
+      "notes": "Existence/deployability of the infrastructure is genuinely well-established — this is the strongest link and the reason the chain is plausible at all. Rated Strong only for 'can be specified and deployed', NOT for efficacy.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2510.09263",
+          "title": "SynthID-Image: Image watermarking at internet scale",
+          "year": 2025,
+          "key_finding": "Google's SynthID image watermarking is deployed at internet scale, embedding invisible signals into generated-image pixels.",
+          "study_type": "Technical report / system paper",
+          "arxiv_id": "2510.09263"
+        },
+        {
+          "url": "https://www.cos.io/about/news/initial-evidence-that-registered-reports-are-associated-with-greater-research-rigor-and-quality",
+          "title": "Initial evidence that Registered Reports are associated with greater research rigor and quality",
+          "year": 2021,
+          "key_finding": "Registered-report format is established and offered across hundreds of journals; infrastructure for preregistered publishing exists and is in use.",
+          "study_type": "Observational meta-research (Nature Human Behaviour, 2021)",
+          "doi": "10.1038/s41562-021-01142-4"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "causal_claim": "Upstream integrity practices (preregistration / registered reports) measurably constrain questionable research practices and reduce the publication of false-positive / fabricated-favorable findings.",
+      "evidence_level": "Moderate",
+      "gap": 1,
+      "gap_type": "Needs Evidence",
+      "value_if_we_stop_here": "Large",
+      "who_benefits": "Meta-science community, journals, and downstream readers of the literature in fields that adopt registered reports.",
+      "key_bottleneck": "Evidence is observational (no RCT of registered reports); effects may partly reflect self-selection, and adoption is concentrated in psychology/biomed.",
+      "ai_changes_this": "No — preregistration constrains human/QRP behavior; it is orthogonal to whether content is AI-generated. AI is not the lever here.",
+      "time_horizon": "Established",
+      "evidence_geography": "Global",
+      "transferability_discount": null,
+      "impact_scale": "Large",
+      "impact_estimate": "Positive-result rate in registered reports ~44% vs ~96% in standard literature; preregistered psych ~66%. Across 19 quality criteria, RRs rated more favorably than 57 matched comparison articles (n=353 raters).",
+      "key_evidence": "Soderberg et al. 2021 (Nature Human Behaviour): 29 RRs vs 57 matched articles, rated higher on rigor/quality across all 19 criteria; positive-result rate ~44% (RR) vs ~96% (standard).",
+      "notes": "Rated DOWN to Moderate: the rigor finding is observational and self-selected, the authors call it 'preliminary' and ask for RCTs, and a registered report on trust found preregistration may confer a 'false sense of credibility' without quality gains — so the link to genuine integrity is contested.",
+      "sources": [
+        {
+          "url": "https://www.cos.io/about/news/initial-evidence-that-registered-reports-are-associated-with-greater-research-rigor-and-quality",
+          "title": "Initial evidence that Registered Reports are associated with greater research rigor and quality",
+          "year": 2021,
+          "key_finding": "Across all 19 outcome criteria, 29 Registered Reports were rated more favorably than 57 matched comparison articles by 353 researchers; authors stress it is preliminary observational evidence.",
+          "study_type": "Observational meta-research (Nature Human Behaviour)",
+          "doi": "10.1038/s41562-021-01142-4"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7211853/",
+          "title": "The effect of preregistration on trust in empirical research findings: results of a registered report",
+          "year": 2020,
+          "key_finding": "Evidence that preregistration may increase perceived credibility, but it is unclear whether this is genuine quality improvement or a 'false sense of credibility' — efficacy on actual quality is hard to demonstrate.",
+          "study_type": "Registered report (experiment)",
+          "doi": "10.1098/rsos.181351"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Preregistration_(science)",
+          "title": "Preregistration (science)",
+          "year": 2025,
+          "key_finding": "Proportion of positive results is substantially lower in registered reports (~44%) and preregistered work (~66%) than in non-preregistered research (~96%), consistent with reduced publication/QRP bias.",
+          "study_type": "Encyclopedia synthesis of meta-research",
+          "doi": null
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "causal_claim": "Automated integrity screening (Proofig, ImageTwin, Papermill Alarm) and watermark/provenance checks actually detect AI-generated, manipulated, or papermill content at submission with workable accuracy.",
+      "evidence_level": "Moderate",
+      "gap": 1,
+      "gap_type": "Needs Evidence",
+      "value_if_we_stop_here": "Large",
+      "who_benefits": "Publishers and editors running the tools; readers of journals that screen; integrity-tool vendors.",
+      "key_bottleneck": "Detection is an arms race — robust watermarks are removable by diffusion editing, AI text detectors have poor predictive value, and tools catch what they index but miss novel fabrication.",
+      "ai_changes_this": "Yes — AI/CV is the detection lever (image-duplication ML, statistical LLM fingerprints), but AI is equally the evasion lever, so the net advantage is contested.",
+      "time_horizon": "Established",
+      "evidence_geography": "Global",
+      "transferability_discount": null,
+      "impact_scale": "Large",
+      "impact_estimate": "ASM 1-year ImageTwin pilot: image duplications found pre-publication in 3.9% of 2,627 screened manuscripts; acceptance revoked for 6 (0.23%). xFakeSci F1 80–94% on detecting ChatGPT-fabricated text. ~13.5% of 2024 PubMed abstracts show LLM signatures.",
+      "key_evidence": "ASM/ImageTwin pilot (PMC12505991): 3.9% duplication-detection rate, 0.23% revoked. xFakeSci (PMC11247077): F1 80–94%. Counter-evidence: AI detectors are poor western-blot classifiers (arXiv:2407.10308); diffusion editing breaks robust watermarks (arXiv:2510.05978).",
+      "notes": "Rated Moderate (not Strong): real deployment data show tools catch genuine problems, but accuracy/predictive-value studies and the watermark-removal literature show the detection edge is fragile and adversarial. Detection 'works' on indexed/known patterns, less so on novel AI fabrication.",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12505991/",
+          "title": "ASM incorporates Imagetwin to address image duplication and preserve scientific accuracy",
+          "year": 2025,
+          "key_finding": "1-year pilot screening 2,627 manuscripts found image duplications pre-publication in 3.9%; acceptance revoked for 6 (0.23%) due to unresolved issues; most concerns unintentional.",
+          "study_type": "Editorial pilot / observational case study",
+          "doi": null
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11247077/",
+          "title": "Detection of ChatGPT fake science with the xFakeSci learning algorithm",
+          "year": 2024,
+          "key_finding": "xFakeSci achieved F1 scores of 80–94% detecting ChatGPT-fabricated scientific text, far above common data-mining baselines (38–52%).",
+          "study_type": "Algorithm validation study",
+          "doi": "10.1038/s41598-024-66784-6"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2407.10308",
+          "title": "AI Detectors are Poor Western Blot Classifiers: A Study of Accuracy and Predictive Values",
+          "year": 2024,
+          "key_finding": "AI-image detectors have poor positive predictive value on western blots, generating high false-positive rates that limit reliable forensic use.",
+          "study_type": "Accuracy/predictive-value evaluation",
+          "arxiv_id": "2407.10308"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2510.05978",
+          "title": "Diffusion-Based Image Editing for Breaking Robust Watermarks",
+          "year": 2025,
+          "key_finding": "Diffusion-based editing removes robust invisible watermarks (StegaStamp, TrustMark, etc.) while preserving visual quality, defeating watermarks engineered to survive standard transforms.",
+          "study_type": "Adversarial robustness study",
+          "arxiv_id": "2510.05978"
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "causal_claim": "Provenance/integrity mandates are actually enforced — data/code-availability and screening requirements are applied across the literature, not just declared, so fraud is detected in practice rather than only in principle.",
+      "evidence_level": "Speculative",
+      "gap": 1,
+      "gap_type": "Needs Evidence + Capital",
+      "value_if_we_stop_here": "Low",
+      "who_benefits": "Few — mostly the minority of elite journals/funders that enforce; the broad literature remains unscreened.",
+      "key_bottleneck": "Enforcement is the binding constraint: most journals run no screening, data-availability statements are unaudited, and policies are not checked by reviewers/editors.",
+      "ai_changes_this": "Partially — AI could lower the cost of universal screening (the lever), but the gap is institutional/financial will to enforce, which AI does not fix.",
+      "time_horizon": "Near-term",
+      "evidence_geography": "Global",
+      "transferability_discount": null,
+      "impact_scale": "Large",
+      "impact_estimate": "In 47,593 PLOS ONE papers, only ~20% of data-availability statements pointed to a real repository despite a mandate. In ecology journals adopting DAS policies, no journal asked reviewers/editors to scrutinize the deposited dataset. Image screening is run by only a handful of major publishers.",
+      "key_evidence": "Federer et al. (PMC5931451): ~20% of PLOS data statements indicate repository deposit despite mandate. Roche/arXiv:1810.13040: ecology journals adopted DAS policies but with little-to-no systematic enforcement. Data availability on request differs by discipline (Nature s41597-021-00981-0).",
+      "notes": "THE WEAKEST ENFORCEMENT LINK. Mandates exist on paper but are unevenly applied — this is where a mitigation that 'exists' fails to bite. Rated Speculative for the claim 'mandates are actually enforced at scale' because the direct evidence shows the opposite (low compliance, no systematic scrutiny).",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5931451/",
+          "title": "Data sharing in PLOS ONE: An analysis of Data Availability Statements",
+          "year": 2018,
+          "key_finding": "Across 47,593 papers under a data-sharing mandate, only ~20% of data-availability statements indicated deposit in a repository (the policy's preferred method); most pointed to the paper/SI.",
+          "study_type": "Large-scale observational text analysis",
+          "doi": "10.1371/journal.pone.0194768"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1810.13040",
+          "title": "Enforcing public data archiving policies in academic publishing: A study of ecology journals",
+          "year": 2019,
+          "key_finding": "Ecology journals adopting data-availability policies (2013–2015) did so without systematic enforcement — no journal asked reviewers/editors to scrutinize the deposited dataset.",
+          "study_type": "Policy/compliance observational study",
+          "arxiv_id": "1810.13040"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41597-021-00981-0",
+          "title": "Data sharing practices and data availability upon request differ across scientific disciplines",
+          "year": 2021,
+          "key_finding": "Even after rigorous author contact, full data availability reached only ~70% and partial ~83%; broken links and missing metadata mean mandates do not guarantee access.",
+          "study_type": "Cross-disciplinary observational study (Scientific Data)",
+          "doi": "10.1038/s41597-021-00981-0"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "causal_claim": "Detectable fraud (via the enforced provenance/integrity stack) preserves trust in the scientific literature — catching and surfacing fakes maintains public and institutional confidence rather than eroding it.",
+      "evidence_level": "None",
+      "gap": 1,
+      "gap_type": "Needs Evidence + Time",
+      "value_if_we_stop_here": "Low",
+      "who_benefits": "In principle the public, policymakers, and the research enterprise that relies on a trusted literature.",
+      "key_bottleneck": "No study tests the detection→trust link; more visible retractions could erode trust as easily as preserve it, and signaling trustworthiness may substitute for real integrity.",
+      "ai_changes_this": "No — the trust outcome is a social/institutional response; AI affects detectability upstream but not whether detection translates into preserved confidence.",
+      "time_horizon": "Long-term",
+      "evidence_geography": "Global",
+      "transferability_discount": null,
+      "impact_scale": "Large",
+      "impact_estimate": "~10,000 retractions in 2023 (Nature) is the scale of detected misconduct, but there is no measured relationship between retraction/detection rates and public or institutional trust in science. The endpoint is asserted, not evidenced.",
+      "key_evidence": "Commentary literature notes retractions 'rarely receive as much publicity as the initial claims' and can undermine trust; Vazire & Holcombe (PNAS) argue signaling trustworthiness should not substitute for direct action against misconduct — no causal study links detection to preserved trust.",
+      "notes": "Rated None: this is the assumed, untested terminal link. The mitigation's headline promise rests here, and there is no empirical evidence that detecting more fraud preserves (rather than erodes) trust. Plausible countervailing mechanism: visible fraud detection signals 'science is rife with fraud'.",
+      "sources": [
+        {
+          "url": "https://www.pnas.org/doi/10.1073/pnas.1917490116",
+          "title": "Signaling the trustworthiness of science should not be a substitute for direct action against research misconduct",
+          "year": 2020,
+          "key_finding": "Argues that signals/indicators of trustworthiness can substitute for, rather than cause, genuine integrity — cautioning that visible integrity measures do not straightforwardly preserve warranted trust.",
+          "study_type": "Expert commentary (PNAS)",
+          "doi": "10.1073/pnas.1917490116"
+        },
+        {
+          "url": "https://scholarlykitchen.sspnet.org/2024/04/18/guest-post-making-sense-of-retractions-and-tackling-research-misconduct/",
+          "title": "Guest Post — Making Sense of Retractions and Tackling Research Misconduct",
+          "year": 2024,
+          "key_finding": "~10,000 retractions in 2023 (roughly the 2020–2022 total combined); retractions rarely get the publicity the original claims did, complicating any trust-preservation effect.",
+          "study_type": "Expert commentary / data synthesis",
+          "doi": null
+        }
+      ]
+    }
+  ]
+}

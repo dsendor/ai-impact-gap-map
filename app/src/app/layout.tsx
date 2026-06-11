@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { Nav } from "@/components/Nav";
+import { data } from "@/lib/data";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -28,7 +30,18 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <Nav maps={data.maps} />
+        <div className="flex-1">{children}</div>
+        <footer className="border-t border-border px-5 py-4 text-xs text-muted">
+          <div className="mx-auto max-w-7xl">
+            Gap Map Platform · {data.meta.tocCount} theories of change ·{" "}
+            {data.meta.claimCount} causal claims · {data.meta.sourceCount} sources ·
+            preview build {data.meta.exportedAt.slice(0, 10)} · all aggregate figures
+            are ranges under AI-set weights pending review
+          </div>
+        </footer>
+      </body>
     </html>
   );
 }

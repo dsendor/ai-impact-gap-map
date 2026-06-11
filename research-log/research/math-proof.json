@@ -1,0 +1,256 @@
+{
+  "theory_of_change": "AI Math & Proof Assistance → Verified Mathematics → Stronger Foundations for Science",
+  "map_instance": "ai-for-science",
+  "domain": "Scientific Research",
+  "type": "Benefit",
+  "model_used": "claude-fable-5",
+  "status": "research-complete",
+  "refusal_count": 0,
+  "evidence_geography": "Global",
+  "impact_scale": "Large",
+  "achievable_impact_scale": "Moderate",
+  "impact_estimate": "Addressable population is small in headcount but high in leverage: ~80,000 active research mathematicians worldwide (AMS/MathSciNet-scale community) plus the much larger downstream population of scientists and engineers who rely on mathematical results. Anchor numbers: AI systems went from IMO silver (28/42, AlphaProof+AlphaGeometry 2, 2024) to officially certified IMO gold (35/42, Gemini Deep Think, 2025); but on research-level math (FrontierMath Tier 4 and Open Problems) the best models solved <2% initially and ~17% (o4-mini, 2025) on the broader benchmark, with zero of the Open Problems solved by AI as of early 2026. The 'stronger foundations for science' end-state is essentially unquantifiable/unattributable. Source anchors: DeepMind IMO blogs; Epoch AI FrontierMath.",
+  "weakest_evidence_level": "None",
+  "primary_gap_type": "Needs Evidence + Time",
+  "investment_level": "Moderate",
+  "time_horizon": "Long-term",
+  "num_steps": 5,
+  "num_gaps": 3,
+  "chain_narrative": "This chain claims that rapidly improving AI math systems (AlphaProof, AlphaGeometry, Gemini Deep Think, Lean/Coq-backed provers) will help mathematicians prove and verify more results, producing a larger body of verified mathematics that strengthens the foundations the rest of science rests on. Evidence is genuinely Strong at the front: AI moved from IMO silver in 2024 to officially certified IMO gold in 2025, and AI-assisted formalization has compressed multi-month expert efforts (e.g., the strong Prime Number Theorem formalization) into weeks. The chain weakens sharply in the middle: competition and benchmark performance does NOT cleanly transfer to open research mathematics — leading models still solve under ~17% of FrontierMath and zero of its unsolved Open Problems, and 'theory building' remains, by expert consensus, out of reach. The chain effectively breaks at the end: 'stronger foundations for science' is a diffuse, decades-long, unattributable outcome with no measurement framework, so the realized, evidenced impact today is a Moderate productivity/rigor gain for a narrow population of mathematicians, not a Transformational acceleration of science.",
+  "investable_insight": "The fundable gap is not more frontier-model capability (DeepMind/OpenAI/Harmonic are pouring in capital there) but the connective infrastructure that turns competition-grade provers into usable research tools: open autoformalization pipelines, formal-proof libraries (mathlib-scale), difficulty estimation, and crucially the longitudinal measurement to test whether AI assistance actually accelerates *research-level* (not contest) mathematics. Anchor the action to the Step 3 evidence gap. A philanthropic/government commitment in the ~$20–100M range (vs. the existing ~$9.2M Renaissance/XTX AI for Math fund) targeting open tooling + an evaluation program (a 'FrontierMath for research workflows' / RCT-style study of AI-assisted vs. unassisted research output) would close the load-bearing gap that the heavily-funded labs are not addressing because it is non-commercial.",
+  "investment_case": "AI can now win a math Olympiad gold medal and formally verify proofs that used to take humans months — but nobody has shown that this translates into actual research-math breakthroughs, and nobody is funding the open tooling or the studies to find out. Heavy private capital is chasing benchmark wins and 'mathematical superintelligence'; the underfunded, high-leverage gap is the boring connective infrastructure and the evidence to prove (or disprove) that verified-math gains reach real science.",
+  "key_confounders": "1) CHAIN-NEGATING — Benchmark/competition math is not open research math: contest and FrontierMath problems are self-contained with known answers, whereas research requires synthesizing a literature and forming new conjectures; sub-17% research-level performance and zero solved Open Problems mean the Step 2→3 transfer is unproven, not merely incomplete. 2) CHAIN-NEGATING — The end-state 'stronger foundations for science' is unattributable: scientific progress is multi-causal (instrumentation, compute, funding, theory), there is no metric isolating mathematics' contribution, and the feedback loop is decades long, so Step 5 can never be cleanly measured or credited to AI. 3) Hype/contamination confounder: many headline results (e.g., AlphaEvolve, Harmonic Aristotle) come from the labs that built them, with best tools non-public, inviting overstatement of Evidence Level. 4) Verification ≠ discovery: formal verification raises rigor/reproducibility but a more-rigorous proof of an already-known result does not necessarily produce *new* mathematics that science needs. 5) Adoption confounder: most working mathematicians do not use proof assistants; Lean/Coq adoption is a steep human bottleneck AI does not by itself remove.",
+  "claims": [
+    {
+      "step": 1,
+      "causal_claim": "AI math systems achieve elite human-competition-level performance on hard, well-specified mathematical problems (Olympiad-grade), including via formal proof assistants like Lean.",
+      "domain": "Scientific Research",
+      "type": "Benefit",
+      "evidence_level": "Strong",
+      "gap": 0,
+      "gap_type": "Not a Gap",
+      "impact_scale": "Large",
+      "impact_estimate": "AlphaProof + AlphaGeometry 2 scored 28/42 (silver) at IMO 2024 solving 4/6 problems; Gemini Deep Think scored 35/42 (officially certified gold) at IMO 2025 solving 5/6, end-to-end in natural language within the 4.5-hour limit. Only 5 of 630 human contestants got a perfect 42 in 2025.",
+      "time_horizon": "Established",
+      "value_if_we_stop_here": "Low",
+      "who_benefits": "AI labs (DeepMind, OpenAI, Harmonic), the formal-methods research community, and demonstration/benchmark purposes — minimal direct benefit to working scientists at this step.",
+      "key_bottleneck": "None remaining for the contest-grade capability itself; it is demonstrated. Residual: results require trusted graders / formal verification to count.",
+      "ai_changes_this": "Yes — this IS the AI capability; reinforcement learning over auto-formalized problems and Lean-grounded search is the core advance.",
+      "key_evidence": "DeepMind IMO 2024 silver and IMO 2025 gold announcements; Nature paper on Olympiad-level formal reasoning with RL.",
+      "investment_level": "Heavy",
+      "investment_notes": "Heavy (multi-$B frontier-model R&D at Google DeepMind and OpenAI counted as the dominant flow; plus venture: Harmonic $120M Series C at $1.45B valuation, Nov 2025, and other math-AI startups; academic/grant funding is a small share here). Industry R&D is the dominant capital, not AI-native VC.",
+      "evidence_geography": "Global",
+      "transferability_discount": null,
+      "sources": [
+        {
+          "title": "AI achieves silver-medal standard solving International Mathematical Olympiad problems",
+          "url": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/",
+          "year": 2024,
+          "key_finding": "AlphaProof and AlphaGeometry 2 together solved 4/6 IMO 2024 problems for 28/42, a silver-medal score, with formal Lean proofs.",
+          "study_type": "Industry technical report / benchmark result",
+          "doi": null,
+          "arxiv_id": null
+        },
+        {
+          "title": "Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the International Mathematical Olympiad",
+          "url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/",
+          "year": 2025,
+          "key_finding": "Gemini Deep Think scored 35/42 (gold), officially graded and certified by IMO coordinators, solving 5/6 problems end-to-end in natural language.",
+          "study_type": "Industry technical report / officially certified benchmark result",
+          "doi": null,
+          "arxiv_id": null
+        },
+        {
+          "title": "Olympiad-level formal mathematical reasoning with reinforcement learning",
+          "url": "https://www.nature.com/articles/s41586-025-09833-y",
+          "year": 2025,
+          "key_finding": "Peer-reviewed Nature account of the AlphaProof approach: AlphaZero-style RL over millions of auto-formalized problems plus test-time RL, grounded in Lean.",
+          "study_type": "Peer-reviewed journal article",
+          "doi": "10.1038/s41586-025-09833-y",
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "causal_claim": "AI proof assistants let mathematicians formalize and verify proofs dramatically faster, producing more machine-checked (verified) mathematics.",
+      "domain": "Scientific Research",
+      "type": "Benefit",
+      "evidence_level": "Moderate",
+      "gap": 1,
+      "gap_type": "Needs Capital",
+      "impact_scale": "Moderate",
+      "impact_estimate": "Concrete formalization wins: Tao's 2023 Lean formalization of the Polynomial Freiman-Ruzsa conjecture; the strong Prime Number Theorem formalization, stalled after 18+ months of expert effort, completed in ~3 weeks with the Gauss system (Math Inc.); the Equational Theories Project (4694 laws) used AI/Copilot to speed Lean proof writing.",
+      "time_horizon": "Near-term",
+      "value_if_we_stop_here": "Large",
+      "who_benefits": "Research mathematicians (especially those adopting Lean/Coq), formal-methods and program-verification communities, and downstream regulated industries needing checkable proofs.",
+      "key_bottleneck": "Autoformalization quality and coverage; small base of mathematicians who use proof assistants; libraries (mathlib) still incomplete relative to the research frontier.",
+      "ai_changes_this": "Partially — AI accelerates the translation/grunt work of formalization and proof search, but a human still drives the mathematics and adoption of proof assistants is a human/cultural bottleneck.",
+      "key_evidence": "Tao's blog posts on Lean + AI formalization; reports of the strong PNT formalization compressed to weeks; AI for Math fund description of autoformalization tooling.",
+      "investment_level": "Moderate",
+      "investment_notes": "Moderate (Renaissance Philanthropy + XTX Markets 'AI for Math' fund ~$9.2M, Dec 2024, explicitly for autoformalization tooling/datasets/field-building; plus academic mathlib/Lean community effort and some lab tooling). This is the connective-infrastructure layer and is far less funded than Step 1's frontier-model R&D — hence Needs Capital.",
+      "evidence_geography": "Global",
+      "transferability_discount": null,
+      "sources": [
+        {
+          "title": "AI for Math fund (What's new — Terence Tao)",
+          "url": "https://terrytao.wordpress.com/2024/12/05/ai-for-math-fund/",
+          "year": 2024,
+          "key_finding": "~$9.2M fund (Renaissance Philanthropy / XTX Markets) for autoformalization tools, formalized-theorem datasets, proof-assistant field-building, and connecting proof assistants to computer algebra.",
+          "study_type": "Expert/practitioner announcement",
+          "doi": null,
+          "arxiv_id": null
+        },
+        {
+          "title": "Major Breakthroughs in Lean 4-Based Auto-Formalized Mathematics",
+          "url": "https://www.cs.virginia.edu/~rmw7my/Courses/AgenticAISpring2026/Major%20Breakthroughs%20in%20Lean%204-Based%20Auto-Formalized%20Mathematics.html",
+          "year": 2025,
+          "key_finding": "Documents the Gauss/Math Inc. completion of the strong Prime Number Theorem Lean formalization in ~3 weeks after 18+ months of stalled human effort, and multiple gold-equivalent Lean-verified IMO systems.",
+          "study_type": "Course survey / secondary synthesis",
+          "doi": null,
+          "arxiv_id": null
+        },
+        {
+          "title": "The equational theories project: a brief tour (What's new — Terence Tao)",
+          "url": "https://terrytao.wordpress.com/2024/10/12/the-equational-theories-project-a-brief-tour/",
+          "year": 2024,
+          "key_finding": "Collaborative project mapping implications among 4694 equational laws using Lean plus AI tools (Copilot) to speed proof and code writing — a concrete case of AI-assisted verified mathematics at scale.",
+          "study_type": "Practitioner case report",
+          "doi": null,
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "causal_claim": "Competition/benchmark and formalization capability transfers to OPEN research-level mathematics — AI meaningfully helps prove genuinely new, non-self-contained research results.",
+      "domain": "Scientific Research",
+      "type": "Benefit",
+      "evidence_level": "Speculative",
+      "gap": 1,
+      "gap_type": "Needs Evidence + Time",
+      "impact_scale": "Moderate",
+      "impact_estimate": "Best models solve <2% of FrontierMath initially and ~17% (o4-mini, high reasoning, 2025) on the broader benchmark; on Tier 4 (research-level) and the 'Open Problems' set, none of the unsolved problems had been solved by AI as of early 2026. Studies of original/unpublished research problems report <10% single-attempt success. Counter-signals (AlphaEvolve improving 23/67 research problems; AI-led Erdős-problem solutions) exist but are lab-reported, contested, and often best-tool-non-public.",
+      "time_horizon": "Long-term",
+      "value_if_we_stop_here": "Large",
+      "who_benefits": "Research mathematicians and, indirectly, the sciences that consume new mathematics — but only IF the transfer holds, which is the unproven part.",
+      "key_bottleneck": "Creativity / 'theory building' and literature synthesis: research problems are not self-contained; expert consensus is that autonomous theory building is currently out of reach. This is the load-bearing weak link.",
+      "ai_changes_this": "Unknown — the central open empirical question; current evidence says AI helps with sub-tasks under human direction but does not yet drive research-level discovery.",
+      "key_evidence": "FrontierMath results (Epoch AI); reports that leading models cannot solve original research problems in one attempt; expert statements that 'theory building is completely out of reach right now.'",
+      "investment_level": "Moderate",
+      "investment_notes": "Moderate (frontier labs are spending heavily on capability generally, but capital specifically targeting research-level transfer and its measurement — open evaluation, research-workflow studies — is thin; the AI for Math Initiative directs DeepMind tools + Google.org funding at five institutions, but rigorous independent evidence generation is underfunded). AI-directed research-transfer capital only; broad math-AI R&D not counted here.",
+      "evidence_geography": "Global",
+      "transferability_discount": null,
+      "sources": [
+        {
+          "title": "FrontierMath: Evaluating advanced mathematical reasoning in AI (Epoch AI)",
+          "url": "https://epoch.ai/frontiermath",
+          "year": 2025,
+          "key_finding": "Research-grade benchmark of 350 novel, unpublished problems (Tier 4 = research-level) plus unsolved 'Open Problems'; leading models solve a small fraction and no Open Problem had been solved by AI as of its tracking.",
+          "study_type": "Independent benchmark (Epoch AI + 70+ mathematicians)",
+          "doi": null,
+          "arxiv_id": "2411.04872"
+        },
+        {
+          "title": "Leading AI models struggle to solve original math problems",
+          "url": "https://phys.org/news/2026-02-ai-struggle-math-problems.html",
+          "year": 2026,
+          "key_finding": "Tested on original unpublished research problems across fields, leading models could not solve them in a single attempt (sub-10% range), indicating they are unreliable as autonomous research-math agents.",
+          "study_type": "Science journalism reporting on evaluation study",
+          "doi": null,
+          "arxiv_id": null
+        },
+        {
+          "title": "AI's math problem: FrontierMath benchmark shows how far technology still has to go (VentureBeat)",
+          "url": "https://venturebeat.com/ai/ais-math-problem-frontiermath-benchmark-shows-how-far-technology-still-has-to-go",
+          "year": 2024,
+          "key_finding": "Models near-perfect on GSM-8k/MATH solve under 2% of FrontierMath, illustrating the sharp gap between competition/textbook math and research-level reasoning.",
+          "study_type": "Science journalism / benchmark analysis",
+          "doi": null,
+          "arxiv_id": null
+        },
+        {
+          "title": "AI-led solutions of Erdős problems spark debate over the future of mathematics (Physics World)",
+          "url": "https://physicsworld.com/a/ai-led-solutions-of-erdos-problems-spark-debate-over-the-future-of-mathematics/",
+          "year": 2025,
+          "key_finding": "Reports both promising AI-assisted progress on known problems and substantial expert debate/skepticism about whether this constitutes genuine research-level mathematical discovery.",
+          "study_type": "Science journalism (FOR-and-AGAINST debate)",
+          "doi": null,
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "causal_claim": "A larger and more reliably verified body of mathematics improves rigor, reproducibility, and the dependability of the mathematical results other sciences build on.",
+      "domain": "Scientific Research",
+      "type": "Benefit",
+      "evidence_level": "Speculative",
+      "gap": 0,
+      "gap_type": "Needs Time",
+      "impact_scale": "Moderate",
+      "impact_estimate": "Qualitative: formal verification is argued to be becoming a new standard of rigor, catching errors and strengthening reproducibility (analogous to formally verified flight-control software). No quantitative estimate exists of how much verified-math volume changes downstream scientific reliability.",
+      "time_horizon": "Long-term",
+      "who_benefits": "Scientists and engineers who rely on mathematical results (physics, CS/cryptography, engineering), plus the mathematics community via higher-trust literature.",
+      "key_bottleneck": "Verification raises rigor of KNOWN results but does not by itself generate the NEW mathematics science needs; adoption of formal methods across the literature is partial; the link from 'more verified math' to 'better science' is plausible but untested at the level of scientific outcomes.",
+      "ai_changes_this": "Partially — AI lowers the cost of formal verification, but whether higher rigor translates into better downstream science is a structural/sociological question AI does not resolve.",
+      "key_evidence": "CACM / Avigad 'Formally Verified Mathematics' on proof assistants as the emerging standard of rigor; general formal-verification literature on assurance and reproducibility.",
+      "investment_level": "Light",
+      "investment_notes": "Light (formal-methods academic research + mathlib community + some program-verification industry spillover; no major dedicated funding stream connects 'verified math volume' to 'science reliability'). AI-relevant verification tooling only; broad software formal-verification industry not counted toward this specific link.",
+      "evidence_geography": "Global",
+      "transferability_discount": null,
+      "sources": [
+        {
+          "title": "Formally Verified Mathematics (Communications of the ACM / Avigad)",
+          "url": "https://www.andrew.cmu.edu/user/avigad/Papers/cacm.pdf",
+          "year": 2014,
+          "key_finding": "Proof assistants can check formal derivations and could become a new standard of rigor in mathematics, increasing the reliability of mathematical claims.",
+          "study_type": "Peer-reviewed perspective / survey",
+          "doi": "10.1145/2591012",
+          "arxiv_id": null
+        },
+        {
+          "title": "Formal verification — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Formal_verification",
+          "year": 2025,
+          "key_finding": "Formal verification provides high-assurance, error-absence guarantees in critical applications (e.g., flight-control software), supporting reproducibility/rigor arguments by analogy.",
+          "study_type": "Reference synthesis",
+          "doi": null,
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "causal_claim": "More verified/accelerated mathematics produces 'stronger foundations for science' — a measurable, attributable improvement in the broader scientific enterprise.",
+      "domain": "Scientific Research",
+      "type": "Benefit",
+      "evidence_level": "None",
+      "gap": 1,
+      "gap_type": "Needs Evidence + Time",
+      "impact_scale": "Large",
+      "impact_estimate": "No measurement framework exists. Scientific progress is multi-causal (theory, instrumentation, compute, funding, talent), the feedback loop from new/verified mathematics to scientific advance is decades long, and there is no metric that isolates mathematics' marginal contribution — let alone AI-math's contribution to it. The end-state is, on current evidence, unattributable.",
+      "time_horizon": "Long-term",
+      "value_if_we_stop_here": "Transformational",
+      "who_benefits": "The entire scientific enterprise and society in principle — but the benefit is diffuse, long-horizon, and cannot today be traced back to AI math assistance.",
+      "key_bottleneck": "Attribution and measurement: 'stronger foundations for science' is a diffuse societal end-state with no isolating metric and a multi-decade lag; this is where the chain effectively breaks for evidence purposes.",
+      "ai_changes_this": "Unknown — AI may contribute upstream, but the end-state outcome cannot be attributed to AI (or even to mathematics specifically) with current methods.",
+      "key_evidence": "No direct study links AI-assisted/verified mathematics to measurable improvements in downstream science; this step is assumed, not tested. Supporting context only: formal-verification rigor literature (Step 4) and historical (untestable) claims that mathematical advances underpin science.",
+      "investment_level": "Minimal/None",
+      "investment_notes": "Minimal/None (no funder is measuring or targeting the math-to-science foundations link as such; the closest is general science-of-science research, which is not AI-math-specific). Effectively unfunded as a measurable causal link.",
+      "evidence_geography": "Global",
+      "transferability_discount": null,
+      "sources": [
+        {
+          "title": "Notes on a Path to AI Assistance in Mathematical Reasoning",
+          "url": "https://arxiv.org/pdf/2310.02896",
+          "year": 2023,
+          "key_finding": "Frames AI's plausible role as ASSISTANCE in mathematical reasoning rather than autonomous discovery, underscoring that downstream 'foundations for science' impact is aspirational and unevidenced at the outcome level.",
+          "study_type": "Expert position / perspective paper",
+          "doi": null,
+          "arxiv_id": "2310.02896"
+        }
+      ]
+    }
+  ]
+}

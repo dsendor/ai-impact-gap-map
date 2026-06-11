@@ -1,26 +1,49 @@
 @import "tailwindcss";
 
+/* Gap Map Platform — funder-grade dark theme.
+   Evidence palette matches the Causal DAG prototype (methodology canonical). */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #0b0e14;
+  --surface: #131722;
+  --surface-2: #1a2030;
+  --border: #262d3d;
+  --foreground: #e6e9ef;
+  --muted: #9aa3b2;
+  --muted-2: #6b7484;
+  --accent: #4f8cff;
+
+  --ev-strong: #2d8a4e;
+  --ev-moderate: #c9a227;
+  --ev-speculative: #d4652a;
+  --ev-none: #c0392b;
+
+  --benefit: #2d8a4e;
+  --harm: #c0392b;
+  --mitigation: #4f8cff;
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
   --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
+
+/* thin scrollbars in panels */
+.panel-scroll::-webkit-scrollbar { height: 8px; width: 8px; }
+.panel-scroll::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+
+/* React Flow dark surface */
+.react-flow__attribution { display: none; }

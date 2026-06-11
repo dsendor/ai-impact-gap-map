@@ -1,0 +1,59 @@
+'use client';
+
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import type { MapInstance } from '@/lib/types';
+
+export function Nav({ maps }: { maps: MapInstance[] }) {
+  const pathname = usePathname();
+  const links = [
+    { href: '/', label: 'Overview' },
+    { href: '/workbench', label: 'Weights Workbench' },
+    { href: '/review', label: 'Decision Review' },
+    { href: '/methodology', label: 'Methodology' },
+  ];
+  return (
+    <header className="sticky top-0 z-20 border-b border-border bg-background/85 backdrop-blur">
+      <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-x-6 gap-y-2 px-5 py-3">
+        <Link href="/" className="font-semibold tracking-tight">
+          Gap Map<span className="text-accent"> Platform</span>
+        </Link>
+        <nav className="flex items-center gap-1 text-sm">
+          {links.map((l) => {
+            const active = l.href === '/' ? pathname === '/' : pathname.startsWith(l.href);
+            return (
+              <Link
+                key={l.href}
+                href={l.href}
+                className={`rounded-md px-3 py-1.5 ${
+                  active ? 'bg-surface-2 text-foreground' : 'text-muted hover:text-foreground'
+                }`}
+              >
+                {l.label}
+              </Link>
+            );
+          })}
+        </nav>
+        <div className="ml-auto flex items-center gap-1 text-sm">
+          {maps.map((m) => {
+            const active = pathname.startsWith(`/${m.id}`);
+            return (
+              <Link
+                key={m.id}
+                href={`/${m.id}`}
+                className={`rounded-md border px-3 py-1.5 ${
+                  active
+                    ? 'border-accent/60 bg-accent/10 text-foreground'
+                    : 'border-border text-muted hover:text-foreground'
+                }`}
+                title={m.description ?? ''}
+              >
+                {m.name}
+              </Link>
+            );
+          })}
+        </div>
+      </div>
+    </header>
+  );
+}
