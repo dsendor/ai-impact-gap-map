@@ -1,10 +1,10 @@
 {
   "meta": {
-    "exportedAt": "2026-06-11T01:39:51.099Z",
+    "exportedAt": "2026-06-11T01:42:50.476Z",
     "tocCount": 75,
     "claimCount": 71,
     "sourceCount": 201,
-    "decisionCount": 17
+    "decisionCount": 22
   },
   "maps": [
     {
@@ -8890,6 +8890,81 @@
       "madeBy": "claude-fable-5",
       "tocId": null,
       "createdAt": "2026-06-11 01:39:51"
+    },
+    {
+      "id": 18,
+      "map": null,
+      "type": "fallback",
+      "decision": "Tier 2 Generated Reports: SHIPPED (markdown). State-of-the-Gap + 5 funder briefs per map under reports/. PDF generation not attempted (the named fallback is markdown-only).",
+      "rationale": "Markdown reports are the reliable, version-controlled deliverable; PDF adds a brittle dependency for little funder value at preview stage. Every brief links evidence and quotes the skeptical review honestly.",
+      "runnerUp": "Headless-Chrome PDF export.",
+      "confidence": "high",
+      "reversalCondition": "Add a print stylesheet or md->PDF step if David wants PDF handouts.",
+      "reviewStatus": "approved",
+      "aggregateImpact": "low",
+      "madeBy": "claude-fable-5",
+      "tocId": null,
+      "createdAt": "2026-06-11 01:42:50"
+    },
+    {
+      "id": 19,
+      "map": null,
+      "type": "fallback",
+      "decision": "Tier 2 Cross-map comparison + Tier 3 Trajectory dashboard v0: SHIPPED (/compare, /trajectory). Allocation optimizer ships as its named fallback — the ranked expected-impact table on /compare.",
+      "rationale": "Cross-map comparison and the trajectory frame are core to the funder story and low-risk. A full allocation optimizer (portfolio LP under a budget) is high-effort and its named fallback (ranked EV table) already answers \"where should the next dollar go\".",
+      "runnerUp": "Full portfolio optimizer with a budget constraint.",
+      "confidence": "medium",
+      "reversalCondition": "Build the optimizer if David wants explicit budget-constrained allocation across maps.",
+      "reviewStatus": "pending",
+      "aggregateImpact": "medium",
+      "madeBy": "claude-fable-5",
+      "tocId": null,
+      "createdAt": "2026-06-11 01:42:50"
+    },
+    {
+      "id": 20,
+      "map": null,
+      "type": "fallback",
+      "decision": "Tier 2 Living map: SHIPPED as a scheduled GitHub Action (.github/workflows/living-map.yml) that re-validates citations, recomputes aggregates, appends a trajectory snapshot, and opens a PR — re-research stays manual to preserve the skeptical-review gate. Manual recipe in CLAUDE.md is the documented fallback.",
+      "rationale": "Automating only the gate-safe steps (validation/aggregation/snapshot) is correct; unattended re-rating would bypass skeptical review. The action proves the living-map loop without risking credibility.",
+      "runnerUp": "Full unattended monthly re-research.",
+      "confidence": "high",
+      "reversalCondition": "Wire the agent pipeline into the action once a gated, auditable re-review flow exists.",
+      "reviewStatus": "pending",
+      "aggregateImpact": "low",
+      "madeBy": "claude-fable-5",
+      "tocId": null,
+      "createdAt": "2026-06-11 01:42:50"
+    },
+    {
+      "id": 21,
+      "map": null,
+      "type": "fallback",
+      "decision": "Tier 2 Ask-the-Map: FALLBACK taken (no ANTHROPIC_API_KEY provided at runtime, preview-only). Guided exploration is served by the opportunity scatter + ready-to-fund/needs-evidence boards + cross-map ranked table instead of NL Q&A.",
+      "rationale": "The feature needs a runtime key the run was not given; the plan names guided filter flows as the fallback. Shipping a broken chat box would be worse than the working guided views.",
+      "runnerUp": "Stub an /api/ask route requiring a key at deploy time.",
+      "confidence": "high",
+      "reversalCondition": "Add ANTHROPIC_API_KEY in Vercel and implement the /api/ask route to enable NL Q&A.",
+      "reviewStatus": "pending",
+      "aggregateImpact": "medium",
+      "madeBy": "claude-fable-5",
+      "tocId": null,
+      "createdAt": "2026-06-11 01:42:50"
+    },
+    {
+      "id": 22,
+      "map": null,
+      "type": "fallback",
+      "decision": "Tier 2 Persona modes + Embeddable widgets, Tier 3 Personal impact flow: FALLBACKS taken/deferred. One general funder-grade view with consistent navigation carries the persona idea; share-image/embeds deferred to screenshots; the personal-impact flow is represented by the persona framing in the Product Brief, not built this run.",
+      "rationale": "Strict map priority front-loaded research + Tier 1 across three maps + reports. These remaining Tier 2/3 items are lowest-value-per-token here and all have named fallbacks; building them thinly would dilute quality.",
+      "runnerUp": "Spend remaining capacity building thin versions of all three.",
+      "confidence": "medium",
+      "reversalCondition": "Pick up persona modes first next run — cheap and high-signal for funder vs newcomer audiences.",
+      "reviewStatus": "pending",
+      "aggregateImpact": "low",
+      "madeBy": "claude-fable-5",
+      "tocId": null,
+      "createdAt": "2026-06-11 01:42:50"
     }
   ],
   "parameters": [

@@ -1,0 +1,48 @@
+# The living map (Tier 2). Scheduled monthly drift-detection + refresh.
+# This automates ONLY the parts that are safe without a human in the loop:
+# it re-runs citation validation (links rot), recomputes aggregates from the
+# current parameter set, appends a fresh trajectory snapshot, and opens a PR with
+# the diff. Re-RESEARCH (new evidence, new skeptical reviews) stays manual — it
+# requires the agent run documented in CLAUDE.md — because unattended re-rating
+# would bypass the skeptical-review gate.
+#
+# Fallback (if this job is ever disabled): the manual re-run recipe in CLAUDE.md.
+
+name: living-map (monthly refresh)
+
+on:
+  schedule:
+    - cron: '0 6 1 * *' # 06:00 UTC on the 1st of each month
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Re-validate citations (link rot detection)
+        run: node engine/validate-citations.mjs --all || true
+      - name: Recompute aggregates + append trajectory snapshot
+        run: node engine/aggregate.mjs --date "$(date +%F)"
+      - name: Regenerate dashboard JSON
+        run: node engine/export.mjs
+      - name: Regenerate reports
+        run: node engine/report.mjs
+      - name: Open refresh PR
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: living-map/refresh-${{ github.run_number }}
+          title: 'Living map: monthly refresh ${{ github.run_number }}'
+          commit-message: 'chore(living-map): monthly citation re-check + aggregate/trajectory refresh'
+          body: |
+            Automated monthly refresh (citation re-validation, aggregate recompute,
+            new trajectory snapshot, regenerated reports). Re-research is NOT included —
+            run the agent pipeline in CLAUDE.md for new evidence and skeptical reviews.
+            Review the trajectory delta and any newly-flagged citations before merging.
