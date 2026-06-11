@@ -1,10 +1,10 @@
 {
   "meta": {
-    "exportedAt": "2026-06-11T00:54:15.564Z",
+    "exportedAt": "2026-06-11T01:00:34.490Z",
     "tocCount": 0,
     "claimCount": 0,
     "sourceCount": 0,
-    "decisionCount": 5
+    "decisionCount": 9
   },
   "maps": [
     {
@@ -109,9 +109,280 @@
       "madeBy": "claude-fable-5",
       "tocId": null,
       "createdAt": "2026-06-11 00:54:03"
+    },
+    {
+      "id": 6,
+      "map": null,
+      "type": "aggregation-design",
+      "decision": "Adopt Design A: per-step success probability sampled from IPCC-anchored evidence-tier ranges, chain probability = serial product of steps, chain-negating uncontrolled confounders apply one shared survival factor, validity-modifier steps are sampled as ordinary links but flagged, transferability discount multiplies the relevant step. Run a 10k-draw Monte Carlo client-side from precomputed per-claim tiers + the live parameter set, reporting P10/P50/P90. Compute Design B (weakest-link probability) ALONGSIDE as a transparency bound shown next to every chain. Expected-impact index = chain success probability x impact-scale weight (log-scale people-affected anchors).",
+      "rationale": "Aggregation sprint (research-log/aggregation-sprint.md) found a Bayesian network reduces exactly to serial multiplication for serial chains under conditional independence, so a full BN is overkill at n=10-50; shared confounders are handled far more transparently by a single visible survival factor. GiveWell practice (subjective P25/P75, replicability haircut, optimizer-curse warning) validates ranges over point estimates. Pindyck warns Monte Carlo cannot launder arbitrary structure into knowledge -> every mapping is a live, editable Weights Workbench parameter and outputs are always ranges. Weakest-link alongside gives funders the GRADE-style bound they expect.",
+      "runnerUp": "Full Bayesian network with explicit confounder nodes (Design C) — more expressive but opaque to funders, heavy to run client-side, and unjustified at this chain count.",
+      "confidence": "high",
+      "reversalCondition": "If chains routinely share confounders across MORE than one link in ways that materially change rankings, revisit Design C for those chains specifically. If calibration data later shows tier ranges are miscalibrated, retune the parameters (no code change needed).",
+      "reviewStatus": "pending",
+      "aggregateImpact": "high",
+      "madeBy": "claude-fable-5",
+      "tocId": null,
+      "createdAt": "2026-06-11 00:59:09"
+    },
+    {
+      "id": 7,
+      "map": null,
+      "type": "probability-mapping",
+      "decision": "Evidence-tier -> per-step success-probability range [P10,P50,P90]: Strong [0.75,0.86,0.94], Moderate [0.55,0.70,0.83], Speculative [0.25,0.45,0.66], None [0.05,0.25,0.60]. None is a WIDE DIFFUSE band, never zero.",
+      "rationale": "Anchored to the IPCC calibrated likelihood scale (Very likely >=0.90, Likely >=0.66, About as likely as not 0.33-0.66). Strong ~ very likely region, Moderate ~ likely, Speculative ~ as-likely-as-not skewed low. None must not collapse a chain to zero (the sprint flagged this as the single biggest correctness trap) so it is a high-variance band centered low but spanning to 0.60.",
+      "runnerUp": "Linear 0.9/0.7/0.5/0.3 point estimates with fixed +/-0.1 — rejected because point estimates invite spurious precision and a symmetric band on None is indefensible.",
+      "confidence": "medium",
+      "reversalCondition": "Retune against any future calibration/backtest data; these are Workbench parameters labeled AI-set pending review, so reversal is a value edit.",
+      "reviewStatus": "pending",
+      "aggregateImpact": "high",
+      "madeBy": "claude-fable-5",
+      "tocId": null,
+      "createdAt": "2026-06-11 00:59:09"
+    },
+    {
+      "id": 8,
+      "map": null,
+      "type": "normative-weight",
+      "decision": "Default impact-scale weights (people-equivalent, log-spaced) [low,central,high]: Transformational [100M,300M,1B], Large [10M,30M,100M], Moderate [1M,3M,10M], Small [0.1M,0.3M,1M]. Type sign: Benefit +1, Mitigation +0.5, Harm -1. Domain weights default 1.0. Presets: global-default (all 1.0), harm-weighted (Harm sign -2), sa-local-priorities (Healthcare/Agriculture-Water/Government boosted 1.5x).",
+      "rationale": "Methodology & Scoring Guide thresholds are explicit population bands; log-spacing preserves order-of-magnitude separation that is the whole point of the Impact Scale. Sign weights let the map hold benefits and harms in tension. All are normative -> all live in the Workbench labeled AI-set pending review.",
+      "runnerUp": "A 1/10/100/1000 abstract point scale — rejected because grounding in people-affected makes the expected-impact index interpretable to funders.",
+      "confidence": "medium",
+      "reversalCondition": "David adjusts any weight live in the Workbench; harm-weighted and SA presets exist precisely so review is a comparison, not a yes/no.",
+      "reviewStatus": "pending",
+      "aggregateImpact": "high",
+      "madeBy": "claude-fable-5",
+      "tocId": null,
+      "createdAt": "2026-06-11 00:59:09"
+    },
+    {
+      "id": 9,
+      "map": null,
+      "type": "transferability",
+      "decision": "Transferability probability factors: direct 1.0, adjacent 0.8, distant 0.55 (applied multiplicatively to the affected step probability). Investment levels are never transferred.",
+      "rationale": "Per methodology/transferability.md. Conservative defaults; flagged as the #1 South-Africa-map ledger item to review per the v3 plan risk table.",
+      "runnerUp": "No discount (treat foreign evidence at face value) — rejected as silently wrong for a geography-scoped map.",
+      "confidence": "low",
+      "reversalCondition": "Local evidence accumulation for the SA map should pull most claims toward direct, shrinking reliance on these factors; retune if SA reviewers judge them too harsh/lenient.",
+      "reviewStatus": "pending",
+      "aggregateImpact": "medium",
+      "madeBy": "claude-fable-5",
+      "tocId": null,
+      "createdAt": "2026-06-11 00:59:09"
     }
   ],
-  "parameters": [],
+  "parameters": [
+    {
+      "id": 1,
+      "map": null,
+      "category": "evidence-probability",
+      "key": "Strong",
+      "value": {
+        "low": 0.75,
+        "central": 0.86,
+        "high": 0.94
+      },
+      "label": "AI-set, pending review",
+      "description": "Per-step success probability when the causal link has Strong evidence (IPCC ~very likely).",
+      "rationale": null
+    },
+    {
+      "id": 2,
+      "map": null,
+      "category": "evidence-probability",
+      "key": "Moderate",
+      "value": {
+        "low": 0.55,
+        "central": 0.7,
+        "high": 0.83
+      },
+      "label": "AI-set, pending review",
+      "description": "Moderate evidence (IPCC ~likely).",
+      "rationale": null
+    },
+    {
+      "id": 3,
+      "map": null,
+      "category": "evidence-probability",
+      "key": "Speculative",
+      "value": {
+        "low": 0.25,
+        "central": 0.45,
+        "high": 0.66
+      },
+      "label": "AI-set, pending review",
+      "description": "Speculative evidence (about as likely as not, skewed low).",
+      "rationale": null
+    },
+    {
+      "id": 4,
+      "map": null,
+      "category": "evidence-probability",
+      "key": "None",
+      "value": {
+        "low": 0.05,
+        "central": 0.25,
+        "high": 0.6
+      },
+      "label": "AI-set, pending review",
+      "description": "No evidence: wide diffuse band, never zero. Collapsing None to 0 would zero out whole chains.",
+      "rationale": null
+    },
+    {
+      "id": 5,
+      "map": null,
+      "category": "simulation",
+      "key": "chain_negating_confounder_factor",
+      "value": {
+        "low": 0.55,
+        "central": 0.72,
+        "high": 0.88
+      },
+      "label": "AI-set, pending review",
+      "description": "Survival factor applied once when a chain has >=1 uncontrolled chain-negating confounder.",
+      "rationale": null
+    },
+    {
+      "id": 6,
+      "map": null,
+      "category": "simulation",
+      "key": "monte_carlo_draws",
+      "value": {
+        "value": 10000
+      },
+      "label": "AI-set, pending review",
+      "description": "Monte Carlo sample count for client-side recompute.",
+      "rationale": null
+    },
+    {
+      "id": 7,
+      "map": null,
+      "category": "normative-weight",
+      "key": "impact.Transformational",
+      "value": {
+        "low": 100000000,
+        "central": 300000000,
+        "high": 1000000000
+      },
+      "label": "AI-set, pending review",
+      "description": "People-equivalent weight for Transformational impact (100M+).",
+      "rationale": null
+    },
+    {
+      "id": 8,
+      "map": null,
+      "category": "normative-weight",
+      "key": "impact.Large",
+      "value": {
+        "low": 10000000,
+        "central": 30000000,
+        "high": 100000000
+      },
+      "label": "AI-set, pending review",
+      "description": "Large impact (10M-100M).",
+      "rationale": null
+    },
+    {
+      "id": 9,
+      "map": null,
+      "category": "normative-weight",
+      "key": "impact.Moderate",
+      "value": {
+        "low": 1000000,
+        "central": 3000000,
+        "high": 10000000
+      },
+      "label": "AI-set, pending review",
+      "description": "Moderate impact (1M-10M).",
+      "rationale": null
+    },
+    {
+      "id": 10,
+      "map": null,
+      "category": "normative-weight",
+      "key": "impact.Small",
+      "value": {
+        "low": 100000,
+        "central": 300000,
+        "high": 1000000
+      },
+      "label": "AI-set, pending review",
+      "description": "Small impact (<1M).",
+      "rationale": null
+    },
+    {
+      "id": 11,
+      "map": null,
+      "category": "normative-weight",
+      "key": "type.Benefit",
+      "value": {
+        "value": 1
+      },
+      "label": "AI-set, pending review",
+      "description": "Sign/weight applied to Benefit ToCs in net aggregation.",
+      "rationale": null
+    },
+    {
+      "id": 12,
+      "map": null,
+      "category": "normative-weight",
+      "key": "type.Mitigation",
+      "value": {
+        "value": 0.5
+      },
+      "label": "AI-set, pending review",
+      "description": "Weight for Mitigation ToCs.",
+      "rationale": null
+    },
+    {
+      "id": 13,
+      "map": null,
+      "category": "normative-weight",
+      "key": "type.Harm",
+      "value": {
+        "value": -1
+      },
+      "label": "AI-set, pending review",
+      "description": "Sign/weight for Harm ToCs (negative). Harm-weighted preset uses -2.",
+      "rationale": null
+    },
+    {
+      "id": 14,
+      "map": null,
+      "category": "transferability-discount",
+      "key": "direct",
+      "value": {
+        "value": 1
+      },
+      "label": "AI-set, pending review",
+      "description": "No discount: evidence from the target geography.",
+      "rationale": null
+    },
+    {
+      "id": 15,
+      "map": null,
+      "category": "transferability-discount",
+      "key": "adjacent",
+      "value": {
+        "value": 0.8
+      },
+      "label": "AI-set, pending review",
+      "description": "Mechanism-critical conditions match; cap at Moderate.",
+      "rationale": null
+    },
+    {
+      "id": 16,
+      "map": null,
+      "category": "transferability-discount",
+      "key": "distant",
+      "value": {
+        "value": 0.55
+      },
+      "label": "AI-set, pending review",
+      "description": "Context differs on a mechanism-critical condition; cap at Speculative.",
+      "rationale": null
+    }
+  ],
   "mapAggregates": [],
   "timeseries": []
 }
