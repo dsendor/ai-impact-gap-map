@@ -1,0 +1,284 @@
+{
+  "theory_of_change": "AI Low-Resource-Language Tutoring → Learning Outcomes → Reduced Inequality",
+  "map_instance": "south-africa",
+  "domain": "Education",
+  "type": "Benefit",
+  "model_used": "claude-fable-5",
+  "status": "research-complete",
+  "refusal_count": 0,
+  "evidence_geography": "Mixed (Global/Global-North AI-tutoring efficacy; South Africa for the reading crisis, language-NLP, access, and inequality steps)",
+  "impact_scale": "Large",
+  "achievable_impact_scale": "Moderate",
+  "impact_estimate": "Addressable population: ~13 million learners in South Africa's public-school system, of whom the under-served majority (roughly the 75-80% in no-fee quintile 1-3 schools, predominantly African-language home speakers) are the target. Reading-crisis anchor: PIRLS 2021 found 81% of Grade 4 learners cannot read for meaning in any language (up from 78% in 2016) — of ~1.1M Grade 4s, ~914,000 could not understand what they read; isiZulu (267) and Sesotho (258) learners scored far below Afrikaans (387) and English (382). The 2030 Reading Panel reports ~80% of Grade 3 learners cannot read for meaning. Source anchors: PIRLS 2021 (UP/Centre for Evaluation & Assessment); 2030 Reading Panel. The 'reduced inequality' endpoint is essentially unquantifiable/unattributable to any single tutoring intervention.",
+  "weakest_evidence_level": "None",
+  "primary_gap_type": "Needs Evidence + Capital",
+  "investment_level": "Light",
+  "time_horizon": "Long-term",
+  "num_steps": 5,
+  "num_gaps": 4,
+  "chain_narrative": "This chain claims AI tutoring/literacy tools delivered in South Africa's low-resource official languages (isiZulu, isiXhosa, Sepedi, etc.) will lift learning outcomes for under-served learners and thereby narrow the country's extreme educational inequality, addressing a reading crisis in which 81% of Grade 4 learners cannot read for meaning. Evidence is strongest at the front and far end as GENERIC facts: AI tutoring produces real learning gains in global and adjacent-African settings (e.g., 0.36 SD in the Ghana Rori RCT; ~0.5 pooled meta-analytic effect), and SA's inequality and reading crisis are exhaustively documented. The chain breaks decisively in the middle: virtually no AI-tutoring efficacy evidence exists IN SA low-resource languages, and the mechanism it depends on — usable NLP/LLM quality in isiZulu/isiXhosa — is demonstrably weak (commercial LLMs lag English by ~45% on average on African languages, with isiZulu among the worst on generative tasks like translation). Two further gates — device/connectivity access for the poorest learners (only ~10% of rural households have internet; many depend on entry-level smartphones) and teacher integration into multilingual classrooms — must also hold. The realized, evidenced impact today is therefore a plausible-but-untested Moderate benefit conditional on solving non-AI problems (language tech, access, teaching), not a demonstrated path to reduced inequality.",
+  "investable_insight": "The load-bearing gap is NOT generic AI-tutoring capability (which is well-evidenced globally) and NOT awareness of SA's reading crisis (exhaustively documented) — it is the missing low-resource-language NLP foundation plus the missing local efficacy evidence. A funder should target two things at the Step 2/Step 4 break: (1) capital for open, high-quality isiZulu/isiXhosa/Sepedi language resources and tutoring models, building on SADiLaR's national infrastructure and the UCT-led multi-university effort to build LLMs for isiXhosa, isiZulu and Sepedi; and (2) a local RCT — a 'Funda Wande / EGRS-style' randomized evaluation of an AI mother-tongue literacy tool in no-fee Eastern Cape/KZN/Limpopo schools, measuring early-grade reading gains against an active control. Estimated in-country range: roughly $5-20M (philanthropy + DSI/DBE co-funding) to build the language-tech base and run a credible 2-3 year evaluation — small relative to the ~$0 currently spent proving AI tutoring works in an SA language.",
+  "investment_case": "AI tutoring demonstrably raises learning outcomes — but almost none of that evidence is in South Africa's African languages, the AI can barely read those languages, and the poorest learners who most need it lack devices and connectivity. South Africa has a world-class language-tech body (SADiLaR) and proven local literacy programmes (Funda Wande) to build on, but no one is funding the language models or the local trial needed to show an AI tutor actually moves the needle on the reading crisis in isiZulu or isiXhosa — that is the cheap, high-leverage, currently-empty gap.",
+  "key_confounders": "1) CHAIN-NEGATING — Low-resource-language NLP quality gap: the entire chain assumes an AI tutor can teach competently IN isiZulu/isiXhosa/Sepedi, but commercial LLMs underperform on African languages by ~45% on average and isiZulu is among the worst on generative tasks; an English-medium tool (like Ghana's Rori) does not transfer to mother-tongue early-grade literacy, which is the actual SA need. If the AI cannot reliably read, generate, and assess in the target language, Steps 2-5 collapse. 2) CHAIN-NEGATING — Device/connectivity access: only ~10% of rural households have internet vs 66% urban; ~30% of the rural population lacks reliable internet; the poorest quintile 1-3 learners depend on entry-level smartphones or have no device, so the tool may reach exactly the wrong (already-advantaged) learners and WIDEN rather than narrow inequality. 3) CHAIN-NEGATING — Tutoring gains ≠ reduced systemic inequality: SA inequality is bimodal and structural (school quintiles, teacher quality, infrastructure, poverty), persists despite pro-poor spending, and a per-learner tutoring gain need not aggregate into a narrowed systemic gap; an unequally-distributed effective tool can be inequality-increasing. 4) Teacher-integration confounder: efficacy evidence is strongest when AI COMPLEMENTS (not replaces) good teaching, but SA's weakest schools also have the weakest teacher capacity, so the complement may be absent where the tool is most needed. 5) Transferability/contamination confounder: most cited efficacy is English/math/Global-North or adjacent-African (Ghana, India Mindspark), not SA mother-tongue literacy, inviting over-rating of Evidence Level if global numbers are imported at face value.",
+  "claims": [
+    {
+      "step": 1,
+      "causal_claim": "AI tutoring/literacy tools improve measurable learning outcomes for learners (general efficacy of the AI-tutoring mechanism).",
+      "domain": "Education",
+      "type": "Benefit",
+      "evidence_level": "Moderate",
+      "gap": 0,
+      "gap_type": "Not a Gap",
+      "impact_scale": "Large",
+      "impact_estimate": "Pooled meta-analytic effect of AI-based teaching on learning outcomes ~0.50 (random effects); the Ghana Rori conversational AI math tutor RCT showed ~0.36 SD gain (≈ an extra year of learning) on basic mobile devices at ~$5/student marginal cost; India's Mindspark personalised-software RCT raised test scores across all pupil groups cost-effectively. Effect sizes are highly context-dependent and largest when AI complements rather than replaces teaching.",
+      "time_horizon": "Established",
+      "value_if_we_stop_here": "Large",
+      "who_benefits": "Learners broadly, mostly evidenced in English-medium math/literacy in global and adjacent-African (Ghana, India) settings — NOT yet South African mother-tongue learners specifically.",
+      "key_bottleneck": "Context-dependence: effects vary widely by subject, language of instruction, teacher integration, and setting; the mechanism is proven generically but not for SA low-resource-language early-grade literacy.",
+      "ai_changes_this": "Yes — this IS the AI capability: personalised, adaptive, low-marginal-cost tutoring at scale is the core advance over a static textbook.",
+      "key_evidence": "Open Praxis meta-analysis (pooled effect ~0.50, Africa subgroup high but few studies); arXiv Ghana Rori RCT (0.36 SD); Mindspark India RCT.",
+      "investment_level": "Light",
+      "investment_notes": "Light (in-country only): SA edtech receives among the highest African seed-funding concentration but little is AI-tutoring R&D specifically; Injini (Cape Town EdTech accelerator) and a few funded startups (e.g., The Invigilator ~$11M, 2025; Enko Education) operate locally, but none is a proven AI mother-tongue tutor. Global VC and Ghana/India trial funding are NOT counted (not deployed in SA).",
+      "evidence_geography": "Global / Ghana / India (Global-North + adjacent-African)",
+      "transferability_discount": "adjacent",
+      "sources": [
+        {
+          "title": "Exploring the Impact of Artificial Intelligence in Advancing Smart Learning in Education: A Meta-Analysis with Statistical Evidence",
+          "url": "https://openpraxis.org/articles/10.55982/openpraxis.17.3.842",
+          "year": 2025,
+          "key_finding": "Random-effects pooled effect of AI-based teaching on overall learning outcomes ~0.503 (p<0.001); regional subgroup effects varied (Africa 0.982 but on few studies, North America 0.235), indicating real but highly heterogeneous, context-dependent gains.",
+          "study_type": "Meta-analysis",
+          "doi": "10.55982/openpraxis.17.3.842",
+          "arxiv_id": null
+        },
+        {
+          "title": "Effective and Scalable Math Support: Evidence on the Impact of an AI Tutor on Math Achievement in Ghana",
+          "url": "https://arxiv.org/pdf/2402.09809",
+          "year": 2024,
+          "key_finding": "RCT of the Rori conversational AI math tutor (English-medium, basic mobile devices, low bandwidth, ~$5/student) showed a statistically significant ~0.36 SD improvement in math, roughly an extra year of learning — adjacent-African but NOT in a local African language and NOT early-grade literacy.",
+          "study_type": "Randomized controlled trial",
+          "doi": null,
+          "arxiv_id": "2402.09809"
+        },
+        {
+          "title": "AI tutoring can safely and effectively support students: An exploratory RCT in UK classrooms",
+          "url": "https://arxiv.org/html/2512.23633v1",
+          "year": 2025,
+          "key_finding": "Exploratory RCT in UK classrooms finds AI tutoring can safely and effectively support students, reinforcing generic efficacy but in a Global-North, English-medium, well-resourced setting.",
+          "study_type": "Randomized controlled trial (exploratory)",
+          "doi": null,
+          "arxiv_id": "2512.23633"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "causal_claim": "AI tutoring tools can deliver effective instruction IN South Africa's low-resource official languages (isiZulu, isiXhosa, Sepedi, etc.) — i.e., NLP/LLM quality is adequate for mother-tongue tutoring and assessment.",
+      "domain": "Education",
+      "type": "Benefit",
+      "evidence_level": "None",
+      "gap": 1,
+      "gap_type": "Needs Evidence + Capital",
+      "impact_scale": "Large",
+      "impact_estimate": "Commercial LLMs underperform on African languages by ~45% on average vs English (AfroBench); isiZulu obtains among the poorest BLEU scores on machine translation due to morphological complexity and scarce data; models do far worse on generative tasks (translation, QA) than classification. No published evidence that any AI tutor effectively teaches early-grade literacy in an SA language. SADiLaR (national DSI-funded language-resource centre) and a 2026 UCT-led multi-university effort to build LLMs for isiXhosa, isiZulu and Sepedi are foundational but pre-tutoring.",
+      "time_horizon": "Medium-term",
+      "value_if_we_stop_here": "No Value",
+      "who_benefits": "If solved: African-language home-speaking learners in no-fee schools (the majority of SA learners). Currently no one — the capability does not yet exist at tutoring quality.",
+      "key_bottleneck": "Low-resource-language NLP quality (the mechanism-critical condition that differs from the Global-North/English settings where Step 1 evidence was generated): insufficient high-quality isiZulu/isiXhosa/Sepedi text and speech data, morphological complexity, and weak generative performance mean an AI tutor cannot yet reliably read, generate, or assess mother-tongue literacy. THIS IS THE LOAD-BEARING WEAK LINK that breaks transfer from global AI-tutoring evidence.",
+      "ai_changes_this": "Partially — better models/data could close the gap, but it requires deliberate low-resource-language R&D (data, fine-tuning, speech); generic English-trained AI does not solve it.",
+      "key_evidence": "AfroBench / 'How good are LLMs on African Languages?' (~45% gap); isiZulu MT BLEU studies; SADiLaR project pages; UCT 2026 national LLM effort.",
+      "investment_level": "Light",
+      "investment_notes": "Light (in-country only): SADiLaR is DSI/SARIR-funded national infrastructure building corpora and core NLP tools for SA languages, and a 2026 UCT-led multi-university consortium is building LLMs for isiXhosa/isiZulu/Sepedi — real but modest public/academic capital; effectively no commercial capital targets AI tutoring in these languages. This is the canonical Needs Evidence + Capital gap.",
+      "evidence_geography": "South Africa",
+      "transferability_discount": "direct",
+      "sources": [
+        {
+          "title": "AfroBench: How Good are Large Language Models on African Languages?",
+          "url": "https://arxiv.org/html/2311.07978v5",
+          "year": 2024,
+          "key_finding": "Across LLMs there is a large (~45% average) performance gap between high-resource languages (English) and African languages, and models do markedly worse on generative tasks (machine translation, QA) than on classification.",
+          "study_type": "Benchmark evaluation",
+          "doi": null,
+          "arxiv_id": "2311.07978"
+        },
+        {
+          "title": "Geographical Distance Is The New Hyperparameter: Finding the Optimal Pre-trained Language for English-isiZulu Machine Translation",
+          "url": "https://arxiv.org/pdf/2205.08621",
+          "year": 2022,
+          "key_finding": "Documents poor English-isiZulu machine-translation performance driven by isiZulu's morphological complexity and limited data, with isiZulu obtaining much poorer BLEU than other low-resource languages evaluated.",
+          "study_type": "NLP experimental study",
+          "doi": null,
+          "arxiv_id": "2205.08621"
+        },
+        {
+          "title": "SADiLaR Activities and Projects",
+          "url": "https://sadilar.org/en/sadilar-projects-2/",
+          "year": 2024,
+          "key_finding": "South African Centre for Digital Language Resources (DSI/SARIR-funded national infrastructure) builds corpora, lemmatizers, POS taggers, morphological analysers and resource grammars for all official SA languages including isiZulu, isiXhosa and Siswati — the foundational layer beneath any AI tutor, but not itself a tutoring system.",
+          "study_type": "Institutional / infrastructure programme",
+          "doi": null,
+          "arxiv_id": null
+        },
+        {
+          "title": "UCT researchers join national effort to build AI tools for African languages",
+          "url": "https://www.news.uct.ac.za/article/-2026-03-18-uct-researchers-join-national-effort-to-build-ai-tools-for-african-languages",
+          "year": 2026,
+          "key_finding": "A 2026 multi-university South African collaboration is building large language models for isiXhosa, isiZulu and Sepedi, confirming the language-tech foundation for tutoring is still being constructed rather than available.",
+          "study_type": "Research-programme announcement",
+          "doi": null,
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "causal_claim": "Under-served South African learners can actually access and use AI tutoring tools (sufficient device penetration, connectivity, and digital literacy in no-fee/rural schools).",
+      "domain": "Education",
+      "type": "Benefit",
+      "evidence_level": "Speculative",
+      "gap": 1,
+      "gap_type": "Needs Capital",
+      "impact_scale": "Large",
+      "impact_estimate": "By end-2024 ~74.7% of the SA population had internet access, but only ~10% of rural households vs ~66% urban; ~30% of the rural population lacks reliable internet. A 2018 assessment found only 4,675 of 23,471 schools had internet for teaching/learning. Low-income users are typically smartphone-only on entry-level devices and low-data platforms — the exact profile of the under-served target population.",
+      "time_horizon": "Medium-term",
+      "value_if_we_stop_here": "Low",
+      "who_benefits": "Learners with at least an entry-level smartphone and some connectivity — which systematically EXCLUDES the poorest rural quintile 1-3 learners the ToC most wants to reach.",
+      "key_bottleneck": "Device + connectivity divide concentrated exactly among the under-served target population; an effective tool gated behind access can reach already-advantaged learners and widen the gap.",
+      "ai_changes_this": "No — connectivity, devices, electricity and data cost are infrastructure/affordability problems AI does not solve; offline/low-data and basic-mobile designs (as in Ghana's Rori) only partly mitigate them.",
+      "key_evidence": "South Africa internet/digital-divide statistics 2024; Research ICT Africa / GTAC digital-inequality report; schools-connectivity assessment.",
+      "investment_level": "Moderate",
+      "investment_notes": "Moderate (in-country): government school-connectivity and universal-service programmes, provincial tablet rollouts, and telco/zero-rating efforts represent real SA capital, but coverage of the poorest schools remains thin and uneven; this is implementation/infrastructure capital, hence Needs Capital.",
+      "evidence_geography": "South Africa",
+      "transferability_discount": "direct",
+      "sources": [
+        {
+          "title": "Digital divide in South Africa (overview of access statistics)",
+          "url": "https://en.wikipedia.org/wiki/Digital_divide_in_South_Africa",
+          "year": 2025,
+          "key_finding": "Stark urban-rural access gap: roughly 10% of rural households have internet vs ~66% urban; low-income users are predominantly smartphone-only on entry-level devices, constraining access for the under-served target population.",
+          "study_type": "Reference synthesis of national statistics",
+          "doi": null,
+          "arxiv_id": null
+        },
+        {
+          "title": "Measuring, assessing and redressing digital inequality and data injustice on the continent (Research ICT Africa / GTAC)",
+          "url": "https://www.gtac.gov.za/wp-content/uploads/2024/09/Measuring-assessing-and-redressing-digital-inequality-and-data-injustice-on-the-continent_by-Alison-Gillwald-Research-ICT-Africa.pdf",
+          "year": 2024,
+          "key_finding": "Documents persistent digital inequality in South Africa/Africa — access, affordability and data-cost barriers fall hardest on poor and rural populations, the exact group the tutoring ToC targets.",
+          "study_type": "Policy research report",
+          "doi": null,
+          "arxiv_id": null
+        },
+        {
+          "title": "The digital divide at three disadvantaged secondary schools in Gauteng, South Africa",
+          "url": "https://scielo.org.za/scielo.php?pid=S2520-98682021000100010&script=sci_arttext",
+          "year": 2021,
+          "key_finding": "Case study of disadvantaged SA schools shows limited device access, connectivity and digital literacy among learners and teachers, undermining assumptions that digital tools reach under-served learners.",
+          "study_type": "Qualitative case study",
+          "doi": null,
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "causal_claim": "Delivered at scale in SA classrooms, AI mother-tongue tutoring produces real learning-outcome gains for under-served learners (teacher integration and fidelity hold in weak schools).",
+      "domain": "Education",
+      "type": "Benefit",
+      "evidence_level": "Speculative",
+      "gap": 1,
+      "gap_type": "Needs Evidence + Capital",
+      "impact_scale": "Large",
+      "impact_estimate": "Proxy evidence that structured mother-tongue early-grade interventions work in SA: Funda Wande's teacher-coaching + materials programme produced gains around 0.3 SD (≈ three-quarters of a year of learning) by 2022 across ~57 no-fee Eastern Cape schools / 10,000+ learners, with on-site coaching the active ingredient. But no AI tutor has been evaluated this way in an SA language; efficacy is strongest where AI complements good teaching, which is weakest in the target schools.",
+      "time_horizon": "Medium-term",
+      "value_if_we_stop_here": "Large",
+      "who_benefits": "Under-served early-grade learners in no-fee African-language-instruction schools — IF the tool works in-language (Step 2) and reaches them (Step 3) and is integrated by teachers.",
+      "key_bottleneck": "Teacher integration and fidelity in low-capacity schools: AI gains depend on complementing competent teaching, but SA's weakest schools have the weakest teacher capacity, so the complement may be absent exactly where the need is greatest; no SA-language AI-tutoring RCT exists.",
+      "ai_changes_this": "Partially — AI can supply scalable, consistent practice that scarce skilled teachers cannot, but it cannot by itself supply the teacher coaching, classroom routine and materials that the SA evidence (Funda Wande) shows are the active ingredients.",
+      "key_evidence": "Funda Wande impact evaluations (UCT/RISE); EGRS policy briefs (DBE) on learning gaps; SA reading-comprehension intervention systematic review.",
+      "investment_level": "Light",
+      "investment_notes": "Light (in-country): SA literacy NGOs (Funda Wande, funded by Allan Gray/Zenex/etc.) and DBE's Early Grade Reading Study represent real local capital for mother-tongue literacy, but essentially none of it funds AI-tutor delivery or its evaluation in SA languages — hence Needs Evidence + Capital.",
+      "evidence_geography": "South Africa",
+      "transferability_discount": "direct",
+      "sources": [
+        {
+          "title": "Impact evaluation of Funda Wande in-service teacher coaching intervention: Findings from the first year",
+          "url": "https://open.uct.ac.za/handle/11427/33862",
+          "year": 2021,
+          "key_finding": "Funda Wande mother-tongue teacher-coaching + materials intervention produced meaningful early-grade reading gains (later ~0.3 SD / ≈ three-quarters of a year by 2022), with on-site coaching the active ingredient — establishing that structured in-language support works in SA, and that human coaching, not just materials, drives gains.",
+          "study_type": "Impact evaluation (quasi-experimental)",
+          "doi": null,
+          "arxiv_id": null
+        },
+        {
+          "title": "Learning gaps by socio-economic status and gender in South Africa (Policy Brief, Early Grade Reading Study, DBE)",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Publications/EGRS/EGRS%2025/Policy%20Brief%20Learning%20Gaps.pdf",
+          "year": 2023,
+          "key_finding": "Department of Basic Education EGRS evidence quantifies large early-grade learning gaps by socioeconomic status and documents which structured interventions (coaching, materials) shift outcomes in African-language classrooms.",
+          "study_type": "Government policy brief / RCT-linked evaluation",
+          "doi": null,
+          "arxiv_id": null
+        },
+        {
+          "title": "A systematic review of the effectiveness of reading comprehension interventions in the South African multilingual context",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/13803611.2024.2314522",
+          "year": 2024,
+          "key_finding": "Systematic review finds reading-comprehension interventions in SA's multilingual context can work but are heterogeneous and depend heavily on implementation fidelity and teacher support — cautioning against assuming a tool alone delivers classroom gains.",
+          "study_type": "Systematic review",
+          "doi": "10.1080/13803611.2024.2314522",
+          "arxiv_id": null
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "causal_claim": "Improved learning outcomes for under-served learners reduce systemic educational inequality in South Africa.",
+      "domain": "Education",
+      "type": "Benefit",
+      "evidence_level": "None",
+      "gap": 1,
+      "gap_type": "Needs Evidence + Time",
+      "impact_scale": "Large",
+      "impact_estimate": "SA inequality is bimodal and structural: ~80% of schools (quintile 1-3, no-fee, largely African-language) perform poorly vs a functional ~20% (quintile 4-5); in TIMSS 2015 fewer than 1 in 5 Grade 9 learners in no-fee schools reached the low international benchmark vs ~60% in quintile 4-5. Inequality persists despite pro-poor spending. No evidence that a learner-level tutoring gain aggregates into a narrowed SYSTEMIC gap; if access is unequal, an effective tool can be inequality-increasing.",
+      "time_horizon": "Long-term",
+      "value_if_we_stop_here": "Transformational",
+      "who_benefits": "In principle the under-served majority and SA society via a fairer system — but the inequality-reduction outcome is diffuse, multi-causal and cannot be attributed to a tutoring tool with current methods.",
+      "key_bottleneck": "Attribution + structural confounding: educational inequality is driven by poverty, school funding, teacher quality and infrastructure; per-learner gains need not reduce the systemic gap, and unequal access can widen it. This is where the chain breaks for evidence purposes.",
+      "ai_changes_this": "Unknown — AI might help if gains are concentrated among the under-served and at sufficient scale, but the inequality endpoint depends on structural reform AI does not deliver, and could be worsened by an unequal digital divide.",
+      "key_evidence": "Scoping/review literature on the persistence of SA educational inequality; quintile-achievement and TIMSS data; education-inequality scoping review.",
+      "investment_level": "Minimal/None",
+      "investment_notes": "Minimal/None (in-country): broad SA education spending and equity policy exist, but no funder targets or measures the specific link from AI tutoring to reduced systemic inequality; as a measurable causal link it is effectively unfunded.",
+      "evidence_geography": "South Africa",
+      "transferability_discount": "direct",
+      "sources": [
+        {
+          "title": "The Persistence of South African Educational Inequalities: The Need for Understanding and Relying on Analytical Frameworks",
+          "url": "https://scielo.org.za/scielo.php?script=sci_arttext&pid=S1947-94172020000100052",
+          "year": 2020,
+          "key_finding": "SA educational inequality is persistent and structural (bimodal system, ~80% under-performing vs ~20% functional schools) and resists improvement despite pro-poor policy, implying learner-level gains do not automatically narrow the systemic gap.",
+          "study_type": "Scholarly analysis / review",
+          "doi": null,
+          "arxiv_id": null
+        },
+        {
+          "title": "Inequalities and education in South Africa: A scoping review",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2666374024000906",
+          "year": 2024,
+          "key_finding": "Scoping review documents that SA learning inequalities are tied to socioeconomic status, school quintile, language and infrastructure — multi-causal drivers that a single tutoring intervention is unlikely to overcome and could exacerbate if unequally accessed.",
+          "study_type": "Scoping review",
+          "doi": null,
+          "arxiv_id": null
+        },
+        {
+          "title": "PIRLS 2021 Overview of Key Findings (Zenex Foundation / Centre for Evaluation & Assessment, University of Pretoria)",
+          "url": "https://www.zenexfoundation.org.za/wp-content/uploads/2023/05/PIRLS-2021-Overview-of-Key-Findings.pdf",
+          "year": 2023,
+          "key_finding": "81% of SA Grade 4 learners cannot read for meaning (up from 78% in 2016), with African-language learners (isiZulu 267, Sesotho 258) scoring far below Afrikaans (387) and English (382) — quantifying both the crisis the ToC targets and the language-linked inequality it must reduce.",
+          "study_type": "International large-scale assessment (PIRLS)",
+          "doi": null,
+          "arxiv_id": null
+        }
+      ]
+    }
+  ]
+}

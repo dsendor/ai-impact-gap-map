@@ -8,6 +8,8 @@ export function Nav({ maps }: { maps: MapInstance[] }) {
   const pathname = usePathname();
   const links = [
     { href: '/', label: 'Overview' },
+    { href: '/compare', label: 'Compare' },
+    { href: '/trajectory', label: 'Trajectory' },
     { href: '/workbench', label: 'Weights Workbench' },
     { href: '/review', label: 'Decision Review' },
     { href: '/methodology', label: 'Methodology' },
