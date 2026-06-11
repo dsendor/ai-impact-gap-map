@@ -61,7 +61,7 @@ export function OpportunityScatter({ points }: { points: ScatterPoint[] }) {
             ticks={[1, 2, 3, 4]}
             tickFormatter={(v) => IMPACT_LABELS[v] ?? ''}
             tick={{ fill: '#9aa3b2', fontSize: 12 }}
-            label={{ value: '↑ Impact scale', angle: -90, position: 'left', offset: -8, fill: '#6b7484', fontSize: 12 }}
+            width={72}
           />
           <ZAxis type="number" dataKey="z" range={[60, 520]} />
           <Tooltip
@@ -84,9 +84,11 @@ export function OpportunityScatter({ points }: { points: ScatterPoint[] }) {
             data={points}
             onClick={(p) => p && router.push(`./toc/${(p as unknown as ScatterPoint).id}`)}
             cursor="pointer"
+            stroke="#0b0e14"
+            strokeWidth={1.5}
           >
             {points.map((p) => (
-              <Cell key={p.id} fill={TYPE_COLOR[p.type]} fillOpacity={0.78} />
+              <Cell key={p.id} fill={TYPE_COLOR[p.type]} fillOpacity={0.85} />
             ))}
           </Scatter>
         </ScatterChart>

@@ -1,0 +1,112 @@
+Validating 110 source(s)...
+  [FLAG] #1 crossref/metadata-mismatch — High-performance automated abstract screening with large language model ensemble
+  [FLAG] #2 all/not-found — Fabricated citations: an audit across 2.5 million biomedical papers
+  [PASS] #3 url-check/verified — How much can we save by applying artificial intelligence in evidence synthesis? 
+  [PASS] #4 arxiv/verified — Completing A Systematic Review in Hours instead of Months with Interactive AI Ag
+  [PASS] #5 url-check/verified — Will AI revolutionize literature reviews?
+  [FLAG] #6 all/not-found — MIT disavows doctoral student's paper on AI productivity benefits
+  [PASS] #7 url-check/verified — AI Boosts Research Careers but Flattens Scientific Discovery
+  [PASS] #8 crossref/verified — Highly accurate protein structure prediction with AlphaFold
+  [PASS] #9 crossref/verified — High-accuracy protein structure prediction in CASP14
+  [FLAG] #10 crossref/metadata-mismatch — How accurately can one predict drug binding modes using AlphaFold models?
+  [PASS] #11 url-check/verified — Target Identification and Assessment in the Era of AI (Nature Reviews Drug Disco
+  [FLAG] #12 crossref/metadata-mismatch — AI Meets IPF: Taking an AI-Designed Drug from Target Discovery to Phase IIa (Ren
+  [PASS] #13 url-check/verified — AI Applications in the Drug Development Pipeline
+  [PASS] #14 crossref/verified — How successful are AI-discovered drugs in clinical trials? A first analysis and 
+  [PASS] #15 url-check/verified — AI in drug discovery: 2025 in review
+  [FLAG] #16 crossref/metadata-mismatch — Artificial Intelligence in Small-Molecule Drug Discovery: A Critical Review of M
+  [PASS] #17 url-check/verified — AI in drug discovery: predictions for 2026
+  [PASS] #18 crossref/verified — An autonomous laboratory for the accelerated synthesis of inorganic materials
+  [PASS] #19 crossref/verified — Science acceleration and accessibility with self-driving labs
+  [PASS] #20 url-check/verified — Autonomous Science Lab AI Market Research Report
+  [PASS] #21 url-check/verified — Emerald Cloud Lab
+  [PASS] #22 crossref/verified — Testing the reproducibility and robustness of the cancer biology literature by r
+  [PASS] #23 crossref/verified — 1,500 scientists lift the lid on reproducibility (Baker, Nature 2016)
+  [FLAG] #24 crossref/metadata-mismatch — New analysis raises doubts over autonomous lab's materials discoveries
+  [PASS] #25 crossref/verified — Investigating the replicability of preclinical cancer biology (Reproducibility P
+  [PASS] #26 arxiv/verified — The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery (Sakan
+  [FLAG] #27 arxiv/metadata-mismatch — Evaluating Sakana's AI Scientist for Autonomous Research: Wishful Thinking or an
+  [FLAG] #28 crossref/metadata-mismatch — High-performance automated abstract screening with large language model ensemble
+  [FLAG] #29 all/not-found — Fabricated citations: an audit across 2.5 million biomedical papers
+  [PASS] #30 url-check/verified — How much can we save by applying artificial intelligence in evidence synthesis? 
+  [PASS] #31 arxiv/verified — Completing A Systematic Review in Hours instead of Months with Interactive AI Ag
+  [PASS] #32 url-check/verified — Will AI revolutionize literature reviews?
+  [PASS] #33 url-check/verified — MIT disavows doctoral student's paper on AI productivity benefits
+  [PASS] #34 url-check/verified — AI Boosts Research Careers but Flattens Scientific Discovery
+  [PASS] #35 crossref/verified — Scaling deep learning for materials discovery (GNoME)
+  [PASS] #36 url-check/verified — Millions of new materials discovered with deep learning — Google DeepMind
+  [PASS] #37 url-check/verified — MACE - Fast and accurate machine learning interatomic potentials (ACEsuit/mace)
+  [PASS] #38 crossref/verified — Artificial Intelligence Driving Materials Discovery? Perspective on 'Scaling Dee
+  [PASS] #39 url-check/verified — 'Novel' AI-made materials not actually new – study (The Register, on the A-Lab r
+  [PASS] #40 arxiv/verified — A Synthesizability-Guided Pipeline for Materials Discovery
+  [PASS] #41 crossref/verified — An autonomous laboratory for the accelerated synthesis of inorganic materials (A
+  [PASS] #42 url-check/verified — New analysis raises doubts over autonomous lab's materials discoveries (Chemistr
+  [PASS] #43 url-check/verified — AI materials discovery now needs to move into the real world (MIT Technology Rev
+  [PASS] #44 url-check/verified — Exploring Diverse Commercialization Strategies for Emerging Rechargeable Lithium
+  [PASS] #45 url-check/verified — AI materials discovery now needs to move into the real world (MIT Technology Rev
+  [FLAG] #46 all/not-found — Resolving the Interconnection Queue Bottleneck Along with Transmission Expansion
+  [PASS] #47 url-check/verified — Quantifying the Emissions Impacts of The Energy Permitting Reform Act of 2024 (T
+  [FLAG] #48 all/not-found — Grid connection barriers to renewable energy deployment in the United States (Sc
+  [PASS] #49 url-check/verified — AI achieves silver-medal standard solving International Mathematical Olympiad pr
+  [PASS] #50 url-check/verified — Advanced version of Gemini with Deep Think officially achieves gold-medal standa
+  [PASS] #51 crossref/verified — Olympiad-level formal mathematical reasoning with reinforcement learning
+  [PASS] #52 url-check/verified — AI for Math fund (What's new — Terence Tao)
+  [PASS] #53 url-check/verified — Major Breakthroughs in Lean 4-Based Auto-Formalized Mathematics
+  [PASS] #54 url-check/verified — The equational theories project: a brief tour (What's new — Terence Tao)
+  [PASS] #55 arxiv/verified — FrontierMath: Evaluating advanced mathematical reasoning in AI (Epoch AI)
+  [PASS] #56 url-check/verified — Leading AI models struggle to solve original math problems
+  [FLAG] #57 all/not-found — AI's math problem: FrontierMath benchmark shows how far technology still has to 
+  [PASS] #58 url-check/verified — AI-led solutions of Erdős problems spark debate over the future of mathematics (
+  [PASS] #59 crossref/verified — Formally Verified Mathematics (Communications of the ACM / Avigad)
+  [PASS] #60 url-check/verified — Formal verification — Wikipedia
+  [PASS] #61 arxiv/verified — Notes on a Path to AI Assistance in Mathematical Reasoning
+  [PASS] #62 crossref/verified — Highly accurate protein structure prediction with AlphaFold
+  [PASS] #63 crossref/verified — High-accuracy protein structure prediction in CASP14
+  [FLAG] #64 crossref/metadata-mismatch — How accurately can one predict drug binding modes using AlphaFold models?
+  [PASS] #65 url-check/verified — Target Identification and Assessment in the Era of AI (Nature Reviews Drug Disco
+  [FLAG] #66 crossref/metadata-mismatch — AI Meets IPF: Taking an AI-Designed Drug from Target Discovery to Phase IIa (Ren
+  [PASS] #67 url-check/verified — AI Applications in the Drug Development Pipeline
+  [PASS] #68 crossref/verified — How successful are AI-discovered drugs in clinical trials? A first analysis and 
+  [PASS] #69 url-check/verified — AI in drug discovery: 2025 in review
+  [FLAG] #70 crossref/metadata-mismatch — Artificial Intelligence in Small-Molecule Drug Discovery: A Critical Review of M
+  [PASS] #71 url-check/verified — AI in drug discovery: predictions for 2026
+  [PASS] #72 arxiv/verified — SynthID-Image: Image watermarking at internet scale
+  [PASS] #73 crossref/verified — Initial evidence that Registered Reports are associated with greater research ri
+  [PASS] #74 crossref/verified — Initial evidence that Registered Reports are associated with greater research ri
+  [PASS] #75 crossref/verified — The effect of preregistration on trust in empirical research findings: results o
+  [PASS] #76 url-check/verified — Preregistration (science)
+  [PASS] #77 url-check/verified — ASM incorporates Imagetwin to address image duplication and preserve scientific 
+  [PASS] #78 crossref/verified — Detection of ChatGPT fake science with the xFakeSci learning algorithm
+  [PASS] #79 arxiv/verified — AI Detectors are Poor Western Blot Classifiers: A Study of Accuracy and Predicti
+  [PASS] #80 arxiv/verified — Diffusion-Based Image Editing for Breaking Robust Watermarks
+  [PASS] #81 crossref/verified — Data sharing in PLOS ONE: An analysis of Data Availability Statements
+  [PASS] #82 arxiv/verified — Enforcing public data archiving policies in academic publishing: A study of ecol
+  [PASS] #83 crossref/verified — Data sharing practices and data availability upon request differ across scientif
+  [PASS] #84 crossref/verified — Signaling the trustworthiness of science should not be a substitute for direct a
+  [PASS] #85 url-check/verified — Guest Post — Making Sense of Retractions and Tackling Research Misconduct
+  [PASS] #86 arxiv/verified — Learning skilful medium-range global weather forecasting (GraphCast)
+  [FLAG] #87 arxiv/metadata-mismatch — Probabilistic weather forecasting with machine learning (GenCast)
+  [PASS] #88 crossref/verified — A foundation model for the Earth system (Aurora)
+  [PASS] #89 arxiv/verified — Can AI weather models predict out-of-distribution gray-swan tropical cyclones?
+  [PASS] #90 arxiv/verified — Numerical models outperform AI weather forecasts of record-breaking extremes
+  [PASS] #91 url-check/verified — ECMWF's AI forecasts become operational (AIFS)
+  [PASS] #92 url-check/verified — ECMWF's ensemble AI forecasts become operational
+  [PASS] #93 url-check/verified — Anemoi: a European framework for operational AI in weather and climate
+  [PASS] #94 arxiv/verified — Closing Africa's Early Warning Gap: AI Weather Forecasting for Disaster Preventi
+  [PASS] #95 crossref/verified — Signals without action: a value chain analysis of Luxembourg's 2021 flood disast
+  [PASS] #96 url-check/verified — Early warning systems reach new heights, but critical gaps jeopardize global pro
+  [PASS] #97 url-check/verified — Early Warnings Save Lives and Livelihoods (WMO)
+  [PASS] #98 crossref/verified — Political development predicts reduced human cost of flooding
+  [PASS] #99 arxiv/verified — The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic T
+  [PASS] #100 url-check/verified — AI tools combat paper mill fraud in scientific publishing as peer review system 
+  [PASS] #101 url-check/verified — Hindawi reveals process for retracting more than 8,000 paper mill articles
+  [PASS] #102 crossref/verified — Delving into LLM-assisted writing in biomedical publications through excess voca
+  [PASS] #103 url-check/verified — AI-generated fake citations are flooding scientific literature across publicatio
+  [PASS] #104 arxiv/verified — Tortured phrases: A dubious writing style emerging in science
+  [PASS] #105 url-check/verified — AI unreliable in identifying retracted research papers, says study
+  [PASS] #106 url-check/verified — Confabulated references in the age of AI: contamination of the biomedical scient
+  [PASS] #107 url-check/verified — AI tools combat paper mill fraud in scientific publishing as peer review system 
+  [PASS] #108 crossref/verified — Trends in US public confidence in science and opportunities for progress
+  [FLAG] #109 all/not-found — The Erosion of Public Trust and Accountability in Science due to Scientific Misc
+  [PASS] #110 url-check/verified — AI-Generated Scientific Papers: Crisis? What Crisis?
+Done: 92 verified, 18 flagged.

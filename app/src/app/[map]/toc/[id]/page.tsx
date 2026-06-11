@@ -1,0 +1,209 @@
+import { notFound } from 'next/navigation';
+import Link from 'next/link';
+import { data } from '@/lib/data';
+import { defaultParams } from '@/lib/compute';
+import { aggregateChain, formatPeople, formatPct } from '@/lib/aggregation';
+import { DagExplorer } from '@/components/DagExplorer';
+import { Tornado } from '@/components/Tornado';
+import {
+  Card, EvidenceBadge, TypeBadge, InvestmentDots, StatusPill, RangeBar,
+} from '@/components/primitives';
+
+export function generateStaticParams() {
+  return data.theories.map((t) => ({ map: t.map, id: String(t.id) }));
+}
+
+export default async function TocPage({
+  params,
+}: {
+  params: Promise<{ map: string; id: string }>;
+}) {
+  const { map, id } = await params;
+  const theory = data.theories.find((t) => t.id === Number(id) && t.map === map);
+  if (!theory) notFound();
+  const result = aggregateChain(theory, defaultParams);
+  const steps = theory.claims.filter((c) => (c.step ?? 0) > 0).sort((a, b) => (a.step ?? 0) - (b.step ?? 0));
+  const review = theory.skepticalReview;
+
+  return (
+    <main className="mx-auto max-w-6xl space-y-7 px-5 py-8">
+      <div className="text-sm">
+        <Link href={`/${map}`} className="text-accent hover:underline">
+          ← {data.maps.find((m) => m.id === map)?.name}
+        </Link>
+      </div>
+
+      <header className="space-y-3">
+        <div className="flex flex-wrap items-center gap-2">
+          <TypeBadge type={theory.type} />
+          <StatusPill status={theory.status} />
+          <span className="text-xs text-muted">{theory.domain}</span>
+        </div>
+        <h1 className="text-3xl font-bold tracking-tight">{theory.name}</h1>
+        {theory.chainNarrative && <p className="max-w-3xl text-muted">{theory.chainNarrative}</p>}
+      </header>
+
+      {/* Aggregate ranges — never a naked number */}
+      <section className="grid gap-4 md:grid-cols-3">
+        <Card className="p-4">
+          <div className="text-xs uppercase tracking-wide text-muted">Chain-success probability</div>
+          <div className="mt-3">
+            <RangeBar low={result.pLow} central={result.pCentral} high={result.pHigh}
+              domainMin={0} domainMax={1} format={formatPct} />
+          </div>
+          <div className="mt-2 text-xs text-muted">
+            Weakest-link bound: {formatPct(result.weakestLinkP)}
+            {result.weakestStep ? ` (step ${result.weakestStep})` : ''}
+          </div>
+        </Card>
+        <Card className="p-4">
+          <div className="text-xs uppercase tracking-wide text-muted">Expected impact (people-equiv)</div>
+          <div className="mt-3">
+            <RangeBar low={result.eiLow} central={result.eiCentral} high={result.eiHigh}
+              domainMin={Math.min(0, result.eiLow)} domainMax={Math.max(result.eiHigh, 1)}
+              format={formatPeople} color={theory.type === 'Harm' ? 'var(--harm)' : 'var(--benefit)'} />
+          </div>
+          <div className="mt-2 text-xs text-muted">
+            {theory.impactScale} full-chain
+            {theory.achievableImpactScale ? ` · ${theory.achievableImpactScale} achievable` : ''}
+          </div>
+        </Card>
+        <Card className="p-4">
+          <div className="text-xs uppercase tracking-wide text-muted">Where the uncertainty lives</div>
+          <div className="mt-1"><Tornado data={result.sensitivity} /></div>
+        </Card>
+      </section>
+
+      {theory.investableInsight && (
+        <Card className="border-[#2d8a4e]/40 bg-[#2d8a4e]/10 p-4">
+          <div className="text-xs font-semibold uppercase tracking-wide text-[#5cc985]">Investable insight</div>
+          <p className="mt-1 text-[15px]">{theory.investableInsight}</p>
+          {theory.investmentCase && <p className="mt-2 text-sm text-muted">{theory.investmentCase}</p>}
+        </Card>
+      )}
+
+      <section>
+        <h2 className="mb-3 text-lg font-semibold">Causal DAG</h2>
+        <DagExplorer claims={theory.claims} weakestStep={result.weakestStep} />
+      </section>
+
+      <section>
+        <h2 className="mb-3 text-lg font-semibold">Chain summary</h2>
+        <div className="overflow-x-auto rounded-xl border border-border panel-scroll">
+          <table className="w-full min-w-[820px] text-sm">
+            <thead>
+              <tr className="border-b border-border bg-surface text-left text-xs uppercase tracking-wide text-muted">
+                <th className="px-3 py-2 font-medium">Step</th>
+                <th className="px-3 py-2 font-medium">Claim</th>
+                <th className="px-3 py-2 font-medium">Evidence</th>
+                <th className="px-3 py-2 font-medium">Value if we stop here</th>
+                <th className="px-3 py-2 font-medium">Investment</th>
+                <th className="px-3 py-2 font-medium">AI changes this?</th>
+              </tr>
+            </thead>
+            <tbody>
+              {steps.map((c) => {
+                const bottleneck = (c.step ?? -1) === result.weakestStep;
+                return (
+                  <tr key={c.id} className={`border-b border-border/60 ${bottleneck ? 'bg-[#c9a227]/10' : ''}`}>
+                    <td className="px-3 py-2 tabular-nums">{c.step}</td>
+                    <td className="px-3 py-2">
+                      <div>{c.name}</div>
+                      {c.keyBottleneck && <div className="text-xs text-muted">Bottleneck: {c.keyBottleneck}</div>}
+                    </td>
+                    <td className="px-3 py-2"><EvidenceBadge level={c.evidenceLevel} /></td>
+                    <td className="px-3 py-2">
+                      <span className="font-medium">{c.valueIfWeStopHere ?? '—'}</span>
+                      {c.whoBenefits && <div className="text-xs text-muted">{c.whoBenefits}</div>}
+                    </td>
+                    <td className="px-3 py-2"><InvestmentDots level={c.investmentLevel} /></td>
+                    <td className="px-3 py-2 text-xs">{c.aiChangesThis ?? '—'}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+        {theory.keyConfounders && (
+          <p className="mt-3 text-sm text-muted">
+            <span className="font-medium text-foreground">Key confounders: </span>
+            {theory.keyConfounders}
+          </p>
+        )}
+      </section>
+
+      {/* Skeptical review — the gate is part of the product */}
+      <section>
+        <h2 className="mb-3 text-lg font-semibold">Skeptical review</h2>
+        {review ? (
+          <div className="space-y-4">
+            <div className="flex flex-wrap items-center gap-3">
+              <span className={`rounded px-2.5 py-1 text-sm font-medium ${
+                review.verdict === 'pass' ? 'bg-[#2d8a4e]/20 text-[#5cc985]'
+                : review.verdict === 'conditional' ? 'bg-[#c9a227]/20 text-[#e0c460]'
+                : 'bg-[#c0392b]/20 text-[#e8776a]'}`}>
+                Verdict: {review.verdict}
+              </span>
+              {review.evidenceLevelBefore && review.evidenceLevelAfter && (
+                <span className="text-sm text-muted">
+                  Weakest evidence {review.evidenceLevelBefore} → {review.evidenceLevelAfter}
+                </span>
+              )}
+              <span className="text-xs text-muted">reviewed by {review.reviewer}</span>
+            </div>
+            {review.preMortem && (
+              <Card className="p-4">
+                <div className="text-xs font-semibold uppercase tracking-wide text-muted">Pre-mortem</div>
+                <p className="mt-1 text-sm">{review.preMortem}</p>
+              </Card>
+            )}
+            <div className="grid gap-4 md:grid-cols-2">
+              <Card className="border-[#c0392b]/30 p-4">
+                <div className="text-xs font-semibold uppercase tracking-wide text-[#e8776a]">What&apos;s broken</div>
+                <p className="mt-1 whitespace-pre-line text-sm">{review.whatsBroken ?? '—'}</p>
+              </Card>
+              <Card className="p-4">
+                <div className="text-xs font-semibold uppercase tracking-wide text-muted">What&apos;s salvageable</div>
+                <p className="mt-1 whitespace-pre-line text-sm">{review.whatsSalvageable ?? '—'}</p>
+              </Card>
+            </div>
+            <details className="rounded-xl border border-border bg-surface p-4">
+              <summary className="cursor-pointer text-sm font-medium">All six checks</summary>
+              <dl className="mt-3 space-y-2 text-sm">
+                {([
+                  ['Pre-mortem', review.preMortem],
+                  ['1 · Tiered impact', review.checks.tieredImpact],
+                  ['1a · Who benefits', review.checks.whoBenefits],
+                  ['2 · Confounder completeness', review.checks.confounderCompleteness],
+                  ['3 · Investable-insight stress test', review.checks.investableInsightStressTest],
+                  ['3a · Adjacent-investment check', review.checks.adjacentInvestmentCheck],
+                  ['4 · Investment-level sanity', review.checks.investmentLevelSanity],
+                  ['4a · Investment-level verification', review.checks.investmentLevelVerification],
+                  ['4b · Capital-sources annotation', review.checks.capitalSourcesAnnotation],
+                  ['5 · End-state feasibility', review.checks.endStateFeasibility],
+                ] as const).filter(([, v]) => v).map(([label, v]) => (
+                  <div key={label}>
+                    <dt className="text-xs font-semibold uppercase tracking-wide text-muted">{label}</dt>
+                    <dd className="mt-0.5 whitespace-pre-line">{v}</dd>
+                  </div>
+                ))}
+              </dl>
+            </details>
+          </div>
+        ) : (
+          <Card className="p-4 text-sm text-muted">
+            Skeptical review pending — this chain is not yet eligible to be marked investment-ready.
+          </Card>
+        )}
+      </section>
+
+      {/* Provenance */}
+      <section className="text-xs text-muted">
+        <span className="font-medium">Provenance:</span> researched by {theory.provenance.modelUsed ?? '—'}
+        {theory.provenance.reviewModelUsed ? `, reviewed by ${theory.provenance.reviewModelUsed}` : ''}
+        {theory.provenance.refusalCount > 0 ? ` · ${theory.provenance.refusalCount} refusal(s) logged` : ''}
+        {theory.provenance.notes ? ` · ${theory.provenance.notes}` : ''}
+      </section>
+    </main>
+  );
+}
