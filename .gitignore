@@ -1,5 +1,6 @@
 # Environment
 .env
+.mcp.json
 
 # SQLite WAL/SHM temp files (the .sqlite itself is committed)
 db/*.sqlite-wal
