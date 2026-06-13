@@ -101,6 +101,7 @@ const theoriesJson = theories.map((t) => {
     impactScale: t.impact_scale,
     achievableImpactScale: t.achievable_impact_scale,
     impactEstimate: t.impact_estimate,
+    discoverySignificance: t.discovery_significance,
     weakestEvidenceLevel: t.weakest_evidence_level,
     investmentLevel: t.investment_level,
     investmentCase: t.investment_case,

@@ -3,7 +3,7 @@ import type { ComputedTheory } from '@/lib/compute';
 import { EvidenceBadge, TypeBadge, InvestmentDots, StatusPill } from './primitives';
 import { formatPeople, formatPct } from '@/lib/aggregation';
 
-export function TocTable({ items }: { items: ComputedTheory[] }) {
+export function TocTable({ items, peopleEquiv = true }: { items: ComputedTheory[]; peopleEquiv?: boolean }) {
   return (
     <div className="overflow-x-auto rounded-xl border border-border panel-scroll">
       <table className="w-full min-w-[880px] border-collapse text-sm">
@@ -43,9 +43,11 @@ export function TocTable({ items }: { items: ComputedTheory[] }) {
               <td className="px-3 py-2 tabular-nums text-xs">
                 <span className="text-foreground">{formatPct(r.pCentral)}</span>
                 <span className="text-muted"> ({formatPct(r.pLow)}–{formatPct(r.pHigh)})</span>
-                <div className="text-[11px] text-muted">
-                  EI {formatPeople(r.eiCentral)} ({formatPeople(r.eiLow)}–{formatPeople(r.eiHigh)})
-                </div>
+                {peopleEquiv && (
+                  <div className="text-[11px] text-muted">
+                    EI {formatPeople(r.eiCentral)} ({formatPeople(r.eiLow)}–{formatPeople(r.eiHigh)})
+                  </div>
+                )}
               </td>
               <td className="px-3 py-2"><StatusPill status={t.status} /></td>
             </tr>

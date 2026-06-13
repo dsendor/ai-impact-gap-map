@@ -2,6 +2,7 @@
 // Enum values are the canonical taxonomies from the Methodology & Scoring Guide —
 // named values only, no numeric scales.
 
+export type DiscoverySignificance = 'Foundational' | 'Major' | 'Incremental' | 'Instrumental';
 export type EvidenceLevel = 'Strong' | 'Moderate' | 'Speculative' | 'None';
 export type ImpactScale = 'Transformational' | 'Large' | 'Moderate' | 'Small';
 export type ValueIfWeStopHere = 'No Value' | 'Low' | 'Large' | 'Transformational';
@@ -115,6 +116,7 @@ export interface Theory {
   impactScale: ImpactScale | null;
   achievableImpactScale: ImpactScale | null;
   impactEstimate: string | null;
+  discoverySignificance: DiscoverySignificance | null;
   weakestEvidenceLevel: EvidenceLevel | null;
   investmentLevel: InvestmentLevel | null;
   investmentCase: string | null;

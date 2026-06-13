@@ -109,6 +109,9 @@ CREATE TABLE IF NOT EXISTS theories_of_change (
     created_at              TEXT    NOT NULL DEFAULT (datetime('now')),
     updated_at              TEXT    NOT NULL DEFAULT (datetime('now')),
     geography_tags          TEXT,   -- JSON array, e.g. ["Global"], ["Global","California"], ["South Africa"]
+    discovery_significance  TEXT    CHECK (discovery_significance IN ('Foundational', 'Major', 'Incremental', 'Instrumental')),
+                                    -- Science Value Framework (methodology/science-value-framework.md)
+                                    -- Used only on the ai-for-science map; NULL on all other maps.
     UNIQUE (map_instance, theory_of_change)
 );
 

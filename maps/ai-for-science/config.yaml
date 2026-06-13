@@ -25,6 +25,13 @@ seeds:
   - AI-Generated Research Fraud → Polluted Literature → Eroded Scientific Trust   # Harm
   - AI Research Synthesis Errors → Propagated Mistakes → Misallocated Research Funding  # Harm
   - Provenance Standards for AI Science → Detectable Fraud → Preserved Trust       # Mitigation
+  # Expansion per David review 2026-06-12: science as discovery, not lives improved
+  - AI Foundation Models for Sky Surveys → Transient/Object Discovery → New Astrophysics
+  - ML Anomaly Detection + Simulation Surrogates in Particle Physics → New-Physics Sensitivity at Colliders
+  - Symbolic Regression / AI Theory Discovery → Interpretable Laws from Data → New Physical Models
+  - Single-Cell & Genomic Foundation Models → Cell-Atlas Understanding → Mechanisms of Disease and Development
+  - Connectomics + Neural Foundation Models → Circuit-Level Brain Understanding
+  - AI Climate/Earth-System Emulators → Process Understanding (not just forecasts) → Earth Science Discovery
 
 preferred_sources:
   - arXiv / bioRxiv / medRxiv

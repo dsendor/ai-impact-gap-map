@@ -57,18 +57,30 @@ export default async function TocPage({
             {result.weakestStep ? ` (step ${result.weakestStep})` : ''}
           </div>
         </Card>
-        <Card className="p-4">
-          <div className="text-xs uppercase tracking-wide text-muted">Expected impact (people-equiv)</div>
-          <div className="mt-3">
-            <RangeBar low={result.eiLow} central={result.eiCentral} high={result.eiHigh}
-              domainMin={Math.min(0, result.eiLow)} domainMax={Math.max(result.eiHigh, 1)}
-              format={formatPeople} color={theory.type === 'Harm' ? 'var(--harm)' : 'var(--benefit)'} />
-          </div>
-          <div className="mt-2 text-xs text-muted">
-            {theory.impactScale} full-chain
-            {theory.achievableImpactScale ? ` · ${theory.achievableImpactScale} achievable` : ''}
-          </div>
-        </Card>
+        {theory.map === 'ai-for-science' ? (
+          <Card className="p-4">
+            <div className="text-xs uppercase tracking-wide text-muted">Discovery significance</div>
+            <div className="mt-3 text-2xl font-semibold">{theory.discoverySignificance ?? 'Unscored'}</div>
+            <div className="mt-2 text-xs text-muted">
+              People-equivalent expected impact is intentionally not shown for science chains —
+              see the Science Value Framework. The cross-listed view on the AI Impact Gap Map
+              still carries the {theory.impactScale ?? '—'} impact scale.
+            </div>
+          </Card>
+        ) : (
+          <Card className="p-4">
+            <div className="text-xs uppercase tracking-wide text-muted">Expected impact (people-equiv)</div>
+            <div className="mt-3">
+              <RangeBar low={result.eiLow} central={result.eiCentral} high={result.eiHigh}
+                domainMin={Math.min(0, result.eiLow)} domainMax={Math.max(result.eiHigh, 1)}
+                format={formatPeople} color={theory.type === 'Harm' ? 'var(--harm)' : 'var(--benefit)'} />
+            </div>
+            <div className="mt-2 text-xs text-muted">
+              {theory.impactScale} full-chain
+              {theory.achievableImpactScale ? ` · ${theory.achievableImpactScale} achievable` : ''}
+            </div>
+          </Card>
+        )}
         <Card className="p-4">
           <div className="text-xs uppercase tracking-wide text-muted">Where the uncertainty lives</div>
           <div className="mt-1"><Tornado data={result.sensitivity} /></div>

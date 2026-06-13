@@ -158,11 +158,24 @@ export function MapPageClient({
         <StatCard label="Investment-ready" value={summary.investmentReady}
           sub="passed skeptical review" />
         <StatCard label="Evidence gaps" value={summary.totalGaps} sub="across all chains" />
-        <StatCard
-          label="Net expected impact"
-          value={<span className="text-xl">{formatPeople(summary.net.central)}</span>}
-          sub={`range ${formatPeople(summary.net.low)} – ${formatPeople(summary.net.high)} · people-equiv/yr`}
-        />
+        {mapId === 'ai-for-science' ? (
+          <StatCard
+            label="Discovery profile"
+            value={
+              <span className="text-xl">
+                {items.filter((c) => c.theory.discoverySignificance === 'Foundational' || c.theory.discoverySignificance === 'Major').length}
+                {' '}Foundational/Major
+              </span>
+            }
+            sub="scored on discovery significance — people-equiv impact intentionally not shown"
+          />
+        ) : (
+          <StatCard
+            label="Net expected impact"
+            value={<span className="text-xl">{formatPeople(summary.net.central)}</span>}
+            sub={`range ${formatPeople(summary.net.low)} – ${formatPeople(summary.net.high)} · people-equiv/yr`}
+          />
+        )}
       </section>
 
       <section>
@@ -195,7 +208,7 @@ export function MapPageClient({
 
       <section>
         <h2 className="mb-3 text-lg font-semibold">All theories of change</h2>
-        <TocTable items={ranked} />
+        <TocTable items={ranked} peopleEquiv={mapId !== 'ai-for-science'} />
       </section>
 
       <p className="text-sm text-muted">
