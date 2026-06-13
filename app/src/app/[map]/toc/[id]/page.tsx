@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { data } from '@/lib/data';
 import { defaultParams } from '@/lib/compute';
 import { aggregateChain, formatPeople, formatPct } from '@/lib/aggregation';
-import { DagExplorer } from '@/components/DagExplorer';
+import { CausalChain } from '@/components/CausalChain';
 import { Tornado } from '@/components/Tornado';
 import {
   Card, EvidenceBadge, TypeBadge, InvestmentDots, StatusPill, RangeBar,
@@ -96,8 +96,13 @@ export default async function TocPage({
 
       {steps.length > 0 && (
         <section>
-          <h2 className="mb-3 text-lg font-semibold">Causal DAG</h2>
-          <DagExplorer claims={theory.claims} weakestStep={result.weakestStep} />
+          <h2 className="mb-3 text-lg font-semibold">Causal chain</h2>
+          <CausalChain
+            claims={theory.claims}
+            weakestStep={result.weakestStep}
+            tocType={theory.type}
+            investableInsight={theory.investableInsight}
+          />
         </section>
       )}
 
