@@ -1,10 +1,10 @@
 {
   "meta": {
-    "exportedAt": "2026-06-13T23:11:17.411Z",
+    "exportedAt": "2026-06-13T23:12:42.552Z",
     "tocCount": 75,
     "claimCount": 341,
     "sourceCount": 385,
-    "decisionCount": 24
+    "decisionCount": 25
   },
   "maps": [
     {
@@ -5693,55 +5693,55 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.013358933839576119,
-          "central": 0.02798157472634806,
-          "high": 0.05075780093792318,
+          "low": 0.011486103919918944,
+          "central": 0.027732495279574353,
+          "high": 0.055475674031587124,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.10731645539344815
+              "varianceShare": 0.08508562519572646
             },
             {
               "step": 2,
-              "varianceShare": 0.23098135484746485
+              "varianceShare": 0.18313307976581147
             },
             {
               "step": 3,
-              "varianceShare": 0.22811852720804743
+              "varianceShare": 0.18086329291313924
             },
             {
               "step": 4,
-              "varianceShare": 0.4335836625510396
+              "varianceShare": 0.5509180021253228
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 4637849.253018906,
-          "central": 11998901.147504572,
-          "high": 26833535.843587905,
+          "low": 4115345.9236263856,
+          "central": 11809172.923660493,
+          "high": 28791541.4999446,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.10731645539344815
+              "varianceShare": 0.08508562519572646
             },
             {
               "step": 2,
-              "varianceShare": 0.23098135484746485
+              "varianceShare": 0.18313307976581147
             },
             {
               "step": 3,
-              "varianceShare": 0.22811852720804743
+              "varianceShare": 0.18086329291313924
             },
             {
               "step": 4,
-              "varianceShare": 0.4335836625510396
+              "varianceShare": 0.5509180021253228
             }
           ]
         }
@@ -7056,47 +7056,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.019613174051011015,
-          "central": 0.04070004379713478,
-          "high": 0.07382401339860921,
+          "low": 0.01682384662977305,
+          "central": 0.04035511090476793,
+          "high": 0.08085341722166736,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.25552482509813207
+              "varianceShare": 0.19807564154447133
             },
             {
               "step": 2,
-              "varianceShare": 0.26105266409015915
+              "varianceShare": 0.20236066650938347
             },
             {
               "step": 3,
-              "varianceShare": 0.48342251081170867
+              "varianceShare": 0.5995636919461451
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 336365.96003919386,
-          "central": 858482.0480491893,
-          "high": 1942208.7058336479,
+          "low": 292718.02018503495,
+          "central": 850411.401591071,
+          "high": 2074525.172715031,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.25552482509813207
+              "varianceShare": 0.19807564154447133
             },
             {
               "step": 2,
-              "varianceShare": 0.26105266409015915
+              "varianceShare": 0.20236066650938347
             },
             {
               "step": 3,
-              "varianceShare": 0.48342251081170867
+              "varianceShare": 0.5995636919461451
             }
           ]
         }
@@ -10247,63 +10247,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.011787702651327878,
-          "central": 0.024087804098865327,
-          "high": 0.043581276238078455,
+          "low": 0.010083727875976098,
+          "central": 0.02385498144808737,
+          "high": 0.04743770895813219,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.0473935938461776
+              "varianceShare": 0.03800886070968289
             },
             {
               "step": 2,
-              "varianceShare": 0.1028294990641672
+              "varianceShare": 0.082467519122136
             },
             {
               "step": 3,
-              "varianceShare": 0.22004019850845263
+              "varianceShare": 0.17646851772379954
             },
             {
               "step": 4,
-              "varianceShare": 0.22052164242361022
+              "varianceShare": 0.17685462760122606
             },
             {
               "step": 5,
-              "varianceShare": 0.40921506615759246
+              "varianceShare": 0.5262004748431555
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 4055569.450291357,
-          "central": 10290903.721098702,
-          "high": 23473957.153808825,
+          "low": 3565887.0274877995,
+          "central": 10124676.476877159,
+          "high": 25064796.47336189,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.0473935938461776
+              "varianceShare": 0.03800886070968289
             },
             {
               "step": 2,
-              "varianceShare": 0.1028294990641672
+              "varianceShare": 0.082467519122136
             },
             {
               "step": 3,
-              "varianceShare": 0.22004019850845263
+              "varianceShare": 0.17646851772379954
             },
             {
               "step": 4,
-              "varianceShare": 0.22052164242361022
+              "varianceShare": 0.17685462760122606
             },
             {
               "step": 5,
-              "varianceShare": 0.40921506615759246
+              "varianceShare": 0.5262004748431555
             }
           ]
         }
@@ -10486,63 +10486,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.015391864962558812,
-          "central": 0.030392945746387727,
-          "high": 0.05358178734054501,
+          "low": 0.013297059742174034,
+          "central": 0.030108959989460535,
+          "high": 0.05906470365912364,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.11203886825169836
+              "varianceShare": 0.08879091221494681
             },
             {
               "step": 2,
-              "varianceShare": 0.11168980158972486
+              "varianceShare": 0.08851427654534308
             },
             {
               "step": 3,
-              "varianceShare": 0.2365468739240471
+              "varianceShare": 0.1874636279806564
             },
             {
               "step": 4,
-              "varianceShare": 0.4290952612063726
+              "varianceShare": 0.5475574384467804
             },
             {
               "step": 5,
-              "varianceShare": 0.11062919502815709
+              "varianceShare": 0.08767374481227344
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 522969.7020040646,
-          "central": 1276334.3386317466,
-          "high": 2864123.7956011873,
+          "low": 461302.6880970264,
+          "central": 1258729.1438756492,
+          "high": 3073385.4173182044,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.11203886825169836
+              "varianceShare": 0.08879091221494681
             },
             {
               "step": 2,
-              "varianceShare": 0.11168980158972486
+              "varianceShare": 0.08851427654534308
             },
             {
               "step": 3,
-              "varianceShare": 0.2365468739240471
+              "varianceShare": 0.1874636279806564
             },
             {
               "step": 4,
-              "varianceShare": 0.4290952612063726
+              "varianceShare": 0.5475574384467804
             },
             {
               "step": 5,
-              "varianceShare": 0.11062919502815709
+              "varianceShare": 0.08767374481227344
             }
           ]
         }
@@ -12986,47 +12986,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.03179496134982107,
-          "central": 0.0635811601346837,
-          "high": 0.10933158536837793,
+          "low": 0.027254673995009145,
+          "central": 0.06312928811809576,
+          "high": 0.12014634064898538,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.13994030992912315
+              "varianceShare": 0.1048606990966271
             },
             {
               "step": 2,
-              "varianceShare": 0.3032178243458572
+              "varianceShare": 0.22720853666515878
             },
             {
               "step": 3,
-              "varianceShare": 0.5568418657250197
+              "varianceShare": 0.6679307642382142
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": -5880109.3078142945,
-          "central": -2691933.938769467,
-          "high": -1078358.1070482265,
+          "low": -6305773.239814183,
+          "central": -2635877.608618899,
+          "high": -944366.3635523956,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.13994030992912315
+              "varianceShare": 0.1048606990966271
             },
             {
               "step": 2,
-              "varianceShare": 0.3032178243458572
+              "varianceShare": 0.22720853666515878
             },
             {
               "step": 3,
-              "varianceShare": 0.5568418657250197
+              "varianceShare": 0.6679307642382142
             }
           ]
         }
@@ -13195,47 +13195,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.03171488014274587,
-          "central": 0.06350408745345504,
-          "high": 0.10925551477123446,
+          "low": 0.02692988044932446,
+          "central": 0.06294581816845332,
+          "high": 0.12027034036547467,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.14365216643970083
+              "varianceShare": 0.1075855267086086
             },
             {
               "step": 2,
-              "varianceShare": 0.3000885498762274
+              "varianceShare": 0.22474554681504552
             },
             {
               "step": 3,
-              "varianceShare": 0.5562592836840717
+              "varianceShare": 0.6676689264763458
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 549504.9020006703,
-          "central": 1344169.804010524,
-          "high": 2958614.6812780774,
+          "low": 479267.74461334426,
+          "central": 1324524.1014751494,
+          "high": 3171375.4877597713,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.14365216643970083
+              "varianceShare": 0.1075855267086086
             },
             {
               "step": 2,
-              "varianceShare": 0.3000885498762274
+              "varianceShare": 0.22474554681504552
             },
             {
               "step": 3,
-              "varianceShare": 0.5562592836840717
+              "varianceShare": 0.6676689264763458
             }
           ]
         }
@@ -13445,55 +13445,55 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.013670618489078436,
-          "central": 0.028008737957810968,
-          "high": 0.050796842869576524,
+          "low": 0.011651569211143459,
+          "central": 0.027700134360506258,
+          "high": 0.05535437425375568,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.10940829563033386
+              "varianceShare": 0.08690736322155114
             },
             {
               "step": 2,
-              "varianceShare": 0.2312466440207137
+              "varianceShare": 0.18368841201563263
             },
             {
               "step": 3,
-              "varianceShare": 0.2303473722088936
+              "varianceShare": 0.18297408462816636
             },
             {
               "step": 4,
-              "varianceShare": 0.4289976881400589
+              "varianceShare": 0.5464301401346499
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 469615.4504102863,
-          "central": 1187998.8990246146,
-          "high": 2700925.268360345,
+          "low": 409301.58387305605,
+          "central": 1167349.1075662395,
+          "high": 2904175.936043466,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.10940829563033386
+              "varianceShare": 0.08690736322155114
             },
             {
               "step": 2,
-              "varianceShare": 0.2312466440207137
+              "varianceShare": 0.18368841201563263
             },
             {
               "step": 3,
-              "varianceShare": 0.2303473722088936
+              "varianceShare": 0.18297408462816636
             },
             {
               "step": 4,
-              "varianceShare": 0.4289976881400589
+              "varianceShare": 0.5464301401346499
             }
           ]
         }
@@ -13703,55 +13703,55 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.02684038508070621,
-          "central": 0.053517510916436785,
-          "high": 0.0926631168576232,
+          "low": 0.022772997323689117,
+          "central": 0.05305260520562473,
+          "high": 0.10159326862557887,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.06167418132121123
+              "varianceShare": 0.0469900670703223
             },
             {
               "step": 2,
-              "varianceShare": 0.13418794882617238
+              "varianceShare": 0.10223890419445592
             },
             {
               "step": 3,
-              "varianceShare": 0.28149836820889257
+              "varianceShare": 0.21447592686200515
             },
             {
               "step": 4,
-              "varianceShare": 0.522639501643724
+              "varianceShare": 0.6362951018732167
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 9060263.057069933,
-          "central": 22420425.47430648,
-          "high": 49827704.939049564,
+          "low": 7886297.3183341175,
+          "central": 21953187.36290612,
+          "high": 53471032.76418306,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.06167418132121123
+              "varianceShare": 0.0469900670703223
             },
             {
               "step": 2,
-              "varianceShare": 0.13418794882617238
+              "varianceShare": 0.10223890419445592
             },
             {
               "step": 3,
-              "varianceShare": 0.28149836820889257
+              "varianceShare": 0.21447592686200515
             },
             {
               "step": 4,
-              "varianceShare": 0.522639501643724
+              "varianceShare": 0.6362951018732167
             }
           ]
         }
@@ -13961,55 +13961,55 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.0072574126308389796,
-          "central": 0.01772339899951105,
-          "high": 0.036589726050421635,
+          "low": 0.005632241029010336,
+          "central": 0.01713189073110257,
+          "high": 0.04209014228726268,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.09200102128071483
+              "varianceShare": 0.0643471560719929
             },
             {
               "step": 2,
-              "varianceShare": 0.1953844923530223
+              "varianceShare": 0.13665540065175832
             },
             {
               "step": 3,
-              "varianceShare": 0.3574667361369938
+              "varianceShare": 0.4007520532531678
             },
             {
               "step": 4,
-              "varianceShare": 0.35514775022926903
+              "varianceShare": 0.398245390023081
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 255314.27153729406,
-          "central": 750674.5397231678,
-          "high": 1884953.794094965,
+          "low": 203660.40747209615,
+          "central": 727523.1206785713,
+          "high": 2090162.1674373483,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.09200102128071483
+              "varianceShare": 0.0643471560719929
             },
             {
               "step": 2,
-              "varianceShare": 0.1953844923530223
+              "varianceShare": 0.13665540065175832
             },
             {
               "step": 3,
-              "varianceShare": 0.3574667361369938
+              "varianceShare": 0.4007520532531678
             },
             {
               "step": 4,
-              "varianceShare": 0.35514775022926903
+              "varianceShare": 0.398245390023081
             }
           ]
         }
@@ -14336,55 +14336,55 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.026978211634488124,
-          "central": 0.054176433456011856,
-          "high": 0.09329774338287258,
+          "low": 0.023048685746209174,
+          "central": 0.053904448156687185,
+          "high": 0.10276762634325477,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.06254366689591262
+              "varianceShare": 0.04769924223142716
             },
             {
               "step": 2,
-              "varianceShare": 0.13102524451842784
+              "varianceShare": 0.09992706195365245
             },
             {
               "step": 3,
-              "varianceShare": 0.5174324085857708
+              "varianceShare": 0.631967398486385
             },
             {
               "step": 4,
-              "varianceShare": 0.28899867999988865
+              "varianceShare": 0.22040629732853537
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 927235.0207393606,
-          "central": 2282354.256441814,
-          "high": 4994960.623481517,
+          "low": 813259.0277983964,
+          "central": 2254999.9685864616,
+          "high": 5380646.179715959,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.06254366689591262
+              "varianceShare": 0.04769924223142716
             },
             {
               "step": 2,
-              "varianceShare": 0.13102524451842784
+              "varianceShare": 0.09992706195365245
             },
             {
               "step": 3,
-              "varianceShare": 0.5174324085857708
+              "varianceShare": 0.631967398486385
             },
             {
               "step": 4,
-              "varianceShare": 0.28899867999988865
+              "varianceShare": 0.22040629732853537
             }
           ]
         }
@@ -15127,63 +15127,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.018440343897700825,
-          "central": 0.037161963753821296,
-          "high": 0.06517132370779295,
+          "low": 0.01560463517898332,
+          "central": 0.03657490722973744,
+          "high": 0.07137434147213738,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.053934807161151725
+              "varianceShare": 0.04219920812306543
             },
             {
               "step": 2,
-              "varianceShare": 0.24924277474244025
+              "varianceShare": 0.19501038898869685
             },
             {
               "step": 3,
-              "varianceShare": 0.1164299092550466
+              "varianceShare": 0.09109608861162775
             },
             {
               "step": 4,
-              "varianceShare": 0.4627849779572705
+              "varianceShare": 0.5796768410744007
             },
             {
               "step": 5,
-              "varianceShare": 0.11760753088409084
+              "varianceShare": 0.0920174732022091
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 6334108.738979233,
-          "central": 15713241.590363387,
-          "high": 34851689.66482834,
+          "low": 5468732.889362788,
+          "central": 15531528.542312257,
+          "high": 37183366.34806117,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.053934807161151725
+              "varianceShare": 0.04219920812306543
             },
             {
               "step": 2,
-              "varianceShare": 0.24924277474244025
+              "varianceShare": 0.19501038898869685
             },
             {
               "step": 3,
-              "varianceShare": 0.1164299092550466
+              "varianceShare": 0.09109608861162775
             },
             {
               "step": 4,
-              "varianceShare": 0.4627849779572705
+              "varianceShare": 0.5796768410744007
             },
             {
               "step": 5,
-              "varianceShare": 0.11760753088409084
+              "varianceShare": 0.0920174732022091
             }
           ]
         }
@@ -15583,63 +15583,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.01864070905530946,
-          "central": 0.0373675570126702,
-          "high": 0.0656066263598046,
+          "low": 0.015950096737477774,
+          "central": 0.03707098330278258,
+          "high": 0.07192070597460705,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.05329438604688201
+              "varianceShare": 0.04162039990799636
             },
             {
               "step": 2,
-              "varianceShare": 0.11535207324369956
+              "varianceShare": 0.09008452436990115
             },
             {
               "step": 3,
-              "varianceShare": 0.11781262010995043
+              "varianceShare": 0.09200609533003269
             },
             {
               "step": 4,
-              "varianceShare": 0.24920441964272913
+              "varianceShare": 0.19461688882664863
             },
             {
               "step": 5,
-              "varianceShare": 0.4643365009567388
+              "varianceShare": 0.5816720915654212
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 643611.9559025912,
-          "central": 1591856.1133872953,
-          "high": 3516647.5673137815,
+          "low": 564891.2172870636,
+          "central": 1562339.2801670805,
+          "high": 3766374.446868898,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.05329438604688201
+              "varianceShare": 0.04162039990799636
             },
             {
               "step": 2,
-              "varianceShare": 0.11535207324369956
+              "varianceShare": 0.09008452436990115
             },
             {
               "step": 3,
-              "varianceShare": 0.11781262010995043
+              "varianceShare": 0.09200609533003269
             },
             {
               "step": 4,
-              "varianceShare": 0.24920441964272913
+              "varianceShare": 0.19461688882664863
             },
             {
               "step": 5,
-              "varianceShare": 0.4643365009567388
+              "varianceShare": 0.5816720915654212
             }
           ]
         }
@@ -15991,63 +15991,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.011330505483738098,
-          "central": 0.023818589981382705,
-          "high": 0.043914891522820076,
+          "low": 0.00964252591467121,
+          "central": 0.023563324462821302,
+          "high": 0.04809144774473676,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.04799115056142189
+              "varianceShare": 0.03856866539774804
             },
             {
               "step": 2,
-              "varianceShare": 0.2199984902641784
+              "varianceShare": 0.17680443289537645
             },
             {
               "step": 3,
-              "varianceShare": 0.1021978896010274
+              "varianceShare": 0.08213256323857628
             },
             {
               "step": 4,
-              "varianceShare": 0.22087228416659208
+              "varianceShare": 0.1775066678752537
             },
             {
               "step": 5,
-              "varianceShare": 0.40894018540678034
+              "varianceShare": 0.5249876705930455
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 3930500.4649882833,
-          "central": 10004537.090559319,
-          "high": 23488315.397506446,
+          "low": 3479416.99159005,
+          "central": 9878516.074963914,
+          "high": 25071282.60826077,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.04799115056142189
+              "varianceShare": 0.03856866539774804
             },
             {
               "step": 2,
-              "varianceShare": 0.2199984902641784
+              "varianceShare": 0.17680443289537645
             },
             {
               "step": 3,
-              "varianceShare": 0.1021978896010274
+              "varianceShare": 0.08213256323857628
             },
             {
               "step": 4,
-              "varianceShare": 0.22087228416659208
+              "varianceShare": 0.1775066678752537
             },
             {
               "step": 5,
-              "varianceShare": 0.40894018540678034
+              "varianceShare": 0.5249876705930455
             }
           ]
         }
@@ -16447,63 +16447,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.018748297737808138,
-          "central": 0.03730314921897729,
-          "high": 0.06507398757612584,
+          "low": 0.016065315933006377,
+          "central": 0.03694631244477145,
+          "high": 0.07150445840012001,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.054008427395435536
+              "varianceShare": 0.04217701122903553
             },
             {
               "step": 2,
-              "varianceShare": 0.11747620760557402
+              "varianceShare": 0.09174115163633803
             },
             {
               "step": 3,
-              "varianceShare": 0.1158025300851149
+              "varianceShare": 0.09043412014183919
             },
             {
               "step": 4,
-              "varianceShare": 0.24810751349242127
+              "varianceShare": 0.19375556532983454
             },
             {
               "step": 5,
-              "varianceShare": 0.4646053214214543
+              "varianceShare": 0.5818921516629527
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 6407683.16675726,
-          "central": 15976696.033615729,
-          "high": 34809208.20030452,
+          "low": 5614604.365209593,
+          "central": 15658791.392033082,
+          "high": 37113440.33232889,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.054008427395435536
+              "varianceShare": 0.04217701122903553
             },
             {
               "step": 2,
-              "varianceShare": 0.11747620760557402
+              "varianceShare": 0.09174115163633803
             },
             {
               "step": 3,
-              "varianceShare": 0.1158025300851149
+              "varianceShare": 0.09043412014183919
             },
             {
               "step": 4,
-              "varianceShare": 0.24810751349242127
+              "varianceShare": 0.19375556532983454
             },
             {
               "step": 5,
-              "varianceShare": 0.4646053214214543
+              "varianceShare": 0.5818921516629527
             }
           ]
         }
@@ -17326,63 +17326,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.018448627199076625,
-          "central": 0.03655837494151819,
-          "high": 0.06454243932154083,
+          "low": 0.015669667295228812,
+          "central": 0.03623160711323504,
+          "high": 0.0708230096523429,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.05499038902521127
+              "varianceShare": 0.04304991803521508
             },
             {
               "step": 2,
-              "varianceShare": 0.11801210966963242
+              "varianceShare": 0.09238726509301996
             },
             {
               "step": 3,
-              "varianceShare": 0.11876705878627326
+              "varianceShare": 0.09297828650909405
             },
             {
               "step": 4,
-              "varianceShare": 0.24612492561065022
+              "varianceShare": 0.19268199519563578
             },
             {
               "step": 5,
-              "varianceShare": 0.4621055169082327
+              "varianceShare": 0.578902535167035
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 309600.3417326728,
-          "central": 776635.6022438727,
-          "high": 1694738.9193478767,
+          "low": 268037.0289751812,
+          "central": 765675.0055649558,
+          "high": 1813275.184600104,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.05499038902521127
+              "varianceShare": 0.04304991803521508
             },
             {
               "step": 2,
-              "varianceShare": 0.11801210966963242
+              "varianceShare": 0.09238726509301996
             },
             {
               "step": 3,
-              "varianceShare": 0.11876705878627326
+              "varianceShare": 0.09297828650909405
             },
             {
               "step": 4,
-              "varianceShare": 0.24612492561065022
+              "varianceShare": 0.19268199519563578
             },
             {
               "step": 5,
-              "varianceShare": 0.4621055169082327
+              "varianceShare": 0.578902535167035
             }
           ]
         }
@@ -17734,63 +17734,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.0015834798438420087,
-          "central": 0.004024194642985656,
-          "high": 0.00882488552652368,
+          "low": 0.0012208700907249453,
+          "central": 0.0039044165230716537,
+          "high": 0.010040805142027574,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.056292765105679224
+              "varianceShare": 0.03958627191018107
             },
             {
               "step": 2,
-              "varianceShare": 0.3469509545799655
+              "varianceShare": 0.3907467884842947
             },
             {
               "step": 3,
-              "varianceShare": 0.12258178871901214
+              "varianceShare": 0.0862021258035097
             },
             {
               "step": 4,
-              "varianceShare": 0.12077879421155148
+              "varianceShare": 0.08493422164760424
             },
             {
               "step": 5,
-              "varianceShare": 0.35339569738379173
+              "varianceShare": 0.39853059215441033
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 56497.04402587121,
-          "central": 169714.56934669573,
-          "high": 447887.03194576694,
+          "low": 45432.47702073575,
+          "central": 163281.16559801123,
+          "high": 495490.0221232993,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.056292765105679224
+              "varianceShare": 0.03958627191018107
             },
             {
               "step": 2,
-              "varianceShare": 0.3469509545799655
+              "varianceShare": 0.3907467884842947
             },
             {
               "step": 3,
-              "varianceShare": 0.12258178871901214
+              "varianceShare": 0.0862021258035097
             },
             {
               "step": 4,
-              "varianceShare": 0.12077879421155148
+              "varianceShare": 0.08493422164760424
             },
             {
               "step": 5,
-              "varianceShare": 0.35339569738379173
+              "varianceShare": 0.39853059215441033
             }
           ]
         }
@@ -18581,63 +18581,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.0046909288178610805,
-          "central": 0.010090661970072367,
-          "high": 0.019184727663891583,
+          "low": 0.004071270031350378,
+          "central": 0.010046193906156969,
+          "high": 0.020848928684106177,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.0971349605276099
+              "varianceShare": 0.07962239728162694
             },
             {
               "step": 2,
-              "varianceShare": 0.13263586167387018
+              "varianceShare": 0.10872280396908156
             },
             {
               "step": 3,
-              "varianceShare": 0.20617562191787422
+              "varianceShare": 0.16900400421190584
             },
             {
               "step": 4,
-              "varianceShare": 0.19901270660181644
+              "varianceShare": 0.16313249836177793
             },
             {
               "step": 5,
-              "varianceShare": 0.36504084927882924
+              "varianceShare": 0.47951829617560765
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 16597.43235694195,
-          "central": 42758.022174066326,
-          "high": 102123.86542920879,
+          "low": 14757.537283072525,
+          "central": 42149.9499629963,
+          "high": 108403.88823509318,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.0971349605276099
+              "varianceShare": 0.07962239728162694
             },
             {
               "step": 2,
-              "varianceShare": 0.13263586167387018
+              "varianceShare": 0.10872280396908156
             },
             {
               "step": 3,
-              "varianceShare": 0.20617562191787422
+              "varianceShare": 0.16900400421190584
             },
             {
               "step": 4,
-              "varianceShare": 0.19901270660181644
+              "varianceShare": 0.16313249836177793
             },
             {
               "step": 5,
-              "varianceShare": 0.36504084927882924
+              "varianceShare": 0.47951829617560765
             }
           ]
         }
@@ -19085,63 +19085,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.001537352184317953,
-          "central": 0.004001688686137866,
-          "high": 0.00899694210195404,
+          "low": 0.0011953667551538364,
+          "central": 0.0038595970367206363,
+          "high": 0.010261104322129542,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.10248834003045379
+              "varianceShare": 0.07585966910377114
             },
             {
               "step": 2,
-              "varianceShare": 0.29425840428131017
+              "varianceShare": 0.34856960838767026
             },
             {
               "step": 3,
-              "varianceShare": 0.15689791438236386
+              "varianceShare": 0.11613246799178582
             },
             {
               "step": 4,
-              "varianceShare": 0.1567798287657262
+              "varianceShare": 0.11604506355337472
             },
             {
               "step": 5,
-              "varianceShare": 0.2895755125401459
+              "varianceShare": 0.34339319096339815
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 55927.90423550085,
-          "central": 168794.54657618946,
-          "high": 458127.93081707205,
+          "low": 44627.84779362775,
+          "central": 162329.77247560874,
+          "high": 504319.64948977606,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.10248834003045379
+              "varianceShare": 0.07585966910377114
             },
             {
               "step": 2,
-              "varianceShare": 0.29425840428131017
+              "varianceShare": 0.34856960838767026
             },
             {
               "step": 3,
-              "varianceShare": 0.15689791438236386
+              "varianceShare": 0.11613246799178582
             },
             {
               "step": 4,
-              "varianceShare": 0.1567798287657262
+              "varianceShare": 0.11604506355337472
             },
             {
               "step": 5,
-              "varianceShare": 0.2895755125401459
+              "varianceShare": 0.34339319096339815
             }
           ]
         }
@@ -19589,63 +19589,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.001710466708820738,
-          "central": 0.004356711862925558,
-          "high": 0.00937802395045878,
+          "low": 0.0013268521284740423,
+          "central": 0.004229703091525452,
+          "high": 0.010742726472685591,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.09388630349687987
+              "varianceShare": 0.07222434402895334
             },
             {
               "step": 2,
-              "varianceShare": 0.2054151714732056
+              "varianceShare": 0.15802066393784783
             },
             {
               "step": 3,
-              "varianceShare": 0.20387664929290814
+              "varianceShare": 0.15683711797739075
             },
             {
               "step": 4,
-              "varianceShare": 0.38346773206606455
+              "varianceShare": 0.47321548831567467
             },
             {
               "step": 5,
-              "varianceShare": 0.11335414367094183
+              "varianceShare": 0.13970238574013336
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 61069.758257025744,
-          "central": 184678.1533740185,
-          "high": 472340.33621432,
+          "low": 48263.2717089722,
+          "central": 178578.29863498174,
+          "high": 526318.1977019402,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.09388630349687987
+              "varianceShare": 0.07222434402895334
             },
             {
               "step": 2,
-              "varianceShare": 0.2054151714732056
+              "varianceShare": 0.15802066393784783
             },
             {
               "step": 3,
-              "varianceShare": 0.20387664929290814
+              "varianceShare": 0.15683711797739075
             },
             {
               "step": 4,
-              "varianceShare": 0.38346773206606455
+              "varianceShare": 0.47321548831567467
             },
             {
               "step": 5,
-              "varianceShare": 0.11335414367094183
+              "varianceShare": 0.13970238574013336
             }
           ]
         }
@@ -20029,63 +20029,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.014763857060774889,
-          "central": 0.029691330537002774,
-          "high": 0.05248993160056579,
+          "low": 0.012592263170115397,
+          "central": 0.029381419211419617,
+          "high": 0.057749688808156625,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.059474798422604475
+              "varianceShare": 0.04547652205910911
             },
             {
               "step": 2,
-              "varianceShare": 0.12896088369046435
+              "varianceShare": 0.0986080260455767
             },
             {
               "step": 3,
-              "varianceShare": 0.5103780470650155
+              "varianceShare": 0.6256178392559429
             },
             {
               "step": 4,
-              "varianceShare": 0.12600266050256084
+              "varianceShare": 0.09634606458242811
             },
             {
               "step": 5,
-              "varianceShare": 0.1751836103193548
+              "varianceShare": 0.1339515480569432
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 502615.61526810954,
-          "central": 1255759.3550523599,
-          "high": 2772466.105696155,
+          "low": 435945.1643377102,
+          "central": 1241884.9908886552,
+          "high": 2970136.8816678105,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.059474798422604475
+              "varianceShare": 0.04547652205910911
             },
             {
               "step": 2,
-              "varianceShare": 0.12896088369046435
+              "varianceShare": 0.0986080260455767
             },
             {
               "step": 3,
-              "varianceShare": 0.5103780470650155
+              "varianceShare": 0.6256178392559429
             },
             {
               "step": 4,
-              "varianceShare": 0.12600266050256084
+              "varianceShare": 0.09634606458242811
             },
             {
               "step": 5,
-              "varianceShare": 0.1751836103193548
+              "varianceShare": 0.1339515480569432
             }
           ]
         }
@@ -20485,63 +20485,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.003148119729807708,
-          "central": 0.007784909667356772,
-          "high": 0.016478328736288864,
+          "low": 0.00242019023766199,
+          "central": 0.007492594497137528,
+          "high": 0.01892222904519297,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.0932081100497805
+              "varianceShare": 0.06510446754730512
             },
             {
               "step": 2,
-              "varianceShare": 0.36008470561800077
+              "varianceShare": 0.40307396142651414
             },
             {
               "step": 3,
-              "varianceShare": 0.05919387868849855
+              "varianceShare": 0.04134603686327556
             },
             {
               "step": 4,
-              "varianceShare": 0.12811601821749655
+              "varianceShare": 0.08948711808313935
             },
             {
               "step": 5,
-              "varianceShare": 0.3593972874262236
+              "varianceShare": 0.4009884160797658
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": -832304.6003492465,
-          "central": -330376.03013521864,
-          "high": -112716.24893245586,
+          "low": -928274.9558812027,
+          "central": -317978.7561784142,
+          "high": -89320.64226479537,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.0932081100497805
+              "varianceShare": 0.06510446754730512
             },
             {
               "step": 2,
-              "varianceShare": 0.36008470561800077
+              "varianceShare": 0.40307396142651414
             },
             {
               "step": 3,
-              "varianceShare": 0.05919387868849855
+              "varianceShare": 0.04134603686327556
             },
             {
               "step": 4,
-              "varianceShare": 0.12811601821749655
+              "varianceShare": 0.08948711808313935
             },
             {
               "step": 5,
-              "varianceShare": 0.3593972874262236
+              "varianceShare": 0.4009884160797658
             }
           ]
         }
@@ -20908,6 +20908,21 @@
       "madeBy": "claude-fable-5",
       "tocId": null,
       "createdAt": "2026-06-13 23:10:41"
+    },
+    {
+      "id": 25,
+      "map": null,
+      "type": "probability-mapping",
+      "decision": "Widen the None evidence-tier band from [0.05, 0.25, 0.60] to [0.02, 0.20, 0.70]. Supersedes the None entry of decision #7.",
+      "rationale": "David review 2026-06-12, feedback item 3: keep the wide zero-biased band but extend both tails.",
+      "runnerUp": "[0.01, 0.25, 0.75] — rejected as central 0.25 kept too much mass given the wider top.",
+      "confidence": "high",
+      "reversalCondition": "David adjusts the band again after seeing the recomputed aggregates.",
+      "reviewStatus": "approved",
+      "aggregateImpact": "high",
+      "madeBy": "David",
+      "tocId": null,
+      "createdAt": "2026-06-13 23:12:21"
     }
   ],
   "parameters": [
@@ -20959,13 +20974,13 @@
       "category": "evidence-probability",
       "key": "None",
       "value": {
-        "low": 0.05,
-        "central": 0.25,
-        "high": 0.6
+        "low": 0.02,
+        "central": 0.2,
+        "high": 0.7
       },
-      "label": "AI-set, pending review",
+      "label": "David-directed 2026-06-12",
       "description": "No evidence: wide diffuse band, never zero. Collapsing None to 0 would zero out whole chains.",
-      "rationale": null
+      "rationale": "David review 2026-06-12: the None band should reach higher than 60% and lower than 5%, keeping the wide shape and the bias toward zero."
     },
     {
       "id": 5,
@@ -21126,9 +21141,9 @@
     {
       "map": "ai-for-science",
       "metric": "net-expected-impact",
-      "low": 7541895.236197535,
-      "central": 42990267.145974,
-      "high": 106857701.0596146,
+      "low": 5198097.067321207,
+      "central": 42296796.722990334,
+      "high": 113830525.7866679,
       "unit": "people-equiv",
       "method": "sum",
       "sensitivity": null
@@ -21136,9 +21151,9 @@
     {
       "map": "south-africa",
       "metric": "net-expected-impact",
-      "low": 978515.7025985755,
-      "central": 3864155.546051723,
-      "high": 8709464.669973375,
+      "low": 778863.8910672885,
+      "central": 3843072.3510454507,
+      "high": 9084583.645756433,
       "unit": "people-equiv",
       "method": "sum",
       "sensitivity": null
@@ -21146,9 +21161,9 @@
     {
       "map": "ai-for-good-global",
       "metric": "net-expected-impact",
-      "low": -220852906.12611195,
-      "central": 151263472.2163279,
-      "high": 598974036.7045681,
+      "low": -223752241.39079466,
+      "central": 150407212.21275997,
+      "high": 607262999.1852129,
       "unit": "people-equiv",
       "method": "sum",
       "sensitivity": null
@@ -21231,9 +21246,9 @@
       "map": "ai-for-science",
       "metric": "net-expected-impact",
       "date": "2026-06-13",
-      "low": 7541895.236197535,
-      "central": 42990267.145974,
-      "high": 106857701.0596146,
+      "low": 5198097.067321207,
+      "central": 42296796.722990334,
+      "high": 113830525.7866679,
       "unit": "people-equiv"
     },
     {
@@ -21258,9 +21273,9 @@
       "map": "south-africa",
       "metric": "net-expected-impact",
       "date": "2026-06-13",
-      "low": 978515.7025985755,
-      "central": 3864155.546051723,
-      "high": 8709464.669973375,
+      "low": 778863.8910672885,
+      "central": 3843072.3510454507,
+      "high": 9084583.645756433,
       "unit": "people-equiv"
     },
     {
@@ -21285,9 +21300,9 @@
       "map": "ai-for-good-global",
       "metric": "net-expected-impact",
       "date": "2026-06-13",
-      "low": -220852906.12611195,
-      "central": 151263472.2163279,
-      "high": 598974036.7045681,
+      "low": -223752241.39079466,
+      "central": 150407212.21275997,
+      "high": 607262999.1852129,
       "unit": "people-equiv"
     }
   ]

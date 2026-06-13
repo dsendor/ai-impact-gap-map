@@ -24,7 +24,7 @@ const evidenceProb = {
   Strong: P('evidence-probability', 'Strong', { low: 0.75, central: 0.86, high: 0.94 }),
   Moderate: P('evidence-probability', 'Moderate', { low: 0.55, central: 0.7, high: 0.83 }),
   Speculative: P('evidence-probability', 'Speculative', { low: 0.25, central: 0.45, high: 0.66 }),
-  None: P('evidence-probability', 'None', { low: 0.05, central: 0.25, high: 0.6 }),
+  None: P('evidence-probability', 'None', { low: 0.02, central: 0.2, high: 0.7 }),
 };
 const confounderFactor = P('simulation', 'chain_negating_confounder_factor', { low: 0.55, central: 0.72, high: 0.88 });
 const draws = P('simulation', 'monte_carlo_draws', { value: 10000 }).value ?? 10000;

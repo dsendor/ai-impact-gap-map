@@ -41,7 +41,7 @@ export const DEFAULT_PARAMS: WorkbenchParams = {
     Strong: { low: 0.75, central: 0.86, high: 0.94 },
     Moderate: { low: 0.55, central: 0.7, high: 0.83 },
     Speculative: { low: 0.25, central: 0.45, high: 0.66 },
-    None: { low: 0.05, central: 0.25, high: 0.6 },
+    None: { low: 0.02, central: 0.2, high: 0.7 },
   },
   chainNegatingConfounderFactor: { low: 0.55, central: 0.72, high: 0.88 },
   monteCarloDraws: 10000,
