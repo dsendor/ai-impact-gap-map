@@ -1,9 +1,9 @@
 {
   "meta": {
-    "exportedAt": "2026-06-13T23:50:02.507Z",
-    "tocCount": 75,
-    "claimCount": 341,
-    "sourceCount": 385,
+    "exportedAt": "2026-06-13T23:57:23.558Z",
+    "tocCount": 76,
+    "claimCount": 345,
+    "sourceCount": 390,
     "decisionCount": 32
   },
   "maps": [
@@ -120,8 +120,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         },
@@ -161,8 +161,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -202,8 +202,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -243,8 +243,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -284,8 +284,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -429,8 +429,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -470,8 +470,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -511,8 +511,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         },
@@ -552,8 +552,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -593,8 +593,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -737,8 +737,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -778,8 +778,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -819,8 +819,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -860,8 +860,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -901,8 +901,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -1085,8 +1085,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -1126,8 +1126,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -1167,8 +1167,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -1208,8 +1208,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -1249,8 +1249,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         }
@@ -1393,8 +1393,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -1434,8 +1434,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -1475,8 +1475,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -1516,8 +1516,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -1557,8 +1557,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -1701,8 +1701,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         },
@@ -1766,8 +1766,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -1831,8 +1831,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -2071,8 +2071,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -2112,8 +2112,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -2153,8 +2153,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         }
@@ -2281,8 +2281,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -2322,8 +2322,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -2363,8 +2363,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -2404,8 +2404,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -2540,8 +2540,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -2581,8 +2581,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -2622,8 +2622,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -2663,8 +2663,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         }
@@ -2799,8 +2799,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -2840,8 +2840,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -2881,8 +2881,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -2922,8 +2922,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         }
@@ -4210,8 +4210,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -4251,8 +4251,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -4292,8 +4292,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -4333,8 +4333,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -4374,8 +4374,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -4518,8 +4518,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -4559,8 +4559,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -4600,8 +4600,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -4641,8 +4641,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -4682,8 +4682,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -4985,8 +4985,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -5026,8 +5026,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -5067,8 +5067,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -5108,8 +5108,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -5149,8 +5149,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         }
@@ -5294,8 +5294,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -5335,8 +5335,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         },
@@ -5376,8 +5376,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -5417,8 +5417,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -5458,8 +5458,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         }
@@ -5602,8 +5602,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -5643,8 +5643,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -5684,8 +5684,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -5844,8 +5844,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -5885,8 +5885,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -6228,8 +6228,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -6404,8 +6404,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -6445,8 +6445,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -6510,8 +6510,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -6551,8 +6551,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         }
@@ -6854,8 +6854,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -7030,8 +7030,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -7206,8 +7206,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -7247,8 +7247,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -7288,8 +7288,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -7329,8 +7329,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -7370,8 +7370,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -7514,8 +7514,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -7690,8 +7690,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -7731,8 +7731,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         },
@@ -7772,8 +7772,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -7813,8 +7813,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -7854,8 +7854,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -7998,8 +7998,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -8039,8 +8039,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -8080,8 +8080,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -8121,8 +8121,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -8162,8 +8162,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -8307,8 +8307,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -8348,8 +8348,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -8389,8 +8389,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -8430,8 +8430,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -8471,8 +8471,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -9172,8 +9172,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         },
@@ -9237,8 +9237,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         }
@@ -9381,8 +9381,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -9422,8 +9422,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         },
@@ -9487,8 +9487,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -9655,8 +9655,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -9720,8 +9720,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -9912,8 +9912,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -10152,8 +10152,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         },
@@ -10193,8 +10193,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -10258,8 +10258,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         },
@@ -10522,8 +10522,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         }
@@ -10667,8 +10667,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         },
@@ -10708,8 +10708,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         },
@@ -10749,8 +10749,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -10790,8 +10790,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -10926,8 +10926,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "arxiv:verified"
             }
           ]
         },
@@ -10967,8 +10967,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -11008,8 +11008,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -11049,8 +11049,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -11185,8 +11185,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -11226,8 +11226,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -11267,8 +11267,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -11395,8 +11395,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         },
@@ -11436,8 +11436,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -11477,8 +11477,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -11606,8 +11606,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -11647,8 +11647,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         },
@@ -11688,8 +11688,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -11729,8 +11729,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         },
@@ -11770,8 +11770,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         }
@@ -11914,8 +11914,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -11955,8 +11955,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -11996,8 +11996,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -12124,8 +12124,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -12165,8 +12165,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -12206,8 +12206,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -12247,8 +12247,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -12288,8 +12288,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -12432,8 +12432,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -12473,8 +12473,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -12514,8 +12514,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -12555,8 +12555,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -12596,8 +12596,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -12740,8 +12740,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": false,
+              "citationDetail": "url-check:unreachable"
             }
           ]
         },
@@ -12781,8 +12781,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -12822,8 +12822,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -12950,8 +12950,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -12991,8 +12991,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -13032,8 +13032,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -13160,8 +13160,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -13201,8 +13201,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -13242,8 +13242,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -13370,8 +13370,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -13411,8 +13411,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -13452,8 +13452,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -13493,8 +13493,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -13629,8 +13629,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -13670,8 +13670,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -13711,8 +13711,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -13752,8 +13752,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -13888,8 +13888,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -13929,8 +13929,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -13970,8 +13970,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         },
@@ -14011,8 +14011,8 @@
               "studyType": null,
               "datePublished": null,
               "limitations": null,
-              "citationVerified": null,
-              "citationDetail": null
+              "citationVerified": true,
+              "citationDetail": "url-check:verified"
             }
           ]
         }
@@ -14315,7 +14315,7 @@
               "datePublished": null,
               "limitations": null,
               "citationVerified": false,
-              "citationDetail": "crossref:metadata-mismatch; crossref:metadata-mismatch"
+              "citationDetail": "crossref:metadata-mismatch; crossref:metadata-mismatch; crossref:metadata-mismatch"
             },
             {
               "id": 25,
@@ -14388,7 +14388,7 @@
               "datePublished": null,
               "limitations": null,
               "citationVerified": false,
-              "citationDetail": "arxiv:metadata-mismatch; arxiv:metadata-mismatch"
+              "citationDetail": "arxiv:metadata-mismatch; arxiv:metadata-mismatch; arxiv:metadata-mismatch"
             }
           ]
         }
@@ -14545,7 +14545,7 @@
               "datePublished": "2025",
               "limitations": "Performance varies sharply by review/domain; precision drops under real class imbalance; not significantly more accurate than humans for title-abstract screening, requiring domain validation before autonomous use.",
               "citationVerified": false,
-              "citationDetail": "crossref:metadata-mismatch; crossref:metadata-mismatch"
+              "citationDetail": "crossref:metadata-mismatch; crossref:metadata-mismatch; crossref:metadata-mismatch"
             },
             {
               "id": 29,
@@ -14561,7 +14561,7 @@
               "datePublished": "2026",
               "limitations": "Detects fabricated/non-existent references, not all forms of citation error; attribution to AI is correlational (timing coincidence), not causally proven.",
               "citationVerified": false,
-              "citationDetail": "semantic-scholar:unreachable; url-check:unreachable; semantic-scholar:unreachable; url-check:unreachable"
+              "citationDetail": "semantic-scholar:unreachable; url-check:unreachable; semantic-scholar:unreachable; url-check:unreachable; semantic-scholar:unreachable; url-check:unreachable"
             }
           ]
         },
@@ -15149,7 +15149,7 @@
               "datePublished": null,
               "limitations": null,
               "citationVerified": false,
-              "citationDetail": "url-check:unreachable; url-check:unreachable"
+              "citationDetail": "url-check:unreachable; url-check:unreachable; url-check:unreachable"
             },
             {
               "id": 47,
@@ -15181,7 +15181,7 @@
               "datePublished": null,
               "limitations": null,
               "citationVerified": false,
-              "citationDetail": "url-check:unreachable; url-check:unreachable"
+              "citationDetail": "url-check:unreachable; url-check:unreachable; url-check:unreachable"
             }
           ]
         }
@@ -15524,7 +15524,7 @@
               "datePublished": null,
               "limitations": null,
               "citationVerified": false,
-              "citationDetail": "url-check:unreachable; url-check:unreachable"
+              "citationDetail": "url-check:unreachable; url-check:unreachable; url-check:unreachable"
             },
             {
               "id": 58,
@@ -15860,7 +15860,7 @@
               "datePublished": "2023-12-22",
               "limitations": "Computational docking benchmark; does not test all refinement workflows or induced-fit/ensemble methods that may partially recover accuracy.",
               "citationVerified": false,
-              "citationDetail": "crossref:metadata-mismatch; crossref:metadata-mismatch"
+              "citationDetail": "crossref:metadata-mismatch; crossref:metadata-mismatch; crossref:metadata-mismatch"
             },
             {
               "id": 65,
@@ -15917,7 +15917,7 @@
               "datePublished": "2025-06-01",
               "limitations": "Single uncontrolled program; vendor-involved; speed measured against industry averages, not a matched internal control.",
               "citationVerified": false,
-              "citationDetail": "crossref:metadata-mismatch; crossref:metadata-mismatch"
+              "citationDetail": "crossref:metadata-mismatch; crossref:metadata-mismatch; crossref:metadata-mismatch"
             },
             {
               "id": 67,
@@ -16031,7 +16031,7 @@
               "datePublished": "2025-09-01",
               "limitations": "Review of an immature field; conclusions are necessarily provisional pending late-stage readouts.",
               "citationVerified": false,
-              "citationDetail": "crossref:metadata-mismatch; crossref:metadata-mismatch"
+              "citationDetail": "crossref:metadata-mismatch; crossref:metadata-mismatch; crossref:metadata-mismatch"
             },
             {
               "id": 71,
@@ -16228,7 +16228,7 @@
               "datePublished": null,
               "limitations": null,
               "citationVerified": false,
-              "citationDetail": "arxiv:metadata-mismatch; arxiv:metadata-mismatch"
+              "citationDetail": "arxiv:metadata-mismatch; arxiv:metadata-mismatch; arxiv:metadata-mismatch"
             },
             {
               "id": 88,
@@ -16904,7 +16904,7 @@
               "datePublished": "2024-05-28",
               "limitations": "Opinion/commentary; asserts rather than measures the causal link.",
               "citationVerified": false,
-              "citationDetail": "url-check:unreachable; url-check:unreachable"
+              "citationDetail": "url-check:unreachable; url-check:unreachable; url-check:unreachable"
             },
             {
               "id": 110,
@@ -17451,6 +17451,302 @@
             {
               "step": 5,
               "varianceShare": 0.578902535167035
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "map": "ai-for-science",
+      "name": "Symbolic Regression / AI Theory Discovery → Interpretable Laws from Data → New Physical Models",
+      "domain": "Scientific Research",
+      "type": "Benefit",
+      "status": "research-complete",
+      "exclusionReason": null,
+      "impactScale": null,
+      "achievableImpactScale": "Large",
+      "impactEstimate": null,
+      "discoverySignificance": "Major",
+      "weakestEvidenceLevel": "None",
+      "investmentLevel": "Light",
+      "investmentCase": null,
+      "primaryGapType": "Needs Evidence + Time",
+      "investableInsight": "Fund SR benchmarks/methods targeting NEW-equation discovery on noisy, high-dimensional real data (LLM-SRBench-style) plus domain pilots (cosmology halo profiles, materials constitutive laws) where a compact interpretable law has clear downstream use. Avoid generic \"fund SR research\" — already happening; the under-attacked gap is discovery (not rediscovery) on real data.",
+      "chainNarrative": "This chain claims that symbolic-regression and AI equation-discovery systems (AI Feynman, PySR, transformer/LLM-guided SR, LLM-SR agents) can distill human-readable mathematical laws directly from experimental and observational data, and that those interpretable laws yield genuinely new physical models — not just curve fits. Evidence is Strong at the front: AI Feynman recovered 100/100 equations in the Feynman benchmark and PySR-class tools are in routine use, and SR has produced useful empirical relations in cosmology (dark-matter halo profiles), materials constitutive laws, and fluid closures. The chain weakens sharply in the middle: to date SR has overwhelmingly REDISCOVERED known laws or fit compact empirical relations on curated, low-noise, low-dimensional data — it has not autonomously discovered a genuinely new fundamental law of nature, and performance degrades on noisy, high-dimensional, derivative/integral-laden real data. The terminal claim (Foundational \"new physical models / new laws\") is the aspiration; the realistic stopping point today is Major — a powerful new method that compresses data into interpretable models and opens an equation-discovery research direction, with Foundational potential gated on solving noise, dimensionality, and the discovery-vs-rediscovery gap.",
+      "keyConfounders": "Discovery-vs-rediscovery gap (every flagship SR result recovers KNOWN equations); SR outputs need expert vetting to separate law from coincidental fit (partial automation); degradation on noisy/high-dimensional/derivative-laden real data; foundational laws gain acceptance via theoretical embedding + experiment, not regression fit.",
+      "timeHorizon": "Medium-term",
+      "numberOfSteps": 4,
+      "numberOfGaps": 3,
+      "dagPage": null,
+      "provenance": {
+        "modelUsed": "claude-opus-4-8",
+        "reviewModelUsed": null,
+        "refusalCount": 0,
+        "notes": null,
+        "lastReviewed": "2026-06-13 23:53:28",
+        "reviewer": "claude-opus-4-8 (skeptic pass)"
+      },
+      "geographyTags": [
+        "Global"
+      ],
+      "skepticalReview": {
+        "verdict": "conditional",
+        "reviewer": "claude-opus-4-8 (skeptic pass, isolated stance)",
+        "preMortem": "Assume total failure: SR never crosses from rediscovering known physics to autonomously discovering a genuinely new law. On real noisy/high-dimensional data its outputs are either rediscoveries, overfit compact fits no domain expert would call a \"law\", or so prior-dependent that the human supplies the physics and the AI supplies the search. The Foundational endpoint is a category error — laws of nature gain acceptance through theoretical embedding and experimental confirmation, not regression goodness-of-fit.",
+        "whatsBroken": "The chain is built all-or-nothing toward a Foundational endpoint that has zero track record. Step 3 (genuinely-new vs rediscovery) is the load-bearing link and it is Speculative-to-None: every flagship SR result to date recovers KNOWN equations. Step 4 (foundational new models) has NO supporting evidence at all and should not be read as \"likely later\" — it is the hypothesis, not a finding. SR also degrades on exactly the data real discovery requires (noisy, high-dimensional, derivative/integral-laden), and its outputs need expert adjudication to separate law from coincidence. Calling the ToC Foundational would mislead; it is Major because the METHOD opens an equation-discovery direction, not because new laws exist.",
+        "whatsSalvageable": "Steps 1-2 are a defensible, fundable thesis: SR is a working interpretable-modeling tool with real domain wins (halo profiles, constitutive laws). The investable action is targeted — fund noisy-real-data new-equation benchmarks and domain pilots — and survives the stress test without collapsing to \"monitor\". Discovery rating Major (not Foundational) is the honest ceiling given current evidence.",
+        "evidenceLevelBefore": "Strong",
+        "evidenceLevelAfter": "Speculative",
+        "checks": {
+          "tieredImpact": "High-confidence sub-chain = steps 1-2 (Strong/Moderate): SR is a real, working tool that extracts interpretable relations on clean and some real data. That sub-chain delivers Large method-value for modelers and some domain scientists. The Major discovery rating rests here, not on step 3-4.",
+          "whoBenefits": "Step1: method developers + computational scientists. Step2: cosmology/materials/fluids domain scientists who get usable empirical laws. Step3-4: \"the field\"/\"science\" — abstract, no concrete beneficiary yet because no new law has been produced. Equity break: benefit shifts from tool-builders to \"all of science\" exactly where evidence collapses.",
+          "confounderCompleteness": "Chain-negating confounder IS present and named: the discovery-vs-rediscovery gap (step 3). Second confounder: SR outputs require expert vetting to distinguish law from coincidental fit — automation is partial. Third: high-noise/high-dimensional/derivative-laden real data degrades all current SR. These negate the Foundational endpoint, not merely weaken it.",
+          "investableInsightStressTest": "Investable insight: fund SR benchmarks and methods that specifically target NEW-equation discovery on noisy real data (e.g. LLM-SRBench-style), and SR-for-domain pilots (cosmology, materials) where a compact interpretable law has clear downstream use — NOT \"fund general SR research\", which is already happening.",
+          "adjacentInvestmentCheck": "Adjacent investment is real but modest and mostly academic + DeepMind/Meta FAIR-adjacent + NSF; no $100M+ commercial rush specifically on SR-for-new-law-discovery. The gap (noisy-real-data new-law discovery) is genuinely under-attacked relative to its aspiration.",
+          "investmentLevelSanity": "Rollup weakest-link investment = Minimal/None at step 4, which is correct: there is no investable \"produce a foundational law\" action — that is a research outcome, not a fundable line item. The signal is honest, not an artifact.",
+          "investmentLevelVerification": "Capital sources considered: academic grants (NSF/ERC), industry research labs (DeepMind, Meta FAIR-adjacent SR work), open-source (PySR community). Industry R&D here is small vs other AI-for-science areas — SR is not a large commercial market. No vendor conflict inflating evidence.",
+          "capitalSourcesAnnotation": "Light (academic + open-source + modest industry-research; no large commercial SR market — federal/academic dominant).",
+          "endStateFeasibility": "Terminal \"new physical models / textbook-changing laws\" is NOT presently measurable or attributable to SR: zero documented cases of an SR system autonomously producing a community-accepted foundational law. Attribution would also be contested (human priors vs machine). Structural limitation, flagged.",
+          "dagBuilt": false
+        },
+        "createdAt": "2026-06-13 23:53:18"
+      },
+      "claims": [
+        {
+          "id": 351,
+          "step": 1,
+          "name": "AI symbolic-regression systems (AI Feynman, PySR, transformer/LLM-guided SR) reliably recover compact, human-readable mathematical expressions from clean data, matching or exceeding prior tools on standard benchmarks.",
+          "evidenceLevel": "Strong",
+          "investmentLevel": "Moderate",
+          "impactScale": null,
+          "valueIfWeStopHere": "Large",
+          "whoBenefits": "Computational scientists, physicists, applied-math modelers — gain interpretable model-discovery tooling.",
+          "gapType": "Not a Gap",
+          "isGap": false,
+          "timeHorizon": null,
+          "keyEvidence": "AI Feynman recovered 100/100 Feynman-Lectures equations and 90% of bonus equations vs Eureqa 68%/15% (Udrescu & Tegmark, Science Advances 2020). Parallel Symbolic Enumeration reports up to 99% recovery-accuracy gains and order-of-magnitude runtime cuts across 200+ problem sets.",
+          "investmentNotes": null,
+          "keyBottleneck": "Search-space explosion / runtime on higher-arity expressions; benchmark data is clean and low-dimensional.",
+          "aiChangesThis": "Yes",
+          "evidenceGeography": null,
+          "transferabilityDiscount": null,
+          "source": "https://www.science.org/doi/10.1126/sciadv.aay2631",
+          "notes": null,
+          "refusalFlag": false,
+          "modelUsed": "claude-opus-4-8",
+          "sources": [
+            {
+              "id": 386,
+              "url": "https://www.science.org/doi/10.1126/sciadv.aay2631",
+              "doi": "10.1126/sciadv.aay2631",
+              "arxivId": null,
+              "title": "AI Feynman: A physics-inspired method for symbolic regression",
+              "authors": "Udrescu, Tegmark",
+              "year": 2020,
+              "sourceType": "paper",
+              "keyFinding": "Recovered 100/100 Feynman-Lectures equations and 90% of bonus equations, far exceeding prior tools; all are KNOWN equations (rediscovery).",
+              "studyType": "method/benchmark",
+              "datePublished": null,
+              "limitations": null,
+              "citationVerified": true,
+              "citationDetail": "crossref:verified"
+            },
+            {
+              "id": 387,
+              "url": "https://arxiv.org/abs/2407.04405",
+              "doi": null,
+              "arxivId": null,
+              "title": "Discovering physical laws with parallel symbolic enumeration",
+              "authors": null,
+              "year": 2024,
+              "sourceType": "preprint",
+              "keyFinding": "Parallel Symbolic Enumeration: up to 99% recovery-accuracy gain and order-of-magnitude runtime reduction across 200+ problem sets.",
+              "studyType": "method/benchmark",
+              "datePublished": null,
+              "limitations": null,
+              "citationVerified": true,
+              "citationDetail": "arxiv:verified"
+            }
+          ]
+        },
+        {
+          "id": 352,
+          "step": 2,
+          "name": "These methods extend from clean benchmarks to real, noisy, higher-dimensional experimental/observational data and still extract correct interpretable relations.",
+          "evidenceLevel": "Moderate",
+          "investmentLevel": "Moderate",
+          "impactScale": null,
+          "valueIfWeStopHere": "Large",
+          "whoBenefits": "Domain scientists in cosmology, materials, fluids — get usable empirical laws on real datasets.",
+          "gapType": "Needs Evidence",
+          "isGap": true,
+          "timeHorizon": null,
+          "keyEvidence": "SR has produced real empirical relations: dark-matter halo profiles from kinematics, metallic constitutive laws under deformation, fluid closures (Royal Society SR-in-Physical-Sciences meeting, Apr 2025). AI Feynman authors note degraded performance on arbitrary compositions lacking symmetry/separability and no native handling of derivatives/integrals.",
+          "investmentNotes": null,
+          "keyBottleneck": "Noise, confounding, high dimensionality, and equations with derivatives/integrals degrade SR; results need expert vetting.",
+          "aiChangesThis": "Partially",
+          "evidenceGeography": null,
+          "transferabilityDiscount": null,
+          "source": "https://arxiv.org/pdf/2512.15920",
+          "notes": null,
+          "refusalFlag": false,
+          "modelUsed": "claude-opus-4-8",
+          "sources": [
+            {
+              "id": 388,
+              "url": "https://arxiv.org/pdf/2512.15920",
+              "doi": null,
+              "arxivId": null,
+              "title": "Introduction to Symbolic Regression in the Physical Sciences",
+              "authors": null,
+              "year": 2025,
+              "sourceType": "preprint",
+              "keyFinding": "Reviews SR applications to real data (cosmology halo profiles, materials constitutive laws); notes noise/dimensionality limits.",
+              "studyType": "review",
+              "datePublished": null,
+              "limitations": null,
+              "citationVerified": true,
+              "citationDetail": "arxiv:verified"
+            }
+          ]
+        },
+        {
+          "id": 353,
+          "step": 3,
+          "name": "The interpretable relations SR extracts are genuinely NEW laws/models (not rediscoveries of known physics or local curve fits), giving explanatory or out-of-distribution predictive power.",
+          "evidenceLevel": "Speculative",
+          "investmentLevel": "Light",
+          "impactScale": null,
+          "valueIfWeStopHere": "Large",
+          "whoBenefits": "The broader scientific enterprise — IF new laws emerge. Currently mainly method-developers.",
+          "gapType": "Needs Evidence + Time",
+          "isGap": true,
+          "timeHorizon": null,
+          "keyEvidence": "Multiple reviews note AI Feynman and peers have NOT discovered genuinely new physical laws — benchmarks are known equations (Udrescu & Tegmark 2020; SR reviews). LLM-SRBench (2025) frames new-equation discovery as still an open, unsolved benchmark.",
+          "investmentNotes": null,
+          "keyBottleneck": "Discovery-vs-rediscovery gap: nearly all demonstrated SR results recover KNOWN equations or compact fits; no autonomous discovery of a genuinely new fundamental law yet.",
+          "aiChangesThis": "Partially",
+          "evidenceGeography": null,
+          "transferabilityDiscount": null,
+          "source": "https://arxiv.org/abs/2407.04405",
+          "notes": null,
+          "refusalFlag": false,
+          "modelUsed": "claude-opus-4-8",
+          "sources": [
+            {
+              "id": 389,
+              "url": "https://arxiv.org/abs/2407.04405",
+              "doi": null,
+              "arxivId": null,
+              "title": "Discovering physical laws with parallel symbolic enumeration",
+              "authors": null,
+              "year": 2024,
+              "sourceType": "preprint",
+              "keyFinding": "Benchmarks remain known-equation recovery; new-law discovery still open.",
+              "studyType": "preprint",
+              "datePublished": null,
+              "limitations": null,
+              "citationVerified": true,
+              "citationDetail": "arxiv:verified"
+            }
+          ]
+        },
+        {
+          "id": 354,
+          "step": 4,
+          "name": "Accumulated AI-discovered interpretable laws compound into new physical models that reshape parts of a field — Foundational, textbook-changing discovery.",
+          "evidenceLevel": "None",
+          "investmentLevel": "Minimal/None",
+          "impactScale": null,
+          "valueIfWeStopHere": "Large",
+          "whoBenefits": "Whole fields, in principle — but this is aspirational, not demonstrated.",
+          "gapType": "Needs Evidence + Time",
+          "isGap": true,
+          "timeHorizon": null,
+          "keyEvidence": "No published case of a symbolic-regression system autonomously producing a foundational, field-rewriting law accepted by a physics community as of mid-2026. Aspiration is widely stated (Royal Society 2025) but unrealized.",
+          "investmentNotes": null,
+          "keyBottleneck": "No track record of SR-originated foundational laws; requires steps 2-3 to first close, plus community acceptance and theoretical embedding.",
+          "aiChangesThis": "Partially",
+          "evidenceGeography": null,
+          "transferabilityDiscount": null,
+          "source": "https://arxiv.org/pdf/2512.15920",
+          "notes": null,
+          "refusalFlag": false,
+          "modelUsed": "claude-opus-4-8",
+          "sources": [
+            {
+              "id": 390,
+              "url": "https://arxiv.org/pdf/2512.15920",
+              "doi": null,
+              "arxivId": null,
+              "title": "Introduction to Symbolic Regression in the Physical Sciences",
+              "authors": null,
+              "year": 2025,
+              "sourceType": "preprint",
+              "keyFinding": "Foundational new-law discovery via SR remains an aspiration, not a demonstrated result.",
+              "studyType": "review",
+              "datePublished": null,
+              "limitations": null,
+              "citationVerified": true,
+              "citationDetail": "arxiv:verified"
+            }
+          ]
+        }
+      ],
+      "tocSources": [],
+      "aggregates": [
+        {
+          "metric": "chain-success-probability",
+          "low": 0.023049661420688226,
+          "central": 0.05318327377758275,
+          "high": 0.10288321380929573,
+          "unit": "probability",
+          "method": "monte-carlo-10000",
+          "paramsHash": "default",
+          "sensitivity": [
+            {
+              "step": 1,
+              "varianceShare": 0.046520943142360174
+            },
+            {
+              "step": 2,
+              "varianceShare": 0.10086521869463483
+            },
+            {
+              "step": 3,
+              "varianceShare": 0.20944049313147858
+            },
+            {
+              "step": 4,
+              "varianceShare": 0.6431733450315263
+            }
+          ]
+        },
+        {
+          "metric": "expected-impact-index",
+          "low": 0,
+          "central": 0,
+          "high": 0,
+          "unit": "people-equiv",
+          "method": "monte-carlo-10000",
+          "paramsHash": "default",
+          "sensitivity": [
+            {
+              "step": 1,
+              "varianceShare": 0.046520943142360174
+            },
+            {
+              "step": 2,
+              "varianceShare": 0.10086521869463483
+            },
+            {
+              "step": 3,
+              "varianceShare": 0.20944049313147858
+            },
+            {
+              "step": 4,
+              "varianceShare": 0.6431733450315263
             }
           ]
         }
@@ -18048,7 +18344,7 @@
               "datePublished": null,
               "limitations": null,
               "citationVerified": false,
-              "citationDetail": "url-check:unreachable"
+              "citationDetail": "url-check:unreachable; url-check:unreachable"
             }
           ]
         },
@@ -18121,7 +18417,7 @@
               "datePublished": null,
               "limitations": null,
               "citationVerified": false,
-              "citationDetail": "url-check:unreachable"
+              "citationDetail": "url-check:unreachable; url-check:unreachable"
             }
           ]
         },
@@ -18178,7 +18474,7 @@
               "datePublished": null,
               "limitations": null,
               "citationVerified": false,
-              "citationDetail": "url-check:unreachable"
+              "citationDetail": "url-check:unreachable; url-check:unreachable"
             },
             {
               "id": 121,
@@ -18194,7 +18490,7 @@
               "datePublished": null,
               "limitations": null,
               "citationVerified": false,
-              "citationDetail": "url-check:unreachable"
+              "citationDetail": "url-check:unreachable; url-check:unreachable"
             }
           ]
         }
@@ -18367,7 +18663,7 @@
               "datePublished": null,
               "limitations": null,
               "citationVerified": false,
-              "citationDetail": "arxiv:metadata-mismatch"
+              "citationDetail": "arxiv:metadata-mismatch; arxiv:metadata-mismatch"
             },
             {
               "id": 191,
@@ -18497,7 +18793,7 @@
               "datePublished": null,
               "limitations": null,
               "citationVerified": false,
-              "citationDetail": "url-check:unreachable"
+              "citationDetail": "url-check:unreachable; url-check:unreachable"
             },
             {
               "id": 196,
@@ -18554,7 +18850,7 @@
               "datePublished": null,
               "limitations": null,
               "citationVerified": false,
-              "citationDetail": "url-check:unreachable"
+              "citationDetail": "url-check:unreachable; url-check:unreachable"
             },
             {
               "id": 198,
@@ -18611,7 +18907,7 @@
               "datePublished": null,
               "limitations": null,
               "citationVerified": false,
-              "citationDetail": "crossref:metadata-mismatch"
+              "citationDetail": "crossref:metadata-mismatch; crossref:metadata-mismatch"
             },
             {
               "id": 200,
@@ -19132,7 +19428,7 @@
               "datePublished": null,
               "limitations": null,
               "citationVerified": false,
-              "citationDetail": "url-check:unreachable"
+              "citationDetail": "url-check:unreachable; url-check:unreachable"
             },
             {
               "id": 137,
@@ -19418,7 +19714,7 @@
               "datePublished": null,
               "limitations": null,
               "citationVerified": false,
-              "citationDetail": "url-check:unreachable"
+              "citationDetail": "url-check:unreachable; url-check:unreachable"
             },
             {
               "id": 166,
@@ -19434,7 +19730,7 @@
               "datePublished": null,
               "limitations": null,
               "citationVerified": false,
-              "citationDetail": "url-check:unreachable"
+              "citationDetail": "url-check:unreachable; url-check:unreachable"
             }
           ]
         },
@@ -19475,7 +19771,7 @@
               "datePublished": null,
               "limitations": null,
               "citationVerified": false,
-              "citationDetail": "url-check:unreachable"
+              "citationDetail": "url-check:unreachable; url-check:unreachable"
             },
             {
               "id": 168,
@@ -19548,7 +19844,7 @@
               "datePublished": null,
               "limitations": null,
               "citationVerified": false,
-              "citationDetail": "url-check:unreachable"
+              "citationDetail": "url-check:unreachable; url-check:unreachable"
             },
             {
               "id": 171,
@@ -19653,7 +19949,7 @@
               "datePublished": null,
               "limitations": null,
               "citationVerified": false,
-              "citationDetail": "url-check:unreachable"
+              "citationDetail": "url-check:unreachable; url-check:unreachable"
             }
           ]
         }
@@ -19834,7 +20130,7 @@
               "datePublished": "2025-03-01",
               "limitations": "Programme (not RCT) setting; performance varies by threshold and subgroup; Lesotho data pooled with SA.",
               "citationVerified": false,
-              "citationDetail": "crossref:metadata-mismatch"
+              "citationDetail": "crossref:metadata-mismatch; crossref:metadata-mismatch"
             }
           ]
         },
@@ -20021,7 +20317,7 @@
               "datePublished": "2016-11-01",
               "limitations": "Drug-resistant TB subgroup; pre-CAD era; interval driven by decentralisation, not AI.",
               "citationVerified": false,
-              "citationDetail": "crossref:metadata-mismatch"
+              "citationDetail": "crossref:metadata-mismatch; crossref:metadata-mismatch"
             }
           ]
         },
@@ -20062,7 +20358,7 @@
               "datePublished": "2025-01-01",
               "limitations": "Ecological/associational; confounded by simultaneous ART scale-up and other interventions; diagnostics-general, not AI-CAD-specific; region-wide, not SA-disaggregated.",
               "citationVerified": false,
-              "citationDetail": "crossref:metadata-mismatch"
+              "citationDetail": "crossref:metadata-mismatch; crossref:metadata-mismatch"
             },
             {
               "id": 148,
@@ -20332,7 +20628,7 @@
               "datePublished": "2024",
               "limitations": "Net headcount change confounded by cost-cutting and weak GDP; not isolated to AI/automation.",
               "citationVerified": false,
-              "citationDetail": "url-check:unreachable"
+              "citationDetail": "url-check:unreachable; url-check:unreachable"
             },
             {
               "id": 180,
@@ -20348,7 +20644,7 @@
               "datePublished": "2024",
               "limitations": "Industry-positive framing; understates whether redeployment fully offsets operator job loss.",
               "citationVerified": false,
-              "citationDetail": "url-check:unreachable"
+              "citationDetail": "url-check:unreachable; url-check:unreachable"
             },
             {
               "id": 181,
@@ -20364,7 +20660,7 @@
               "datePublished": "2025",
               "limitations": "Branch/floor-space reduction is a proxy for, not a direct count of, displaced low-skill jobs.",
               "citationVerified": false,
-              "citationDetail": "url-check:unreachable"
+              "citationDetail": "url-check:unreachable; url-check:unreachable"
             }
           ]
         },
@@ -21408,18 +21704,18 @@
       "map": "ai-for-science",
       "metric": "pct-investment-ready",
       "date": "2026-06-13",
-      "low": 0.125,
-      "central": 0.125,
-      "high": 0.125,
+      "low": 0.1111111111111111,
+      "central": 0.1111111111111111,
+      "high": 0.1111111111111111,
       "unit": "fraction"
     },
     {
       "map": "ai-for-science",
       "metric": "mean-weakest-evidence",
       "date": "2026-06-13",
-      "low": 0.25,
-      "central": 0.25,
-      "high": 0.25,
+      "low": 0.2222222222222222,
+      "central": 0.2222222222222222,
+      "high": 0.2222222222222222,
       "unit": "score-0-3"
     },
     {
@@ -21435,18 +21731,18 @@
       "map": "ai-for-good-global",
       "metric": "pct-investment-ready",
       "date": "2026-06-13",
-      "low": 0.015151515151515152,
-      "central": 0.015151515151515152,
-      "high": 0.015151515151515152,
+      "low": 0.014925373134328358,
+      "central": 0.014925373134328358,
+      "high": 0.014925373134328358,
       "unit": "fraction"
     },
     {
       "map": "ai-for-good-global",
       "metric": "mean-weakest-evidence",
       "date": "2026-06-13",
-      "low": 0.7878787878787878,
-      "central": 0.7878787878787878,
-      "high": 0.7878787878787878,
+      "low": 0.7761194029850746,
+      "central": 0.7761194029850746,
+      "high": 0.7761194029850746,
       "unit": "score-0-3"
     },
     {
