@@ -8,6 +8,7 @@ import { Tornado } from '@/components/Tornado';
 import {
   Card, EvidenceBadge, TypeBadge, InvestmentDots, StatusPill, RangeBar,
 } from '@/components/primitives';
+import { stopHereLabel, stopHereValue } from '@/lib/labels';
 
 export function generateStaticParams() {
   return data.theories.map((t) => ({ map: t.map, id: String(t.id) }));
@@ -110,13 +111,13 @@ export default async function TocPage({
                 <th className="px-3 py-2 font-medium">Step</th>
                 <th className="px-3 py-2 font-medium">Claim</th>
                 <th className="px-3 py-2 font-medium">Evidence</th>
-                <th className="px-3 py-2 font-medium">Value if we stop here</th>
+                <th className="px-3 py-2 font-medium">{stopHereLabel(theory.type)}</th>
                 <th className="px-3 py-2 font-medium">Investment</th>
                 <th className="px-3 py-2 font-medium">AI changes this?</th>
               </tr>
             </thead>
             <tbody>
-              {steps.map((c) => {
+              {steps.map((c, idx) => {
                 const bottleneck = (c.step ?? -1) === result.weakestStep;
                 return (
                   <tr key={c.id} className={`border-b border-border/60 ${bottleneck ? 'bg-[#c9a227]/10' : ''}`}>
@@ -127,7 +128,11 @@ export default async function TocPage({
                     </td>
                     <td className="px-3 py-2"><EvidenceBadge level={c.evidenceLevel} /></td>
                     <td className="px-3 py-2">
-                      <span className="font-medium">{c.valueIfWeStopHere ?? '—'}</span>
+                      <span className="font-medium">{stopHereValue(c.valueIfWeStopHere, theory.type)}</span>
+                      {idx > 0 && c.valueIfWeStopHere != null &&
+                        steps[idx - 1].valueIfWeStopHere === c.valueIfWeStopHere && (
+                        <span className="ml-1 text-xs text-muted">· no marginal value</span>
+                      )}
                       {c.whoBenefits && <div className="text-xs text-muted">{c.whoBenefits}</div>}
                     </td>
                     <td className="px-3 py-2"><InvestmentDots level={c.investmentLevel} /></td>
