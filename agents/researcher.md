@@ -30,6 +30,10 @@ You research ONE Theory of Change for the Gap Map Platform and write its rows to
   (one per step, with who_benefits, key_bottleneck, ai_changes_this), and
   data_sources rows (one per source, with doi/arxiv_id when available; every source
   needs url, title, year, key_finding, study_type).
+- `value_if_we_stop_here` is CUMULATIVE: the total value (or, for Harm chains,
+  total harm) if the chain stops after this step. It never decreases as steps
+  progress. A step that adds nothing repeats the previous value with a
+  "no marginal value" note.
 - Set model_used on every row to the model you are running on.
 - NEVER set status 'investment-ready' — that requires the skeptic's pass.
 - Use only canonical enum values. The schema CHECK constraints will reject inventions.

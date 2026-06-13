@@ -79,6 +79,16 @@ A per-claim dimension capturing the **tiered impact** insight: what impact is de
 
 When recording this in a chain summary table, name the beneficiary population alongside the level (see `skeptical-review.md`, Check 1a).
 
+### Value if we stop here — cumulative semantics (David review, 2026-06-12)
+
+`value_if_we_stop_here` at step *n* is the **total** value already realized if the
+chain stops after step *n* — not the marginal value of step *n*. It is therefore
+monotone non-decreasing along the chain (No Value ≤ Low ≤ Large ≤ Transformational).
+If a step adds nothing on its own, repeat the previous step's value and note
+"no marginal value" in the claim's notes. For Harm chains, read the field as
+**harm if we stop here** — the total harm already done by that point.
+`engine/fix-cumulative-value.mjs --check` enforces this invariant.
+
 ### Time Horizon
 
 | Level | Definition | Example |
