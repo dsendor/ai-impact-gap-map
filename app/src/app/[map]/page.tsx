@@ -8,7 +8,7 @@ import {
   needsEvidence,
 } from '@/lib/compute';
 import type { MapId } from '@/lib/types';
-import { OpportunityScatter, type ScatterPoint } from '@/components/OpportunityScatter';
+import { OpportunityScatterWrapper } from '@/components/OpportunityScatter';
 import { TocTable } from '@/components/TocTable';
 import { Card, StatCard, EvidenceBadge, PageLink } from '@/components/primitives';
 import { formatPeople } from '@/lib/aggregation';
@@ -17,13 +17,6 @@ import Link from 'next/link';
 export function generateStaticParams() {
   return data.maps.map((m) => ({ map: m.id }));
 }
-
-const INVEST_X: Record<string, number> = {
-  'Minimal/None': 1, Light: 2, Moderate: 3, Heavy: 4, Unknown: 1,
-};
-const IMPACT_Y: Record<string, number> = {
-  Small: 1, Moderate: 2, Large: 3, Transformational: 4,
-};
 
 export default async function MapPage({ params }: { params: Promise<{ map: string }> }) {
   const { map } = await params;
@@ -50,27 +43,6 @@ export default async function MapPage({ params }: { params: Promise<{ map: strin
   const ready = readyToFund(items);
   const needsEv = needsEvidence(items);
 
-  // Deterministic jitter so chains sharing the same discrete (investment, impact)
-  // cell don't render on top of each other.
-  const jitter = (seed: number, i: number) => (((seed * 2654435761) % 1000) / 1000 - 0.5 + i * 0.013) * 0.34;
-  const cellCount: Record<string, number> = {};
-  const points: ScatterPoint[] = items.map(({ theory: t, result: r }) => {
-    const bx = INVEST_X[t.investmentLevel ?? 'Unknown'] ?? 1;
-    const by = IMPACT_Y[t.impactScale ?? 'Moderate'] ?? 2;
-    const key = `${bx}-${by}`;
-    const idx = (cellCount[key] = (cellCount[key] ?? 0) + 1);
-    return {
-      id: t.id,
-      name: t.name,
-      x: bx + jitter(t.id, idx),
-      y: by + jitter(t.id * 7 + 1, idx),
-      z: Math.max(1, Math.abs(r.eiCentral)),
-      type: t.type,
-      investment: t.investmentLevel ?? 'Unknown',
-      impact: t.impactScale ?? '—',
-      evidence: t.weakestEvidenceLevel,
-    };
-  });
 
   return (
     <main className="mx-auto max-w-7xl space-y-8 px-5 py-8">
@@ -115,7 +87,7 @@ export default async function MapPage({ params }: { params: Promise<{ map: strin
           numbers below the table are never single points.
         </p>
         <Card className="p-4">
-          <OpportunityScatter points={points} />
+          <OpportunityScatterWrapper items={items} />
         </Card>
       </section>
 
