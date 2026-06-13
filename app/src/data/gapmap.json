@@ -1,32 +1,32 @@
 {
   "meta": {
-    "exportedAt": "2026-06-13T23:33:30.755Z",
+    "exportedAt": "2026-06-13T23:38:07.144Z",
     "tocCount": 75,
     "claimCount": 341,
     "sourceCount": 385,
-    "decisionCount": 27
+    "decisionCount": 28
   },
   "maps": [
     {
       "id": "ai-for-science",
-      "name": "AI for Science",
-      "description": "Deep proving wedge — AI applications in scientific research",
+      "name": "AI for Science Gap Map",
+      "description": "Whether AI is changing what science can discover — chains scored on discovery significance, not people-equivalent impact.",
       "geography": "Global",
       "priority": 1,
       "status": "shipped"
     },
     {
       "id": "south-africa",
-      "name": "South Africa",
-      "description": "Geography-scoped map — does the framework generalize to any country, any funder",
+      "name": "AI Impact — South Africa",
+      "description": "Geography-scoped instance of the AI Impact Gap Map: the same protocol applied to South Africa, with explicit evidence-transferability discounts.",
       "geography": "South Africa",
       "priority": 2,
       "status": "shipped"
     },
     {
       "id": "ai-for-good-global",
-      "name": "AI for Good Global",
-      "description": "Broad refresh of the ~42 human-reviewed ToCs across all domains",
+      "name": "AI Impact — Global",
+      "description": "Global AI theories of change — benefits, harms, mitigations — evidence-rated and aggregated into people-equivalent expected-impact ranges. The flagship instance of the AI Impact Gap Map.",
       "geography": "Global",
       "priority": 3,
       "status": "shipped"
@@ -20953,6 +20953,21 @@
       "madeBy": "claude-sonnet-4-6",
       "tocId": null,
       "createdAt": "2026-06-13 23:33:26"
+    },
+    {
+      "id": 28,
+      "map": null,
+      "type": "design",
+      "decision": "Split the platform into two products: AI Impact Gap Map (one map over ai-for-good-global + south-africa, sliced by a Global/California/South Africa geography filter; the publishing surface) and AI for Science Gap Map (own framing). California is a geography facet, not an instance. Implemented as display grouping (app/src/lib/mapGroups.ts) + the geography filter + renames; map IDs and URLs unchanged.",
+      "rationale": "David review 2026-06-12, feedback item 1: split the maps and publish on the AI impact Gap map page.",
+      "runnerUp": "Separate Vercel projects/domains per product — deferred to David (external publication is his call per CLAUDE.md).",
+      "confidence": "medium",
+      "reversalCondition": "David wants physically separate deployments or different grouping of South Africa.",
+      "reviewStatus": "approved",
+      "aggregateImpact": "medium",
+      "madeBy": "David",
+      "tocId": null,
+      "createdAt": "2026-06-13 23:37:18"
     }
   ],
   "parameters": [

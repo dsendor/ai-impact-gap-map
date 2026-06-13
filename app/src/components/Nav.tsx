@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import type { MapInstance } from '@/lib/types';
+import { MAP_GROUPS } from '@/lib/mapGroups';
 
 export function Nav({ maps }: { maps: MapInstance[] }) {
   const pathname = usePathname();
@@ -36,24 +37,33 @@ export function Nav({ maps }: { maps: MapInstance[] }) {
             );
           })}
         </nav>
-        <div className="ml-auto flex items-center gap-1 text-sm">
-          {maps.map((m) => {
-            const active = pathname.startsWith(`/${m.id}`);
-            return (
-              <Link
-                key={m.id}
-                href={`/${m.id}`}
-                className={`rounded-md border px-3 py-1.5 ${
-                  active
-                    ? 'border-accent/60 bg-accent/10 text-foreground'
-                    : 'border-border text-muted hover:text-foreground'
-                }`}
-                title={m.description ?? ''}
-              >
-                {m.name}
-              </Link>
-            );
-          })}
+        <div className="ml-auto flex items-center gap-3 text-sm">
+          {MAP_GROUPS.map((g) => (
+            <div key={g.id} className="flex items-center gap-1">
+              <span className="hidden text-[11px] uppercase tracking-wide text-muted xl:inline">
+                {g.id === 'impact' ? 'Impact' : 'Science'}
+              </span>
+              {g.maps.map((id) => {
+                const m = maps.find((x) => x.id === id);
+                if (!m) return null;
+                const active = pathname.startsWith(`/${m.id}`);
+                return (
+                  <Link
+                    key={m.id}
+                    href={`/${m.id}`}
+                    className={`rounded-md border px-3 py-1.5 ${
+                      active
+                        ? 'border-accent/60 bg-accent/10 text-foreground'
+                        : 'border-border text-muted hover:text-foreground'
+                    }`}
+                    title={m.description ?? ''}
+                  >
+                    {m.id === 'ai-for-good-global' ? 'Global' : m.name}
+                  </Link>
+                );
+              })}
+            </div>
+          ))}
         </div>
       </div>
     </header>

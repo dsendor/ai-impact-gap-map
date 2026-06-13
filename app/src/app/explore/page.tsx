@@ -4,6 +4,7 @@ import { mapSummary } from '@/lib/compute';
 import { Card, StatCard, PageLink } from '@/components/primitives';
 import { formatPeople } from '@/lib/aggregation';
 import type { MapId } from '@/lib/types';
+import { MAP_GROUPS } from '@/lib/mapGroups';
 
 export default function Home() {
   const activeMaps = data.maps.filter((m) => data.theories.some((t) => t.map === m.id));
@@ -34,46 +35,63 @@ export default function Home() {
         </div>
       </header>
 
-      <section className="grid gap-4 md:grid-cols-3">
-        {data.maps.map((m) => {
-          const isActive = activeMaps.some((a) => a.id === m.id);
-          const summary = isActive ? mapSummary(m.id as MapId) : null;
-          return (
-            <Card key={m.id} className="flex flex-col p-5">
-              <div className="flex items-center justify-between">
-                <h2 className="text-lg font-semibold">{m.name}</h2>
-                <span className="text-xs uppercase tracking-wide text-muted">{m.status}</span>
-              </div>
-              <p className="mt-1 text-sm text-muted">{m.geography}</p>
-              <p className="mt-2 flex-1 text-sm text-foreground/80">{m.description}</p>
-              {summary ? (
-                <div className="mt-4 space-y-1 text-sm">
-                  <div className="flex justify-between">
-                    <span className="text-muted">Theories of change</span>
-                    <span className="tabular-nums">{summary.tocCount}</span>
+      {MAP_GROUPS.map((g) => (
+        <section key={g.id} className="space-y-3">
+          <div className="flex flex-wrap items-baseline gap-3">
+            <h2 className="text-xl font-semibold">{g.title}</h2>
+            {g.publish && (
+              <span className="rounded-full border border-accent/50 bg-accent/10 px-2.5 py-0.5 text-xs text-accent">
+                publishing surface
+              </span>
+            )}
+          </div>
+          <p className="max-w-3xl text-sm text-muted">{g.blurb}</p>
+          <div className="grid gap-4 md:grid-cols-2">
+            {g.maps.map((id) => {
+              const m = data.maps.find((x) => x.id === id);
+              if (!m) return null;
+              const isActive = activeMaps.some((a) => a.id === m.id);
+              const summary = isActive ? mapSummary(m.id as MapId) : null;
+              return (
+                <Card key={m.id} className="flex flex-col p-5">
+                  <div className="flex items-center justify-between">
+                    <h3 className="text-lg font-semibold">{m.name}</h3>
+                    <span className="text-xs uppercase tracking-wide text-muted">{m.status}</span>
                   </div>
-                  <div className="flex justify-between">
-                    <span className="text-muted">Investment-ready</span>
-                    <span className="tabular-nums">{summary.investmentReady}</span>
-                  </div>
-                  <div className="flex justify-between">
-                    <span className="text-muted">Net expected impact</span>
-                    <span className="tabular-nums">{formatPeople(summary.net.central)}</span>
-                  </div>
-                  <Link
-                    href={`/${m.id}`}
-                    className="mt-3 inline-block rounded-md border border-accent/60 bg-accent/10 px-3 py-1.5 text-sm hover:bg-accent/20"
-                  >
-                    Open map →
-                  </Link>
-                </div>
-              ) : (
-                <div className="mt-4 text-sm text-muted">Not yet researched in this run.</div>
-              )}
-            </Card>
-          );
-        })}
-      </section>
+                  <p className="mt-1 text-sm text-muted">{m.geography}</p>
+                  <p className="mt-2 flex-1 text-sm text-foreground/80">{m.description}</p>
+                  {summary ? (
+                    <div className="mt-4 space-y-1 text-sm">
+                      <div className="flex justify-between">
+                        <span className="text-muted">Theories of change</span>
+                        <span className="tabular-nums">{summary.tocCount}</span>
+                      </div>
+                      <div className="flex justify-between">
+                        <span className="text-muted">Investment-ready</span>
+                        <span className="tabular-nums">{summary.investmentReady}</span>
+                      </div>
+                      {m.id !== 'ai-for-science' && (
+                        <div className="flex justify-between">
+                          <span className="text-muted">Net expected impact</span>
+                          <span className="tabular-nums">{formatPeople(summary.net.central)}</span>
+                        </div>
+                      )}
+                      <Link
+                        href={`/${m.id}`}
+                        className="mt-3 inline-block rounded-md border border-accent/60 bg-accent/10 px-3 py-1.5 text-sm hover:bg-accent/20"
+                      >
+                        Open map →
+                      </Link>
+                    </div>
+                  ) : (
+                    <div className="mt-4 text-sm text-muted">Not yet researched in this run.</div>
+                  )}
+                </Card>
+              );
+            })}
+          </div>
+        </section>
+      ))}
 
       <section className="grid gap-4 sm:grid-cols-3">
         <StatCard label="Maps shipped" value={activeMaps.length} sub={`of ${data.maps.length} planned`} />
