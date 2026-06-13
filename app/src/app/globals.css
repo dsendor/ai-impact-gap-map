@@ -1,49 +1,148 @@
 @import "tailwindcss";
 
-/* Gap Map Platform — funder-grade dark theme.
+/* Gap Map Platform — warm editorial dark theme.
+   Ported from original AI Impact Gap Map site design system.
    Evidence palette matches the Causal DAG prototype (methodology canonical). */
 :root {
-  --background: #0b0e14;
-  --surface: #131722;
-  --surface-2: #1a2030;
-  --border: #262d3d;
-  --foreground: #e6e9ef;
-  --muted: #9aa3b2;
-  --muted-2: #6b7484;
-  --accent: #4f8cff;
+  --background: #141210;
+  --foreground: #E8E4DE;
+  --surface: #1C1A17;
+  --surface-2: #242220;
+  --surface-hover: #242220;
+  --border: #2E2B27;
+  --border-bright: #3E3A35;
+  --muted: #8E8578;
+  --muted-2: #6B635A;
+  --accent: #C7402D;
+  --accent-glow: rgba(199, 64, 45, 0.25);
+  --accent-secondary: #D4900A;
+  --positive: #2D8B5F;
 
+  /* Domain accent colors */
+  --domain-healthcare: #5B9BD5;
+  --domain-education: #6BAF7B;
+  --domain-climate: #D4900A;
+  --domain-research: #9B7DC8;
+  --domain-labor: #D4A843;
+  --domain-cross: #8E8578;
+  /* Extended domains (new platform) */
+  --domain-economy: #D4900A;
+  --domain-agriculture: #6BAF7B;
+  --domain-entertainment: #9B7DC8;
+  --domain-housing: #5B9BD5;
+  --domain-government: #8E8578;
+  --domain-conservation: #2D8B5F;
+
+  /* Investment colors */
+  --invest-heavy: #5B9BD5;
+  --invest-moderate: #7BAFCF;
+  --invest-light: #A3C4DB;
+  --invest-minimal: #C7402D;
+  --invest-unknown: #6B635A;
+
+  /* Type colors */
+  --type-benefit: #4ADE80;
+  --type-harm: #F87171;
+  --type-mitigation: #60A5FA;
+
+  /* Aliases for backward compat */
+  --benefit: var(--type-benefit);
+  --harm: var(--type-harm);
+  --mitigation: var(--type-mitigation);
+
+  /* Evidence aliases */
   --ev-strong: #2d8a4e;
   --ev-moderate: #c9a227;
-  --ev-speculative: #d4652a;
-  --ev-none: #c0392b;
-
-  --benefit: #2d8a4e;
-  --harm: #c0392b;
-  --mitigation: #4f8cff;
+  --ev-speculative: #D4900A;
+  --ev-none: #C7402D;
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-foreground: var(--foreground);
   --color-surface: var(--surface);
   --color-surface-2: var(--surface-2);
+  --color-surface-hover: var(--surface-hover);
   --color-border: var(--border);
-  --color-foreground: var(--foreground);
+  --color-border-bright: var(--border-bright);
   --color-muted: var(--muted);
   --color-accent: var(--accent);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-positive: var(--positive);
+  --color-accent-secondary: var(--accent-secondary);
+  --font-sans: var(--font-dm-sans);
+  --font-display: var(--font-instrument-serif);
+  --font-mono: var(--font-jetbrains-mono);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-sans, 'DM Sans', system-ui, sans-serif);
   -webkit-font-smoothing: antialiased;
 }
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--background); }
+::-webkit-scrollbar-thumb { background: var(--border-bright); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--muted); }
 
 /* thin scrollbars in panels */
 .panel-scroll::-webkit-scrollbar { height: 8px; width: 8px; }
 .panel-scroll::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
 
-/* React Flow dark surface */
-.react-flow__attribution { display: none; }
+/* Subtle noise texture overlay */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  opacity: 0.015;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 9999;
+}
+
+/* Section separator */
+.ruled-line {
+  border-top: 1px solid var(--border);
+  position: relative;
+}
+.ruled-line::after {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: 60px;
+  height: 1px;
+  background: var(--accent);
+}
+
+/* Narrative bridge */
+.narrative-bridge {
+  font-family: var(--font-display, 'Instrument Serif', serif);
+  font-style: italic;
+  font-size: 1.5rem;
+  line-height: 1.4;
+  text-align: center;
+  color: var(--muted);
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+@media (min-width: 768px) {
+  .narrative-bridge { font-size: 1.75rem; }
+}
+
+/* Editorial section number */
+.section-number {
+  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
