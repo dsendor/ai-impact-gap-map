@@ -19,9 +19,17 @@ export interface ComputedTheory {
   result: ChainResult;
 }
 
+// David review 2026-06-12: AI for Science ToCs are cross-listed into the
+// AI Impact Gap Map (global) so the impact picture includes science chains.
+// Canonical detail pages stay under /ai-for-science.
+const CROSS_LIST: Partial<Record<MapId, MapId[]>> = {
+  'ai-for-good-global': ['ai-for-science'],
+};
+
 export function computeForMap(map: MapId, params: WorkbenchParams = defaultParams): ComputedTheory[] {
+  const sources = [map, ...(CROSS_LIST[map] ?? [])];
   return data.theories
-    .filter((t) => t.map === map)
+    .filter((t) => sources.includes(t.map as MapId))
     .map((theory) => ({ theory, result: aggregateChain(theory, params) }));
 }
 

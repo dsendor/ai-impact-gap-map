@@ -3,7 +3,7 @@ import type { ComputedTheory } from '@/lib/compute';
 import { EvidenceBadge, TypeBadge, InvestmentDots, StatusPill } from './primitives';
 import { formatPeople, formatPct } from '@/lib/aggregation';
 
-export function TocTable({ items, basePath }: { items: ComputedTheory[]; basePath: string }) {
+export function TocTable({ items }: { items: ComputedTheory[] }) {
   return (
     <div className="overflow-x-auto rounded-xl border border-border panel-scroll">
       <table className="w-full min-w-[880px] border-collapse text-sm">
@@ -25,7 +25,7 @@ export function TocTable({ items, basePath }: { items: ComputedTheory[]; basePat
           {items.map(({ theory: t, result: r }) => (
             <tr key={t.id} className="border-b border-border/60 hover:bg-surface/60">
               <td className="px-3 py-2">
-                <Link href={`${basePath}/toc/${t.id}`} className="font-medium text-foreground hover:text-accent">
+                <Link href={`/${t.map}/toc/${t.id}`} className="font-medium text-foreground hover:text-accent">
                   {t.name}
                 </Link>
                 <div className="text-xs text-muted">{t.domain}</div>

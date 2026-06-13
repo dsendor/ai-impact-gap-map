@@ -1,10 +1,10 @@
 {
   "meta": {
-    "exportedAt": "2026-06-13T23:38:07.144Z",
+    "exportedAt": "2026-06-13T23:41:32.057Z",
     "tocCount": 75,
     "claimCount": 341,
     "sourceCount": 385,
-    "decisionCount": 28
+    "decisionCount": 29
   },
   "maps": [
     {
@@ -20968,6 +20968,21 @@
       "madeBy": "David",
       "tocId": null,
       "createdAt": "2026-06-13 23:37:18"
+    },
+    {
+      "id": 29,
+      "map": null,
+      "type": "aggregation-design",
+      "decision": "AI for Science ToCs are cross-listed into ai-for-good-global (app compute layer + engine/aggregate.mjs netByMap). No row duplication; canonical detail routes stay under /ai-for-science; /compare dedupes by theory id.",
+      "rationale": "David review 2026-06-12: all AI for Science ToCs get dropped into the AI for Good global section.",
+      "runnerUp": "Physically duplicating rows into ai-for-good-global — rejected: violates single-source-of-record and double-counts in exports.",
+      "confidence": "medium",
+      "reversalCondition": "David prefers physical copies with independent scoring.",
+      "reviewStatus": "approved",
+      "aggregateImpact": "medium",
+      "madeBy": "David",
+      "tocId": null,
+      "createdAt": "2026-06-13 23:41:17"
     }
   ],
   "parameters": [
@@ -21194,21 +21209,21 @@
       "sensitivity": null
     },
     {
-      "map": "south-africa",
+      "map": "ai-for-good-global",
       "metric": "net-expected-impact",
-      "low": 778863.8910672885,
-      "central": 3843072.3510454507,
-      "high": 9084583.645756433,
+      "low": -218554144.32347348,
+      "central": 192704008.93575025,
+      "high": 721093524.971881,
       "unit": "people-equiv",
       "method": "sum",
       "sensitivity": null
     },
     {
-      "map": "ai-for-good-global",
+      "map": "south-africa",
       "metric": "net-expected-impact",
-      "low": -223752241.39079466,
-      "central": 150407212.21275997,
-      "high": 607262999.1852129,
+      "low": 778863.8910672885,
+      "central": 3843072.3510454507,
+      "high": 9084583.645756433,
       "unit": "people-equiv",
       "method": "sum",
       "sensitivity": null
@@ -21297,6 +21312,33 @@
       "unit": "people-equiv"
     },
     {
+      "map": "ai-for-good-global",
+      "metric": "pct-investment-ready",
+      "date": "2026-06-13",
+      "low": 0.015151515151515152,
+      "central": 0.015151515151515152,
+      "high": 0.015151515151515152,
+      "unit": "fraction"
+    },
+    {
+      "map": "ai-for-good-global",
+      "metric": "mean-weakest-evidence",
+      "date": "2026-06-13",
+      "low": 0.7878787878787878,
+      "central": 0.7878787878787878,
+      "high": 0.7878787878787878,
+      "unit": "score-0-3"
+    },
+    {
+      "map": "ai-for-good-global",
+      "metric": "net-expected-impact",
+      "date": "2026-06-13",
+      "low": -218554144.32347348,
+      "central": 192704008.93575025,
+      "high": 721093524.971881,
+      "unit": "people-equiv"
+    },
+    {
       "map": "south-africa",
       "metric": "pct-investment-ready",
       "date": "2026-06-13",
@@ -21321,33 +21363,6 @@
       "low": 778863.8910672885,
       "central": 3843072.3510454507,
       "high": 9084583.645756433,
-      "unit": "people-equiv"
-    },
-    {
-      "map": "ai-for-good-global",
-      "metric": "pct-investment-ready",
-      "date": "2026-06-13",
-      "low": 0,
-      "central": 0,
-      "high": 0,
-      "unit": "fraction"
-    },
-    {
-      "map": "ai-for-good-global",
-      "metric": "mean-weakest-evidence",
-      "date": "2026-06-13",
-      "low": 0.8620689655172413,
-      "central": 0.8620689655172413,
-      "high": 0.8620689655172413,
-      "unit": "score-0-3"
-    },
-    {
-      "map": "ai-for-good-global",
-      "metric": "net-expected-impact",
-      "date": "2026-06-13",
-      "low": -223752241.39079466,
-      "central": 150407212.21275997,
-      "high": 607262999.1852129,
       "unit": "people-equiv"
     }
   ]

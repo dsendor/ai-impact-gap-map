@@ -195,7 +195,7 @@ export function MapPageClient({
 
       <section>
         <h2 className="mb-3 text-lg font-semibold">All theories of change</h2>
-        <TocTable items={ranked} basePath={`/${mapId}`} />
+        <TocTable items={ranked} />
       </section>
 
       <p className="text-sm text-muted">

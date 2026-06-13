@@ -11,9 +11,19 @@ export default function ComparePage() {
   const activeMaps = data.maps.filter((m) => data.theories.some((t) => t.map === m.id));
 
   // Top opportunities across all maps, ranked by absolute expected impact.
-  const all = activeMaps.flatMap((m) =>
-    computeForMap(m.id as MapId).filter((c) => !['EXCLUDED-RISK', 'BLOCKED'].includes(c.theory.status))
-  );
+  // Dedupe by theory.id: computeForMap('ai-for-good-global') cross-lists science
+  // ToCs, so they would appear twice without this guard.
+  const all = [
+    ...new Map(
+      activeMaps
+        .flatMap((m) =>
+          computeForMap(m.id as MapId).filter(
+            (c) => !['EXCLUDED-RISK', 'BLOCKED'].includes(c.theory.status)
+          )
+        )
+        .map((c) => [c.theory.id, c])
+    ).values(),
+  ];
   const ranked = [...all].sort((a, b) => Math.abs(b.result.eiCentral) - Math.abs(a.result.eiCentral)).slice(0, 12);
 
   return (

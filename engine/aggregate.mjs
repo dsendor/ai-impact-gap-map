@@ -113,12 +113,19 @@ for (const t of tocs) {
   const sensitivity = JSON.stringify(steps.map((s, i) => ({ step: s.step, varianceShare: variances[i] / totalVar })));
   insAgg.run(t.map_instance, t.id, 'chain-success-probability', quantile(chain, 0.1), quantile(chain, 0.5), quantile(chain, 0.9), 'probability', `monte-carlo-${draws}`, 'default', sensitivity);
   insAgg.run(t.map_instance, t.id, 'expected-impact-index', quantile(ei, 0.1), quantile(ei, 0.5), quantile(ei, 0.9), 'people-equiv', `monte-carlo-${draws}`, 'default', sensitivity);
-  const net = (netByMap[t.map_instance] ??= { low: 0, central: 0, high: 0, n: 0, ready: 0, evSum: 0 });
-  net.low += quantile(ei, 0.1); net.central += quantile(ei, 0.5); net.high += quantile(ei, 0.9);
-  net.n += 1;
-  if (t.status === 'investment-ready') net.ready += 1;
-  const evScore = { Strong: 3, Moderate: 2, Speculative: 1, None: 0 }[t.weakest_evidence_level] ?? 0;
-  net.evSum += evScore;
+  // Cross-listing (David review 2026-06-12): science ToCs also count toward the
+  // AI Impact Gap Map (global) net figures, mirroring app/src/lib/compute.ts.
+  const targets = t.map_instance === 'ai-for-science'
+    ? [t.map_instance, 'ai-for-good-global']
+    : [t.map_instance];
+  for (const m of targets) {
+    const net = (netByMap[m] ??= { low: 0, central: 0, high: 0, n: 0, ready: 0, evSum: 0 });
+    net.low += quantile(ei, 0.1); net.central += quantile(ei, 0.5); net.high += quantile(ei, 0.9);
+    net.n += 1;
+    if (t.status === 'investment-ready') net.ready += 1;
+    const evScore = { Strong: 3, Moderate: 2, Speculative: 1, None: 0 }[t.weakest_evidence_level] ?? 0;
+    net.evSum += evScore;
+  }
 }
 
 for (const [map, net] of Object.entries(netByMap)) {
