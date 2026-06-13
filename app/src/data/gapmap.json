@@ -1,10 +1,10 @@
 {
   "meta": {
-    "exportedAt": "2026-06-13T23:04:51.239Z",
+    "exportedAt": "2026-06-13T23:11:17.411Z",
     "tocCount": 75,
     "claimCount": 341,
     "sourceCount": 385,
-    "decisionCount": 23
+    "decisionCount": 24
   },
   "maps": [
     {
@@ -70,10 +70,10 @@
       "numberOfGaps": 4,
       "dagPage": "https://www.notion.so/1e24bb22b04e4214b93be84c23f3cb5f",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: In progress); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: In progress); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -378,10 +378,10 @@
       "numberOfGaps": 2,
       "dagPage": "https://www.notion.so/d795bed61b134f40a57602dd59a13e90",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: In progress); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: In progress); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -686,10 +686,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/0e61a47be17643938fb3eb1686dad832",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -993,10 +993,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/7e586c0d92824258bcd3062e98e6d2da",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -1031,10 +1031,10 @@
       "numberOfGaps": 4,
       "dagPage": "https://www.notion.so/9c7f0b02ef7543a98cee5f871fb0bf72",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -1339,10 +1339,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/3d9325a7c2f74e5c994f70e93f792973",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -1646,10 +1646,10 @@
       "numberOfGaps": 2,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -2015,10 +2015,10 @@
       "numberOfGaps": 2,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -2224,10 +2224,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/e07636211da74d87a02ef0808073ca8e",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done-very promising); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done-very promising); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -2482,10 +2482,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/a0d5a004e0694eccb86376edd4e35a71",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -2740,10 +2740,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/cb1a0c2f42244bfeb06d5e943b90882b",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done-very promising); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done-very promising); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -2998,10 +2998,10 @@
       "numberOfGaps": 2,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -3036,10 +3036,10 @@
       "numberOfGaps": 2,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -3194,10 +3194,10 @@
       "numberOfGaps": 2,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -3352,10 +3352,10 @@
       "numberOfGaps": 2,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -3510,10 +3510,10 @@
       "numberOfGaps": 2,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -3668,10 +3668,10 @@
       "numberOfGaps": 2,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -3826,10 +3826,10 @@
       "numberOfGaps": 2,
       "dagPage": "https://www.notion.so/90d6d127824b4255b6cffd198696e30c",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: In progress- promising); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: In progress- promising); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -3984,10 +3984,10 @@
       "numberOfGaps": 2,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -4142,10 +4142,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/7d514864931842c7b5dadb5216aa853c",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -4449,10 +4449,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/d2313733ab7144d28190f2c02d2ba778",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -4756,10 +4756,10 @@
       "numberOfGaps": 2,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: In progress- promising); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: In progress- promising); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -4914,10 +4914,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/b8dfe3551b0f4df1915389447bd4fc47",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -5221,10 +5221,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/cd9dbc8d6d82453681e14acf40358ae6",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -5529,10 +5529,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/ee03cab7b14544f7bae854f776d2dc3a",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -5770,10 +5770,10 @@
       "numberOfGaps": 2,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -5994,10 +5994,10 @@
       "numberOfGaps": 3,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -6152,10 +6152,10 @@
       "numberOfGaps": 3,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -6327,10 +6327,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/91c54f6973df499da76c0184c64f210a",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done-very promising); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done-very promising); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -6617,10 +6617,10 @@
       "numberOfGaps": 3,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -6775,10 +6775,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/a774c8a2e4984a84a48d08935887554f",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: In progress- promising); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: In progress- promising); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -6950,10 +6950,10 @@
       "numberOfGaps": 3,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -7125,10 +7125,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/aec1304f4afa42349fc3c3bf40619faa",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -7432,10 +7432,10 @@
       "numberOfGaps": 3,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -7607,10 +7607,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/1c222c0833ec4719a3332d0056cde512",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -7914,10 +7914,10 @@
       "numberOfGaps": 2,
       "dagPage": "https://www.notion.so/8f0dea27de1f4d79b340729b07f4debd",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: In progress); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: In progress); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -8221,10 +8221,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/0bb7cbb9d02440ed9e9da483a39a12f1",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -8529,10 +8529,10 @@
       "numberOfGaps": 2,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -8719,10 +8719,10 @@
       "numberOfGaps": 2,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -8877,10 +8877,10 @@
       "numberOfGaps": 3,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -9035,10 +9035,10 @@
       "numberOfGaps": 3,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -9291,10 +9291,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/9dcea78027fd45359105c0a46c42276f",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: In progress- promising); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: In progress- promising); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -9564,10 +9564,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/01a94f728f034e1d9defbeb08e7d5a3f",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: In progress- promising); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: In progress- promising); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -9820,10 +9820,10 @@
       "numberOfGaps": 3,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -10059,10 +10059,10 @@
       "numberOfGaps": 4,
       "dagPage": "https://www.notion.so/fa4b31d106e7428498a73c1fbbabf256",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: In progress- promising); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: In progress- promising); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -10332,10 +10332,10 @@
       "numberOfGaps": 4,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -10571,10 +10571,10 @@
       "numberOfGaps": 2,
       "dagPage": "https://www.notion.so/4149cb2d9230442ab8f39e8f80c62338",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -10830,10 +10830,10 @@
       "numberOfGaps": 3,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -11088,10 +11088,10 @@
       "numberOfGaps": 2,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -11297,10 +11297,10 @@
       "numberOfGaps": 2,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -11506,10 +11506,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/15fe287fe40a46b3902ec1ffadf84e21",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -11814,10 +11814,10 @@
       "numberOfGaps": 2,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -12023,10 +12023,10 @@
       "numberOfGaps": 4,
       "dagPage": "Causal DAG: AI Automation → Tech Worker Displacement → Economic Shock",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Not started); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -12330,10 +12330,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/81e05e6da8ef4e879dfa39e774e9cbae",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -12637,10 +12637,10 @@
       "numberOfGaps": 2,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -12846,10 +12846,10 @@
       "numberOfGaps": 2,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -13055,10 +13055,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/5c7043599d05458891cc808f69e2f707",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -13264,10 +13264,10 @@
       "numberOfGaps": 3,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -13522,10 +13522,10 @@
       "numberOfGaps": 3,
       "dagPage": "https://www.notion.so/e99196fef8f54f4fa8ee3080d99bd672",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done-very promising); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done-very promising); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -13780,10 +13780,10 @@
       "numberOfGaps": 3,
       "dagPage": "",
       "provenance": {
-        "modelUsed": "human-baseline",
+        "modelUsed": "imported-baseline",
         "reviewModelUsed": null,
         "refusalCount": 0,
-        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.",
+        "notes": "Human-reviewed Notion baseline (David review: Done); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity. · Relabeled 2026-06-12 per David review: imported from the prior Notion AI-impact gap map, where the ToCs were AI-generated and then human-reviewed by David. Not human-authored, not re-researched in this run.",
         "lastReviewed": null,
         "reviewer": null
       },
@@ -20893,6 +20893,21 @@
       "madeBy": "claude-code-task0",
       "tocId": null,
       "createdAt": "2026-06-13 23:04:16"
+    },
+    {
+      "id": 24,
+      "map": "ai-for-good-global",
+      "type": "other",
+      "decision": "Relabel the 60 imported baseline ToCs from \"human-baseline\" to \"imported-baseline\"; UI banner now says the rows were AI-generated in the prior Notion map and human-reviewed there.",
+      "rationale": "David review 2026-06-12: \"Those were not human TOCs. Those are also AI-generated.\" The previous label overstated human provenance.",
+      "runnerUp": "Keep the old label and only change UI copy — rejected because the model_used value itself is the provenance record.",
+      "confidence": "high",
+      "reversalCondition": "David disputes the new wording.",
+      "reviewStatus": "approved",
+      "aggregateImpact": "low",
+      "madeBy": "claude-fable-5",
+      "tocId": null,
+      "createdAt": "2026-06-13 23:10:41"
     }
   ],
   "parameters": [

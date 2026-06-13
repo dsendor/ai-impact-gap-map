@@ -82,12 +82,12 @@ export default async function TocPage({
         </Card>
       )}
 
-      {theory.provenance.modelUsed === 'human-baseline' && (
+      {theory.provenance.modelUsed === 'imported-baseline' && (
         <section className="rounded-xl border border-[#c9a227]/40 bg-[#c9a227]/10 p-4 text-sm">
-          <span className="font-semibold text-[#e0c460]">Human-reviewed baseline.</span> This
-          theory of change was imported from the existing human-reviewed map as a baseline — the
-          summary ratings are David&apos;s, not fresh research from this run. The per-claim evidence
-          layer, causal DAG, and an independent skeptical review are the divergence work pending
+          <span className="font-semibold text-[#e0c460]">Imported baseline.</span> This
+          theory of change was imported from the prior Notion gap map — AI-generated there and
+          human-reviewed by David, not fresh research from this run. The per-claim evidence
+          layer, causal chain, and an independent skeptical review are the divergence work pending
           research capacity. The figures below are a baseline estimate derived from the chain&apos;s
           weakest evidence level only.
         </section>

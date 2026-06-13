@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-// Import the human-reviewed ToC Summary baseline (the existing AI-for-Good /
-// California map) from a saved Notion query JSON into the ai-for-good-global
-// map instance. Summary-level only — the per-claim layer is NOT imported (it
-// lives in a separate Notion DB; re-researching it is the divergence work that
-// needs research capacity). These rows are clearly tagged as a human-reviewed
-// baseline, imported not re-researched, so the platform can show the third map
+// Import the imported ToC Summary baseline (AI-generated in Notion, human-reviewed there)
+// (the existing AI-for-Good / California map) from a saved Notion query JSON into the
+// ai-for-good-global map instance. Summary-level only — the per-claim layer is NOT imported
+// (it lives in a separate Notion DB; re-researching it is the divergence work that needs
+// research capacity). These rows are clearly tagged as an imported baseline,
+// imported not re-researched, so the platform can show the third map
 // and the divergence framing without claiming fresh research.
 //
 // Usage: node engine/import-baseline.mjs <notion-query.json>
@@ -59,7 +59,7 @@ for (const r of rows) {
       pick(r['Investment Level'], INVEST), r['Chain Narrative'] ?? null,
       r['Investable Insight'] ?? null, r['Investment Case'] ?? null,
       r['Key Confounders'] ?? null, r['DAG Page'] ?? null,
-      'research-complete', 'human-baseline',
+      'research-complete', 'imported-baseline',
       `Human-reviewed Notion baseline (David review: ${review || 'n/a'}); imported summary-only, not re-researched this run. Per-claim layer and fresh divergence diff pending research capacity.`
     );
     n++;
