@@ -7,7 +7,7 @@ import type { MapInstance } from '@/lib/types';
 export function Nav({ maps }: { maps: MapInstance[] }) {
   const pathname = usePathname();
   const links = [
-    { href: '/', label: 'Overview' },
+    { href: '/explore', label: 'Overview' },
     { href: '/compare', label: 'Compare' },
     { href: '/trajectory', label: 'Trajectory' },
     { href: '/workbench', label: 'Weights Workbench' },
@@ -17,12 +17,12 @@ export function Nav({ maps }: { maps: MapInstance[] }) {
   return (
     <header className="sticky top-0 z-20 border-b border-border bg-background/85 backdrop-blur">
       <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-x-6 gap-y-2 px-5 py-3">
-        <Link href="/" className="font-semibold tracking-tight">
+        <Link href="/explore" className="font-semibold tracking-tight">
           Gap Map<span className="text-accent"> Platform</span>
         </Link>
         <nav className="flex items-center gap-1 text-sm">
           {links.map((l) => {
-            const active = l.href === '/' ? pathname === '/' : pathname.startsWith(l.href);
+            const active = l.href === '/explore' ? pathname === '/explore' : pathname.startsWith(l.href);
             return (
               <Link
                 key={l.href}

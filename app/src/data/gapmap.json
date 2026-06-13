@@ -1,10 +1,10 @@
 {
   "meta": {
-    "exportedAt": "2026-06-13T23:14:18.296Z",
+    "exportedAt": "2026-06-13T23:33:30.755Z",
     "tocCount": 75,
     "claimCount": 341,
     "sourceCount": 385,
-    "decisionCount": 26
+    "decisionCount": 27
   },
   "maps": [
     {
@@ -20938,6 +20938,21 @@
       "madeBy": "David",
       "tocId": null,
       "createdAt": "2026-06-13 23:13:50"
+    },
+    {
+      "id": 27,
+      "map": null,
+      "type": "design",
+      "decision": "Double nav on narrative pages (/ and /california) accepted for now",
+      "rationale": "The platform Nav renders globally via layout.tsx. The original NarrativeLanding and CAHeroSection have their own nav elements. Rather than conditionally suppressing the platform Nav (which requires more complex route-based layout logic), we accepted the doubled nav for the initial port. The narrative pages are pre-existing editorial content preserved as-is, not the primary platform experience.",
+      "runnerUp": "Suppress platform Nav on / and /california via conditional layout logic based on pathname",
+      "confidence": "medium",
+      "reversalCondition": "David decides to clean up nav overlap when the narrative pages are used in a real pitch context",
+      "reviewStatus": "pending",
+      "aggregateImpact": null,
+      "madeBy": "claude-sonnet-4-6",
+      "tocId": null,
+      "createdAt": "2026-06-13 23:33:26"
     }
   ],
   "parameters": [
