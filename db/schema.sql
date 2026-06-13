@@ -108,6 +108,7 @@ CREATE TABLE IF NOT EXISTS theories_of_change (
     reviewer                TEXT,
     created_at              TEXT    NOT NULL DEFAULT (datetime('now')),
     updated_at              TEXT    NOT NULL DEFAULT (datetime('now')),
+    geography_tags          TEXT,   -- JSON array, e.g. ["Global"], ["Global","California"], ["South Africa"]
     UNIQUE (map_instance, theory_of_change)
 );
 

@@ -120,6 +120,7 @@ const theoriesJson = theories.map((t) => {
       lastReviewed: t.last_reviewed,
       reviewer: t.reviewer,
     },
+    geographyTags: t.geography_tags ? JSON.parse(t.geography_tags) : ['Global'],
     skepticalReview: review
       ? {
           verdict: review.verdict,

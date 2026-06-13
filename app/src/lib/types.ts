@@ -126,6 +126,7 @@ export interface Theory {
   numberOfSteps: number | null;
   numberOfGaps: number | null;
   dagPage: string | null;
+  geographyTags: string[];
   provenance: {
     modelUsed: string | null;
     reviewModelUsed: string | null;
