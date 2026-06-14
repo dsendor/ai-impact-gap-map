@@ -150,7 +150,7 @@ export function MapPageClient({
           Showing the {allItems.filter((c) => c.theory.geographyTags?.includes('California')).length} theories of change
           most relevant to California — from the original curated CA portfolio. The full CA policy analysis
           and dual-chain examples are at{' '}
-          <a href="/california" className="text-accent underline">the California gap map</a>.
+          <Link href="/california" className="text-accent underline">the California gap map</Link>.
         </div>
       )}
 

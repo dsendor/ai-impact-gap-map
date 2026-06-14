@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Ported original-site files — intentionally @ts-nocheck, not subject to new rules
+    "src/lib/original/**",
+    "src/components/original/**",
   ]),
 ]);
 

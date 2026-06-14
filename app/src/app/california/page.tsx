@@ -1,7 +1,9 @@
+// eslint-disable-next-line @typescript-eslint/ban-ts-comment
 // @ts-nocheck
 "use client";
 
 import { useRef, useEffect, useState } from "react";
+import Link from "next/link";
 import dynamic from "next/dynamic";
 import caData from "@/../public/california.json";
 import rawData from "@/../public/data.json";
@@ -783,13 +785,13 @@ export default function CaliforniaPage() {
               {caTheories.length} CA-relevant theories of change · 3 case studies
             </p>
           </div>
-          <a
+          <Link
             href="/"
             className="text-xs uppercase tracking-wider hover:underline"
             style={{ fontFamily: "var(--font-mono)", color: "var(--muted)" }}
           >
             ← Full Gap Map
-          </a>
+          </Link>
         </div>
       </footer>
     </div>

@@ -1,3 +1,4 @@
+// eslint-disable-next-line @typescript-eslint/ban-ts-comment
 // @ts-nocheck
 "use client";
 
@@ -80,7 +81,7 @@ export default function Home() {
   const hasClaimData = useMemo(() => checkHasClaims(allTocs), []);
 
   const filtered = useMemo(() => {
-    let result = [...filteredTheories];
+    const result = [...filteredTheories];
     if (filters.persona === "impact") {
       result.sort((a, b) => opportunityScore(b) - opportunityScore(a));
     } else if (filters.persona === "investment") {
