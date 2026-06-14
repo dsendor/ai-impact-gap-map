@@ -1,10 +1,10 @@
 {
   "meta": {
-    "exportedAt": "2026-06-14T00:34:06.920Z",
+    "exportedAt": "2026-06-14T00:36:19.643Z",
     "tocCount": 81,
     "claimCount": 365,
     "sourceCount": 418,
-    "decisionCount": 33
+    "decisionCount": 34
   },
   "maps": [
     {
@@ -702,7 +702,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 40000000,
+          "central": 40000000,
+          "high": 40000000,
+          "unit": "CA residents in seismic zones",
+          "source": "~40M Californians in seismically active areas (USGS/FEMA)"
+        },
+        "baseline_burden_rate": {
+          "low": 0.00002,
+          "central": 0.00005,
+          "high": 0.0002,
+          "unit": "casualty events/person/yr",
+          "source": "Annualized: major San Andreas rupture hundreds-thousands of casualties; rare high-consequence; Northridge 57 deaths/9000 injuries"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.05,
+          "central": 0.15,
+          "high": 0.4,
+          "unit": "dimensionless fraction",
+          "source": "China data: 3-20s warning reduces casualties 14-63%, unvalidated in US; AI improves ShakeAlert warning time"
+        },
+        "adoption_fraction": {
+          "low": 0.3,
+          "central": 0.5,
+          "high": 0.7,
+          "unit": "deployment reach fraction",
+          "source": "ShakeAlert already statewide; AI integration incremental"
+        },
+        "dalys_per_event": {
+          "low": 2,
+          "central": 8,
+          "high": 20,
+          "unit": "DALYs per casualty event",
+          "source": "Blended death (YLL ~30) and injury (DW x duration) casualties"
+        }
+      },
       "claims": [
         {
           "id": 283,
@@ -914,63 +950,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.03798358420461678,
-          "central": 0.05808005303080732,
-          "high": 0.08569475606225754,
+          "low": 0.0381720309907357,
+          "central": 0.05801309326473268,
+          "high": 0.0849298134785186,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.06756043320406493
+              "varianceShare": 0.06934932627471634
             },
             {
               "step": 2,
-              "varianceShare": 0.14541985550618303
+              "varianceShare": 0.14706593400377127
             },
             {
               "step": 3,
-              "varianceShare": 0.14742216306274147
+              "varianceShare": 0.14605213617458787
             },
             {
               "step": 4,
-              "varianceShare": 0.32026845517447106
+              "varianceShare": 0.3190221974301165
             },
             {
               "step": 5,
-              "varianceShare": 0.31932909305253954
+              "varianceShare": 0.318510406116808
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 1192966.6106338573,
-          "central": 2515693.732250925,
-          "high": 4852070.178557297,
+          "low": 54.87543529745932,
+          "central": 165.01767571986431,
+          "high": 460.4960363762097,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.06756043320406493
+              "varianceShare": 0.06934932627471634
             },
             {
               "step": 2,
-              "varianceShare": 0.14541985550618303
+              "varianceShare": 0.14706593400377127
             },
             {
               "step": 3,
-              "varianceShare": 0.14742216306274147
+              "varianceShare": 0.14605213617458787
             },
             {
               "step": 4,
-              "varianceShare": 0.32026845517447106
+              "varianceShare": 0.3190221974301165
             },
             {
               "step": 5,
-              "varianceShare": 0.31932909305253954
+              "varianceShare": 0.318510406116808
             }
           ]
         }
@@ -1052,7 +1088,43 @@
         "California"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 4500000,
+          "central": 4500000,
+          "high": 4500000,
+          "unit": "CA WUI residents",
+          "source": "~4.5M Californians in wildland-urban interface (highest risk)"
+        },
+        "baseline_burden_rate": {
+          "low": 0.00001,
+          "central": 0.00003,
+          "high": 0.0001,
+          "unit": "casualty events/person/yr",
+          "source": "Camp Fire 85 deaths; annualized WUI casualty rate (rare high-consequence)"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.05,
+          "central": 0.15,
+          "high": 0.35,
+          "unit": "dimensionless fraction",
+          "source": "ALERTCalifornia detected 636/1668 fires before 911 call; 10-30min earlier detection below 10-acre suppression threshold"
+        },
+        "adoption_fraction": {
+          "low": 0.3,
+          "central": 0.5,
+          "high": 0.7,
+          "unit": "deployment reach fraction",
+          "source": "1,200-camera AI network already operational statewide"
+        },
+        "dalys_per_event": {
+          "low": 3,
+          "central": 10,
+          "high": 25,
+          "unit": "DALYs per casualty event",
+          "source": "Blended wildfire death (YLL) and injury/displacement DALYs"
+        }
+      },
       "claims": [
         {
           "id": 275,
@@ -1264,63 +1336,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.0378431124416125,
-          "central": 0.058040222929275895,
-          "high": 0.08505752302982805,
+          "low": 0.03799714000873414,
+          "central": 0.058143301600875136,
+          "high": 0.08566463801434639,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.06894466939701918
+              "varianceShare": 0.06858225053092007
             },
             {
               "step": 2,
-              "varianceShare": 0.14930547028155716
+              "varianceShare": 0.14774533928295397
             },
             {
               "step": 3,
-              "varianceShare": 0.31574570374031624
+              "varianceShare": 0.31732972775427404
             },
             {
               "step": 4,
-              "varianceShare": 0.14870930623904366
+              "varianceShare": 0.14785103298485308
             },
             {
               "step": 5,
-              "varianceShare": 0.3172948503420638
+              "varianceShare": 0.3184916494469989
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 1192301.5394889044,
-          "central": 2505436.112820261,
-          "high": 4884238.768751257,
+          "low": 3.9997444193497182,
+          "central": 11.478829654851447,
+          "high": 29.739492750282434,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.06894466939701918
+              "varianceShare": 0.06858225053092007
             },
             {
               "step": 2,
-              "varianceShare": 0.14930547028155716
+              "varianceShare": 0.14774533928295397
             },
             {
               "step": 3,
-              "varianceShare": 0.31574570374031624
+              "varianceShare": 0.31732972775427404
             },
             {
               "step": 4,
-              "varianceShare": 0.14870930623904366
+              "varianceShare": 0.14785103298485308
             },
             {
               "step": 5,
-              "varianceShare": 0.3172948503420638
+              "varianceShare": 0.3184916494469989
             }
           ]
         }
@@ -1361,7 +1433,43 @@
         "California"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 400000,
+          "central": 1000000,
+          "high": 1500000,
+          "unit": "MWh clean energy recoverable/yr",
+          "source": "CAISO curtailed 3.4M MWh (2024); 30% recovery ~1M MWh"
+        },
+        "baseline_burden_rate": {
+          "low": 0.3,
+          "central": 0.4,
+          "high": 0.5,
+          "unit": "tonnes CO2 avoided/MWh",
+          "source": "~0.4 tCO2/MWh displaced fossil generation (CA grid marginal)"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.1,
+          "central": 0.2,
+          "high": 0.35,
+          "unit": "dimensionless fraction",
+          "source": "AI grid tools work (Step 1 strong); curtailment-reduction share attributable to AI"
+        },
+        "adoption_fraction": {
+          "low": 0.2,
+          "central": 0.4,
+          "high": 0.6,
+          "unit": "deployment reach fraction",
+          "source": "CAISO AI tool adoption"
+        },
+        "dalys_per_event": {
+          "low": 0.0023,
+          "central": 0.0068,
+          "high": 0.0068,
+          "unit": "DALYs per tonne CO2",
+          "source": "Bressler 2021 MCC 2.26e-4 deaths/tCO2 x ~30 DALYs/death = 6.8e-3 DALYs/tCO2 (central=high; low bounded)"
+        }
+      },
       "claims": [
         {
           "id": 278,
@@ -1573,63 +1681,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.03800790500132366,
-          "central": 0.057661667519462126,
-          "high": 0.08460037231221237,
+          "low": 0.03800697787786336,
+          "central": 0.05802865787589041,
+          "high": 0.08540358758362937,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.14914499028661077
+              "varianceShare": 0.14899462581044132
             },
             {
               "step": 2,
-              "varianceShare": 0.31093260900476083
+              "varianceShare": 0.32133536776796046
             },
             {
               "step": 3,
-              "varianceShare": 0.15081887375679756
+              "varianceShare": 0.14817431021378136
             },
             {
               "step": 4,
-              "varianceShare": 0.06925430972402236
+              "varianceShare": 0.06664134659860117
             },
             {
               "step": 5,
-              "varianceShare": 0.31984921722780846
+              "varianceShare": 0.31485434960921566
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 1189582.451181425,
-          "central": 2493524.750671997,
-          "high": 4794697.455392684,
+          "low": 4.295939029377871,
+          "central": 9.25166749489048,
+          "high": 18.46719293355934,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.14914499028661077
+              "varianceShare": 0.14899462581044132
             },
             {
               "step": 2,
-              "varianceShare": 0.31093260900476083
+              "varianceShare": 0.32133536776796046
             },
             {
               "step": 3,
-              "varianceShare": 0.15081887375679756
+              "varianceShare": 0.14817431021378136
             },
             {
               "step": 4,
-              "varianceShare": 0.06925430972402236
+              "varianceShare": 0.06664134659860117
             },
             {
               "step": 5,
-              "varianceShare": 0.31984921722780846
+              "varianceShare": 0.31485434960921566
             }
           ]
         }
@@ -1670,7 +1778,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 24000000,
+          "central": 34000000,
+          "high": 44000000,
+          "unit": "tonnes CO2/yr added",
+          "source": "IEA: data center growth could add 24-44 Mt CO2/yr by 2030 if fossil-met"
+        },
+        "baseline_burden_rate": {
+          "low": 1,
+          "central": 1,
+          "high": 1,
+          "unit": "population already tonnes CO2/yr",
+          "source": "Addressable population framed as tCO2/yr; burden rate=1"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.2,
+          "central": 0.4,
+          "high": 0.7,
+          "unit": "dimensionless fraction",
+          "source": "Some growth met by gas plants but tech firms also buy renewables/PPAs (chain weakens Step 2-3)"
+        },
+        "adoption_fraction": {
+          "low": 0.5,
+          "central": 0.75,
+          "high": 1,
+          "unit": "realization fraction",
+          "source": "Near-certain emissions if fossil infrastructure built"
+        },
+        "dalys_per_event": {
+          "low": 0.0023,
+          "central": 0.0068,
+          "high": 0.0068,
+          "unit": "DALYs per tonne CO2",
+          "source": "Bressler 2021 MCC x 30 DALYs/death = 6.8e-3 DALYs/tCO2"
+        }
+      },
       "claims": [
         {
           "id": 183,
@@ -1920,87 +2064,87 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.018843235497830856,
-          "central": 0.02892913742006905,
-          "high": 0.04337246653552337,
+          "low": 0.018781470067655265,
+          "central": 0.0290618261825993,
+          "high": 0.04332692973361797,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.05301631397735236
+              "varianceShare": 0.05407297485144612
             },
             {
               "step": 1,
-              "varianceShare": 0.05293075513676915
+              "varianceShare": 0.052692414040898375
             },
             {
               "step": 2,
-              "varianceShare": 0.11502363604730567
+              "varianceShare": 0.11216466676925774
             },
             {
               "step": 2,
-              "varianceShare": 0.053329338092411735
+              "varianceShare": 0.053665873718569804
             },
             {
               "step": 3,
-              "varianceShare": 0.24919326006466874
+              "varianceShare": 0.25159855531479974
             },
             {
               "step": 3,
-              "varianceShare": 0.11589834237416871
+              "varianceShare": 0.114334232936313
             },
             {
               "step": 4,
-              "varianceShare": 0.2461014476859348
+              "varianceShare": 0.24429290771647535
             },
             {
               "step": 5,
-              "varianceShare": 0.11450690662138883
+              "varianceShare": 0.11717837465223983
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": -2433437.252012317,
-          "central": -1250410.16972476,
-          "high": -586617.6351079165,
+          "low": -2965.6106289661825,
+          "central": -1581.7734708127362,
+          "high": -819.6195292449717,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.05301631397735236
+              "varianceShare": 0.05407297485144612
             },
             {
               "step": 1,
-              "varianceShare": 0.05293075513676915
+              "varianceShare": 0.052692414040898375
             },
             {
               "step": 2,
-              "varianceShare": 0.11502363604730567
+              "varianceShare": 0.11216466676925774
             },
             {
               "step": 2,
-              "varianceShare": 0.053329338092411735
+              "varianceShare": 0.053665873718569804
             },
             {
               "step": 3,
-              "varianceShare": 0.24919326006466874
+              "varianceShare": 0.25159855531479974
             },
             {
               "step": 3,
-              "varianceShare": 0.11589834237416871
+              "varianceShare": 0.114334232936313
             },
             {
               "step": 4,
-              "varianceShare": 0.2461014476859348
+              "varianceShare": 0.24429290771647535
             },
             {
               "step": 5,
-              "varianceShare": 0.11450690662138883
+              "varianceShare": 0.11717837465223983
             }
           ]
         }
@@ -2048,6 +2192,41 @@
           "high": 0.35,
           "unit": "share of harm averted",
           "source": "GPU efficiency ~10x/generation, distillation 5-10x cost reduction; explicit Jevons-paradox rebound risk (cheaper compute -> more compute used) noted in ToC chain_narrative."
+        },
+        "addressable_population": {
+          "low": 24000000,
+          "central": 34000000,
+          "high": 44000000,
+          "unit": "tonnes CO2/yr addressable",
+          "source": "IEA data center growth 24-44 Mt CO2/yr (the harm efficiency standards address)"
+        },
+        "baseline_burden_rate": {
+          "low": 1,
+          "central": 1,
+          "high": 1,
+          "unit": "population already tonnes CO2/yr",
+          "source": "Framed as tCO2/yr; burden rate=1"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.2,
+          "central": 0.4,
+          "high": 0.7,
+          "unit": "dimensionless fraction",
+          "source": "Same AI-attributable CO2 base as ToC55"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.45,
+          "unit": "deployment reach fraction",
+          "source": "No industry-wide efficiency standard yet (chain breaks Step 2)"
+        },
+        "dalys_per_event": {
+          "low": 0.0023,
+          "central": 0.0068,
+          "high": 0.0068,
+          "unit": "DALYs per tonne CO2",
+          "source": "Bressler 2021 MCC x 30 DALYs/death"
         }
       },
       "claims": [
@@ -2179,47 +2358,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.08203790194788425,
-          "central": 0.12203941343655822,
-          "high": 0.1744783844727238,
+          "low": 0.08215852319211615,
+          "central": 0.12136205782749829,
+          "high": 0.17334609190903671,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.09740589265535607
+              "varianceShare": 0.09701194615302801
             },
             {
               "step": 2,
-              "varianceShare": 0.44617804276965883
+              "varianceShare": 0.4436757109388224
             },
             {
               "step": 3,
-              "varianceShare": 0.4564160645749852
+              "varianceShare": 0.45931234290814954
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 127844.95786015644,
-          "central": 260456.95467331575,
-          "high": 498897.30431976967,
+          "low": 219.46596231877118,
+          "central": 482.609371024746,
+          "high": 999.4275945316151,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.09740589265535607
+              "varianceShare": 0.09701194615302801
             },
             {
               "step": 2,
-              "varianceShare": 0.44617804276965883
+              "varianceShare": 0.4436757109388224
             },
             {
               "step": 3,
-              "varianceShare": 0.4564160645749852
+              "varianceShare": 0.45931234290814954
             }
           ]
         }
@@ -2260,7 +2439,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 1000000000,
+          "central": 3000000000,
+          "high": 8000000000,
+          "unit": "tonnes CO2/yr influenced",
+          "source": "Global GHG ~55 Gt CO2e/yr; Climate TRACE monitors 352M+ assets, ~80% currently estimated not measured"
+        },
+        "baseline_burden_rate": {
+          "low": 1,
+          "central": 1,
+          "high": 1,
+          "unit": "population already tonnes CO2/yr",
+          "source": "Framed as tCO2/yr"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.005,
+          "central": 0.02,
+          "high": 0.05,
+          "unit": "dimensionless fraction",
+          "source": "No documented case of AI-derived monitoring driving policy emissions cuts (chain weak Steps 3-4); very conservative"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.45,
+          "unit": "deployment reach fraction",
+          "source": "Policy adoption of Climate TRACE-style monitoring"
+        },
+        "dalys_per_event": {
+          "low": 0.0023,
+          "central": 0.0068,
+          "high": 0.0068,
+          "unit": "DALYs per tonne CO2",
+          "source": "Bressler 2021 MCC x 30 DALYs/death"
+        }
+      },
       "claims": [
         {
           "id": 178,
@@ -2431,55 +2646,55 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.05548200922767159,
-          "central": 0.08346489786239492,
-          "high": 0.11995435964160446,
+          "low": 0.05578827024553205,
+          "central": 0.08381737887464337,
+          "high": 0.12001199407730428,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.08131264781792566
+              "varianceShare": 0.08087763555649945
             },
             {
               "step": 2,
-              "varianceShare": 0.17588207816589638
+              "varianceShare": 0.17399762872169022
             },
             {
               "step": 3,
-              "varianceShare": 0.36722694858011634
+              "varianceShare": 0.37539818840340494
             },
             {
               "step": 4,
-              "varianceShare": 0.3755783254360616
+              "varianceShare": 0.36972654731840543
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 1754067.403672839,
-          "central": 3593263.7566140415,
-          "high": 6915955.566861187,
+          "low": 3558.7154625695484,
+          "central": 9608.886834085984,
+          "high": 24027.116218745345,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.08131264781792566
+              "varianceShare": 0.08087763555649945
             },
             {
               "step": 2,
-              "varianceShare": 0.17588207816589638
+              "varianceShare": 0.17399762872169022
             },
             {
               "step": 3,
-              "varianceShare": 0.36722694858011634
+              "varianceShare": 0.37539818840340494
             },
             {
               "step": 4,
-              "varianceShare": 0.3755783254360616
+              "varianceShare": 0.36972654731840543
             }
           ]
         }
@@ -2520,7 +2735,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 750000000,
+          "central": 1100000000,
+          "high": 1500000000,
+          "unit": "tonnes CO2/yr addressable",
+          "source": "IEA: AI-optimized grids 5-10% of ~15 Gt power-sector CO2 = 0.75-1.5 Gt CO2/yr"
+        },
+        "baseline_burden_rate": {
+          "low": 1,
+          "central": 1,
+          "high": 1,
+          "unit": "population already tonnes CO2/yr",
+          "source": "Framed as tCO2/yr"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.5,
+          "unit": "dimensionless fraction",
+          "source": "AI renewable forecasting strong (Step 1); chain weakens Step 2; share of the 5-10% genuinely AI-driven"
+        },
+        "adoption_fraction": {
+          "low": 0.15,
+          "central": 0.3,
+          "high": 0.55,
+          "unit": "deployment reach fraction",
+          "source": "Global grid-operator AI adoption"
+        },
+        "dalys_per_event": {
+          "low": 0.0023,
+          "central": 0.0068,
+          "high": 0.0068,
+          "unit": "DALYs per tonne CO2",
+          "source": "Bressler 2021 MCC x 30 DALYs/death"
+        }
+      },
       "claims": [
         {
           "id": 169,
@@ -2691,55 +2942,55 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.09257771798898337,
-          "central": 0.1299007250483621,
-          "high": 0.1758977201996442,
+          "low": 0.09201182916596759,
+          "central": 0.13021516325454527,
+          "high": 0.17667945614590125,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.10114159555261458
+              "varianceShare": 0.09905270115251001
             },
             {
               "step": 2,
-              "varianceShare": 0.21410117984837224
+              "varianceShare": 0.21720621104409576
             },
             {
               "step": 3,
-              "varianceShare": 0.21883744603574776
+              "varianceShare": 0.2172354864397636
             },
             {
               "step": 4,
-              "varianceShare": 0.46591977856326544
+              "varianceShare": 0.46650560136363073
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 27769385.432005387,
-          "central": 55870160.20684552,
-          "high": 103898560.50942923,
+          "low": 31224.89155903304,
+          "central": 65788.4879159412,
+          "high": 126642.23182032653,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.10114159555261458
+              "varianceShare": 0.09905270115251001
             },
             {
               "step": 2,
-              "varianceShare": 0.21410117984837224
+              "varianceShare": 0.21720621104409576
             },
             {
               "step": 3,
-              "varianceShare": 0.21883744603574776
+              "varianceShare": 0.2172354864397636
             },
             {
               "step": 4,
-              "varianceShare": 0.46591977856326544
+              "varianceShare": 0.46650560136363073
             }
           ]
         }
@@ -2780,7 +3031,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 500000000,
+          "central": 1000000000,
+          "high": 2000000000,
+          "unit": "tonnes CO2/yr from accelerated deployment",
+          "source": "Global clean energy ~$1.8T/yr; materials bottlenecks; AI-discovered alternatives compress timelines by years"
+        },
+        "baseline_burden_rate": {
+          "low": 1,
+          "central": 1,
+          "high": 1,
+          "unit": "population already tonnes CO2/yr",
+          "source": "Framed as tCO2/yr addressable"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.12,
+          "unit": "dimensionless fraction",
+          "source": "GNoME 380k materials, PNNL 32M candidates/80h — but lab-to-deployment gap long; conservative attributable share"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.2,
+          "high": 0.4,
+          "unit": "deployment reach fraction",
+          "source": "Materials-to-product commercialization reach"
+        },
+        "dalys_per_event": {
+          "low": 0.0023,
+          "central": 0.0068,
+          "high": 0.0068,
+          "unit": "DALYs per tonne CO2",
+          "source": "Bressler 2021 MCC x 30 DALYs/death"
+        }
+      },
       "claims": [
         {
           "id": 174,
@@ -2951,55 +3238,55 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.033724950117195535,
-          "central": 0.054328951396374975,
-          "high": 0.08314064185990713,
+          "low": 0.033902576610592275,
+          "central": 0.054231598209461294,
+          "high": 0.08239613610396572,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.067219883500288
+              "varianceShare": 0.06905862680833062
             },
             {
               "step": 2,
-              "varianceShare": 0.3131973346996109
+              "varianceShare": 0.3076066169650742
             },
             {
               "step": 3,
-              "varianceShare": 0.3118405370268617
+              "varianceShare": 0.3140216657843843
             },
             {
               "step": 4,
-              "varianceShare": 0.3077422447732393
+              "varianceShare": 0.3093130904422108
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 1092864.4189761335,
-          "central": 2325737.7363723847,
-          "high": 4646213.888486062,
+          "low": 1758.0233699110381,
+          "central": 4261.86275522453,
+          "high": 9693.96485539707,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.067219883500288
+              "varianceShare": 0.06905862680833062
             },
             {
               "step": 2,
-              "varianceShare": 0.3131973346996109
+              "varianceShare": 0.3076066169650742
             },
             {
               "step": 3,
-              "varianceShare": 0.3118405370268617
+              "varianceShare": 0.3140216657843843
             },
             {
               "step": 4,
-              "varianceShare": 0.3077422447732393
+              "varianceShare": 0.3093130904422108
             }
           ]
         }
@@ -20250,7 +20537,43 @@
         },
         "createdAt": "2026-06-11 01:35:04"
       },
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 62000000,
+          "central": 62000000,
+          "high": 62000000,
+          "unit": "South Africans",
+          "source": "SARB/StatsSA: ~62M South Africans affected by load-shedding"
+        },
+        "baseline_burden_rate": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.1,
+          "unit": "DALY-bearing fraction/yr",
+          "source": "Load-shedding cost ~R2.8tn (2023), -1.8pp GDP growth (SARB); wellbeing/health burden as QoL fraction"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.01,
+          "central": 0.03,
+          "high": 0.08,
+          "unit": "dimensionless fraction",
+          "source": "Bulk of 2024 recovery from non-AI levers (Generation Recovery Plan, rooftop solar); AI share small"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.45,
+          "unit": "deployment reach fraction",
+          "source": "Eskom/municipal AI forecasting + DER orchestration uptake"
+        },
+        "dalys_per_event": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.15,
+          "unit": "DALYs/yr per affected person",
+          "source": "Small per-person wellbeing DALY from restored power reliability"
+        }
+      },
       "claims": [
         {
           "id": 47,
@@ -20533,55 +20856,55 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.035830093500605106,
-          "central": 0.05452383607402952,
-          "high": 0.08030902470109962,
+          "low": 0.03568957663133084,
+          "central": 0.05442905145424203,
+          "high": 0.08022306052048968,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.10926292854822782
+              "varianceShare": 0.10690357608466201
             },
             {
               "step": 2,
-              "varianceShare": 0.35685023113612396
+              "varianceShare": 0.360750548212072
             },
             {
               "step": 3,
-              "varianceShare": 0.3642965020526967
+              "varianceShare": 0.3654021019826613
             },
             {
               "step": 4,
-              "varianceShare": 0.1695903382629516
+              "varianceShare": 0.16694377372060482
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 1118112.5488043725,
-          "central": 2372826.9296636116,
-          "high": 4569235.648803308,
+          "low": 43.18169954594073,
+          "central": 120.0771272694568,
+          "high": 309.61325063493626,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.10926292854822782
+              "varianceShare": 0.10690357608466201
             },
             {
               "step": 2,
-              "varianceShare": 0.35685023113612396
+              "varianceShare": 0.360750548212072
             },
             {
               "step": 3,
-              "varianceShare": 0.3642965020526967
+              "varianceShare": 0.3654021019826613
             },
             {
               "step": 4,
-              "varianceShare": 0.1695903382629516
+              "varianceShare": 0.16694377372060482
             }
           ]
         }
@@ -23489,6 +23812,21 @@
       "madeBy": "claude-opus-4-8",
       "tocId": null,
       "createdAt": "2026-06-14 00:31:09"
+    },
+    {
+      "id": 34,
+      "map": null,
+      "type": "investment-quantification",
+      "decision": "Ground-up DALY impact model populated for 11 Healthcare ToCs (13,30,69,70,71,72,73,74,75,76,77): addressable_population x baseline_burden_rate x ai_attributable_fraction x adoption_fraction x dalys_per_event, each as low/central/high. Anchored on WHO Global TB Report 2025 (SA TB), GBD/IHME cancer YLL (~24 DALYs/death), WHO/World Bank essential-health-services gap (4.6B), GBD mental-health DWs, and JAMA 2022 sepsis-CDS null result.",
+      "rationale": "Healthcare DALY batch. ai_attributable_fraction held conservative (0.01-0.12) reflecting weak mid-chain evidence; adoption 0.05-0.45. Computed centrals broadly consistent with impact_scale; CA drug discovery (ToC30) intentionally small on the health-DALY lens as its scale is economic ($10-20B), a known DALY-lens understatement of economic ToCs.",
+      "runnerUp": "Categorical impact_scale fallback",
+      "confidence": "medium",
+      "reversalCondition": "David reviews Healthcare factor ranges in Workbench; new RCT/deployment-outcome data shifts ai_attributable_fraction or adoption_fraction.",
+      "reviewStatus": "pending",
+      "aggregateImpact": "high",
+      "madeBy": "claude-opus-4-8",
+      "tocId": null,
+      "createdAt": "2026-06-14 00:34:30"
     }
   ],
   "parameters": [
@@ -23727,9 +24065,9 @@
     {
       "map": "ai-for-good-global",
       "metric": "net-expected-impact",
-      "low": 24190746.45804842,
-      "central": 121357117.35825919,
-      "high": 216910755.5334794,
+      "low": -43498911.425314024,
+      "central": 47054328.79839157,
+      "high": 132360013.63309823,
       "unit": "people-equiv",
       "method": "draw-sum-10000",
       "sensitivity": null
@@ -23737,9 +24075,9 @@
     {
       "map": "ai-for-good-global",
       "metric": "net-expected-impact-comonotonic",
-      "low": -253354164.99709907,
-      "central": 97699880.32799098,
-      "high": 525937050.77349055,
+      "low": -285205881.9020618,
+      "central": 29464763.069045633,
+      "high": 396194086.56048286,
       "unit": "people-equiv",
       "method": "draw-sum-comonotonic-10000",
       "sensitivity": null
@@ -23747,9 +24085,9 @@
     {
       "map": "south-africa",
       "metric": "net-expected-impact",
-      "low": 1295644.235657474,
-      "central": 2747906.953854265,
-      "high": 4994450.808182009,
+      "low": -301890.8505047048,
+      "central": 335127.6079605047,
+      "high": 964926.6928471623,
       "unit": "people-equiv",
       "method": "draw-sum-10000",
       "sensitivity": null
@@ -23757,9 +24095,9 @@
     {
       "map": "south-africa",
       "metric": "net-expected-impact-comonotonic",
-      "low": 343267.65409986454,
-      "central": 2602120.791136941,
-      "high": 6116678.017182382,
+      "low": -774801.7130049622,
+      "central": 229413.9386005989,
+      "high": 1547751.9816297079,
       "unit": "people-equiv",
       "method": "draw-sum-comonotonic-10000",
       "sensitivity": null
@@ -23950,9 +24288,9 @@
       "map": "ai-for-good-global",
       "metric": "net-expected-impact",
       "date": "2026-06-14",
-      "low": 24190746.45804842,
-      "central": 121357117.35825919,
-      "high": 216910755.5334794,
+      "low": -43498911.425314024,
+      "central": 47054328.79839157,
+      "high": 132360013.63309823,
       "unit": "people-equiv"
     },
     {
@@ -23977,9 +24315,9 @@
       "map": "south-africa",
       "metric": "net-expected-impact",
       "date": "2026-06-14",
-      "low": 1295644.235657474,
-      "central": 2747906.953854265,
-      "high": 4994450.808182009,
+      "low": -301890.8505047048,
+      "central": 335127.6079605047,
+      "high": 964926.6928471623,
       "unit": "people-equiv"
     }
   ]
