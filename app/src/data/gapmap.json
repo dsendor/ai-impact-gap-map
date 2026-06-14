@@ -1,10 +1,10 @@
 {
   "meta": {
-    "exportedAt": "2026-06-14T00:37:52.686Z",
+    "exportedAt": "2026-06-14T00:39:31.988Z",
     "tocCount": 81,
     "claimCount": 365,
     "sourceCount": 418,
-    "decisionCount": 35
+    "decisionCount": 36
   },
   "maps": [
     {
@@ -11987,7 +11987,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 1000000000,
+          "central": 1500000000,
+          "high": 1500000000,
+          "unit": "knowledge workers globally",
+          "source": "~1.5B knowledge workers globally"
+        },
+        "baseline_burden_rate": {
+          "low": 0.3,
+          "central": 0.5,
+          "high": 0.7,
+          "unit": "fraction with augmentable tasks",
+          "source": "Most knowledge work has AI-augmentable components"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.03,
+          "central": 0.08,
+          "high": 0.18,
+          "unit": "dimensionless fraction",
+          "source": "55% faster coding etc but wage pass-through depends on bargaining power (chain weakens)"
+        },
+        "adoption_fraction": {
+          "low": 0.15,
+          "central": 0.3,
+          "high": 0.55,
+          "unit": "deployment reach fraction",
+          "source": "AI augmentation tool adoption among knowledge workers"
+        },
+        "dalys_per_event": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.12,
+          "unit": "DALY-equiv per worker-yr",
+          "source": "WELLBY: productivity/wage-gain wellbeing improvement"
+        }
+      },
       "claims": [
         {
           "id": 193,
@@ -12158,55 +12194,55 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.05572085912830051,
-          "central": 0.08442904847811816,
-          "high": 0.12143519163668223,
+          "low": 0.0555097978287219,
+          "central": 0.0839000396351541,
+          "high": 0.12159739587804147,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.080830028273112
+              "varianceShare": 0.08116955143635567
             },
             {
               "step": 2,
-              "varianceShare": 0.1735241560753234
+              "varianceShare": 0.17634739047644782
             },
             {
               "step": 3,
-              "varianceShare": 0.3738127411699405
+              "varianceShare": 0.3730647686912394
             },
             {
               "step": 4,
-              "varianceShare": 0.3718330744816241
+              "varianceShare": 0.3694182893959571
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 1769035.5589097666,
-          "central": 3626421.074877326,
-          "high": 6997002.112154978,
+          "low": 40349.20631532711,
+          "central": 97805.15856861911,
+          "high": 221203.49604685153,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.080830028273112
+              "varianceShare": 0.08116955143635567
             },
             {
               "step": 2,
-              "varianceShare": 0.1735241560753234
+              "varianceShare": 0.17634739047644782
             },
             {
               "step": 3,
-              "varianceShare": 0.3738127411699405
+              "varianceShare": 0.3730647686912394
             },
             {
               "step": 4,
-              "varianceShare": 0.3718330744816241
+              "varianceShare": 0.3694182893959571
             }
           ]
         }
@@ -12247,7 +12283,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 300000000,
+          "central": 400000000,
+          "high": 800000000,
+          "unit": "workers exposed globally",
+          "source": "Goldman 300M exposed; McKinsey 400-800M need occupation change by 2030"
+        },
+        "baseline_burden_rate": {
+          "low": 0.05,
+          "central": 0.1,
+          "high": 0.2,
+          "unit": "displacement events/person/yr",
+          "source": "Partial displacement of exposed workers/yr"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.1,
+          "central": 0.2,
+          "high": 0.4,
+          "unit": "dimensionless fraction",
+          "source": "Cognitive-task targeting unprecedented; AI-attributable displacement share"
+        },
+        "adoption_fraction": {
+          "low": 0.2,
+          "central": 0.4,
+          "high": 0.6,
+          "unit": "realization fraction",
+          "source": "AI automation deployment pace"
+        },
+        "dalys_per_event": {
+          "low": 0.1,
+          "central": 0.15,
+          "high": 0.25,
+          "unit": "DALY-equiv per displaced-worker-yr",
+          "source": "WELLBY/unemployment loss + inequality amplification"
+        }
+      },
       "claims": [
         {
           "id": 207,
@@ -12377,47 +12449,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.13614007128656028,
-          "central": 0.18810900753815896,
-          "high": 0.2486746905589631,
+          "low": 0.1356539197342134,
+          "central": 0.1880615883100893,
+          "high": 0.2509160600439327,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.12975845984971715
+              "varianceShare": 0.12602430190060485
             },
             {
               "step": 2,
-              "varianceShare": 0.2769774842178601
+              "varianceShare": 0.2742400274675346
             },
             {
               "step": 3,
-              "varianceShare": 0.5932640559324227
+              "varianceShare": 0.5997356706318606
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": -149624300.26576725,
-          "central": -81924685.20354806,
-          "high": -40566354.95698617,
+          "low": -304242.8515625827,
+          "central": -147030.3209892606,
+          "high": -70927.2362055562,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.12975845984971715
+              "varianceShare": 0.12602430190060485
             },
             {
               "step": 2,
-              "varianceShare": 0.2769774842178601
+              "varianceShare": 0.2742400274675346
             },
             {
               "step": 3,
-              "varianceShare": 0.5932640559324227
+              "varianceShare": 0.5997356706318606
             }
           ]
         }
@@ -12458,7 +12530,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 50000000,
+          "central": 100000000,
+          "high": 150000000,
+          "unit": "new roles created globally",
+          "source": "WEF 97M new roles by 2025; AI may create 50-150M roles"
+        },
+        "baseline_burden_rate": {
+          "low": 0.5,
+          "central": 0.7,
+          "high": 0.9,
+          "unit": "fraction net-new employment",
+          "source": "Share of created roles that are genuinely net-new employment"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.05,
+          "central": 0.15,
+          "high": 0.35,
+          "unit": "dimensionless fraction",
+          "source": "Historical IT parallel (~30M US jobs) but composition/accessibility uncertain"
+        },
+        "adoption_fraction": {
+          "low": 0.2,
+          "central": 0.4,
+          "high": 0.6,
+          "unit": "realization fraction",
+          "source": "Pace of new-industry formation"
+        },
+        "dalys_per_event": {
+          "low": 0.1,
+          "central": 0.15,
+          "high": 0.25,
+          "unit": "DALY-equiv per worker-yr",
+          "source": "WELLBY: employment vs unemployment wellbeing gain"
+        }
+      },
       "claims": [
         {
           "id": 196,
@@ -12588,47 +12696,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.13585561541233837,
-          "central": 0.1883200541204762,
-          "high": 0.2504661656398449,
+          "low": 0.13517651145528306,
+          "central": 0.18846426251118764,
+          "high": 0.2506805359276721,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.12870210510671282
+              "varianceShare": 0.1268499868135354
             },
             {
               "step": 2,
-              "varianceShare": 0.28431142652013197
+              "varianceShare": 0.28031529544157474
             },
             {
               "step": 3,
-              "varianceShare": 0.5869864683731552
+              "varianceShare": 0.5928347177448898
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 4061302.6755529093,
-          "central": 8149921.555606555,
-          "high": 14947549.409375357,
+          "low": 66579.69011755643,
+          "central": 144178.07762790774,
+          "high": 290872.7207713874,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.12870210510671282
+              "varianceShare": 0.1268499868135354
             },
             {
               "step": 2,
-              "varianceShare": 0.28431142652013197
+              "varianceShare": 0.28031529544157474
             },
             {
               "step": 3,
-              "varianceShare": 0.5869864683731552
+              "varianceShare": 0.5928347177448898
             }
           ]
         }
@@ -12670,7 +12778,43 @@
         "California"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 800000,
+          "central": 870000,
+          "high": 870000,
+          "unit": "CA app-based workers",
+          "source": "~800K+ CA rideshare drivers (AB1340), ~870K total app-based (Flex 2022)"
+        },
+        "baseline_burden_rate": {
+          "low": 0.047,
+          "central": 0.06,
+          "high": 0.1,
+          "unit": "income-loss events/person/yr",
+          "source": "Gridwise: 4.7-6.9% hourly pay decline in AV-active CA markets 2025"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.5,
+          "unit": "dimensionless fraction",
+          "source": "Waymo 14M+ trips; share of gig-income loss attributable to AV"
+        },
+        "adoption_fraction": {
+          "low": 0.2,
+          "central": 0.4,
+          "high": 0.65,
+          "unit": "realization fraction",
+          "source": "AV market-share growth in CA over 5-10yr"
+        },
+        "dalys_per_event": {
+          "low": 0.05,
+          "central": 0.1,
+          "high": 0.2,
+          "unit": "DALY-equiv per affected worker-yr",
+          "source": "Partial income loss (not full unemployment); WELLBY-scaled"
+        }
+      },
       "claims": [
         {
           "id": 338,
@@ -12882,63 +13026,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.03812944146170981,
-          "central": 0.0582306930331756,
-          "high": 0.08520500000836163,
+          "low": 0.037767982416183545,
+          "central": 0.05826982468413,
+          "high": 0.08551859342447328,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.07016129037499313
+              "varianceShare": 0.06836081105648062
             },
             {
               "step": 2,
-              "varianceShare": 0.15026223254983354
+              "varianceShare": 0.14999413780008378
             },
             {
               "step": 3,
-              "varianceShare": 0.1453001801741701
+              "varianceShare": 0.1479350212080692
             },
             {
               "step": 4,
-              "varianceShare": 0.3192691823934841
+              "varianceShare": 0.3184273219318063
             },
             {
               "step": 5,
-              "varianceShare": 0.31500711450751917
+              "varianceShare": 0.31528270800356023
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": -4879832.980439342,
-          "central": -2479810.0248199077,
-          "high": -1189894.07046659,
+          "low": -85.91211191918977,
+          "central": -41.33824938773692,
+          "high": -18.90162381804568,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.07016129037499313
+              "varianceShare": 0.06836081105648062
             },
             {
               "step": 2,
-              "varianceShare": 0.15026223254983354
+              "varianceShare": 0.14999413780008378
             },
             {
               "step": 3,
-              "varianceShare": 0.1453001801741701
+              "varianceShare": 0.1479350212080692
             },
             {
               "step": 4,
-              "varianceShare": 0.3192691823934841
+              "varianceShare": 0.3184273219318063
             },
             {
               "step": 5,
-              "varianceShare": 0.31500711450751917
+              "varianceShare": 0.31528270800356023
             }
           ]
         }
@@ -12979,7 +13123,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 100000000,
+          "central": 200000000,
+          "high": 200000000,
+          "unit": "unemployed globally",
+          "source": "~200M unemployed globally (ILO)"
+        },
+        "baseline_burden_rate": {
+          "low": 0.1,
+          "central": 0.2,
+          "high": 0.3,
+          "unit": "frictional fraction",
+          "source": "Frictional unemployment 1-3% of workforce; share with reducible search duration"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.05,
+          "central": 0.1,
+          "high": 0.2,
+          "unit": "dimensionless fraction",
+          "source": "AI matching reduces search 20-30% but moderate systemic impact (chain weakens)"
+        },
+        "adoption_fraction": {
+          "low": 0.15,
+          "central": 0.3,
+          "high": 0.5,
+          "unit": "deployment reach fraction",
+          "source": "AI matching tools widely deployed"
+        },
+        "dalys_per_event": {
+          "low": 0.05,
+          "central": 0.1,
+          "high": 0.2,
+          "unit": "DALY-equiv per reemployed-worker-yr",
+          "source": "WELLBY: averted unemployment spell"
+        }
+      },
       "claims": [
         {
           "id": 198,
@@ -13109,47 +13289,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.06573754565541982,
-          "central": 0.09836415990375136,
-          "high": 0.1429791907324573,
+          "low": 0.0655182835196916,
+          "central": 0.09836906816346937,
+          "high": 0.1427028482520877,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.18672215889921653
+              "varianceShare": 0.18908691728961566
             },
             {
               "step": 2,
-              "varianceShare": 0.4061146442076709
+              "varianceShare": 0.4093352524409158
             },
             {
               "step": 3,
-              "varianceShare": 0.40716319689311253
+              "varianceShare": 0.4015778302694685
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 201699.79993061256,
-          "central": 422276.0817452682,
-          "high": 823903.668102002,
+          "low": 5635.029344204835,
+          "central": 12417.314250322213,
+          "high": 26770.57385456042,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.18672215889921653
+              "varianceShare": 0.18908691728961566
             },
             {
               "step": 2,
-              "varianceShare": 0.4061146442076709
+              "varianceShare": 0.4093352524409158
             },
             {
               "step": 3,
-              "varianceShare": 0.40716319689311253
+              "varianceShare": 0.4015778302694685
             }
           ]
         }
@@ -13190,7 +13370,43 @@
         "California"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 186000,
+          "central": 372000,
+          "high": 1860000,
+          "unit": "CA tech jobs at risk",
+          "source": "~1.86M CA tech workers; 10-20% displacement = 186K-372K direct; Moretti multiplier 1-2M total"
+        },
+        "baseline_burden_rate": {
+          "low": 0.1,
+          "central": 0.15,
+          "high": 0.2,
+          "unit": "displacement events/person/yr",
+          "source": "10-20% over 5yr; Bay Area lost 40K tech jobs 2025"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.5,
+          "unit": "dimensionless fraction",
+          "source": "Share of tech displacement attributable to AI automation"
+        },
+        "adoption_fraction": {
+          "low": 0.3,
+          "central": 0.5,
+          "high": 0.7,
+          "unit": "realization fraction",
+          "source": "AI automation adoption in tech"
+        },
+        "dalys_per_event": {
+          "low": 0.1,
+          "central": 0.15,
+          "high": 0.25,
+          "unit": "DALY-equiv per displaced-worker-yr",
+          "source": "WELLBY/unemployment loss"
+        }
+      },
       "claims": [
         {
           "id": 308,
@@ -13402,63 +13618,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.037919272293149814,
-          "central": 0.05794062268938556,
-          "high": 0.08531854938237474,
+          "low": 0.03797460430794519,
+          "central": 0.05785324954734879,
+          "high": 0.08509082270112278,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.06921872871435246
+              "varianceShare": 0.06883036464865566
             },
             {
               "step": 2,
-              "varianceShare": 0.1484113401331639
+              "varianceShare": 0.14715166160828005
             },
             {
               "step": 3,
-              "varianceShare": 0.14713890408402974
+              "varianceShare": 0.1438795544344073
             },
             {
               "step": 4,
-              "varianceShare": 0.3175730873144124
+              "varianceShare": 0.3214214703342668
             },
             {
               "step": 5,
-              "varianceShare": 0.3176579397540415
+              "varianceShare": 0.3187169489743901
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": -48581015.72889402,
-          "central": -24874767.33419682,
-          "high": -11748456.6332872,
+          "low": -339.0687944156469,
+          "central": -136.99583609277852,
+          "high": -51.6329165309539,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.06921872871435246
+              "varianceShare": 0.06883036464865566
             },
             {
               "step": 2,
-              "varianceShare": 0.1484113401331639
+              "varianceShare": 0.14715166160828005
             },
             {
               "step": 3,
-              "varianceShare": 0.14713890408402974
+              "varianceShare": 0.1438795544344073
             },
             {
               "step": 4,
-              "varianceShare": 0.3175730873144124
+              "varianceShare": 0.3214214703342668
             },
             {
               "step": 5,
-              "varianceShare": 0.3176579397540415
+              "varianceShare": 0.3187169489743901
             }
           ]
         }
@@ -13499,7 +13715,43 @@
         "California"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 69000,
+          "central": 200000,
+          "high": 580000,
+          "unit": "CA junior-dev pipeline",
+          "source": "~580K CA developers (BLS); ~69K US bootcamp grads/yr; junior cohort the target"
+        },
+        "baseline_burden_rate": {
+          "low": 0.1,
+          "central": 0.2,
+          "high": 0.4,
+          "unit": "entry-displacement events/person/yr",
+          "source": "Stanford/ADP: 20% employment decline ages 22-25 in AI-exposed occupations"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.5,
+          "unit": "dimensionless fraction",
+          "source": "AI coding tools production-grade; share of junior displacement AI-attributable"
+        },
+        "adoption_fraction": {
+          "low": 0.3,
+          "central": 0.5,
+          "high": 0.7,
+          "unit": "realization fraction",
+          "source": "AI coding tool adoption already high"
+        },
+        "dalys_per_event": {
+          "low": 0.1,
+          "central": 0.15,
+          "high": 0.25,
+          "unit": "DALY-equiv per displaced-worker-yr",
+          "source": "WELLBY/unemployment loss; structural career-entry barrier"
+        }
+      },
       "claims": [
         {
           "id": 342,
@@ -13711,63 +13963,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.03853873289546916,
-          "central": 0.05795913328883352,
-          "high": 0.0849659358043988,
+          "low": 0.038379747264383486,
+          "central": 0.057616926060372456,
+          "high": 0.08527370388946613,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.06924209257931156
+              "varianceShare": 0.06964692904247423
             },
             {
               "step": 2,
-              "varianceShare": 0.1491938529080803
+              "varianceShare": 0.14791807178727615
             },
             {
               "step": 3,
-              "varianceShare": 0.14655212756795105
+              "varianceShare": 0.15000528454977274
             },
             {
               "step": 4,
-              "varianceShare": 0.3155917677071298
+              "varianceShare": 0.31740884414320886
             },
             {
               "step": 5,
-              "varianceShare": 0.3194201592375273
+              "varianceShare": 0.315020870477268
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": -4853517.046754431,
-          "central": -2494721.481942592,
-          "high": -1214087.316726536,
+          "low": -178.51733202356093,
+          "central": -75.55007571183488,
+          "high": -29.1422684895672,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.06924209257931156
+              "varianceShare": 0.06964692904247423
             },
             {
               "step": 2,
-              "varianceShare": 0.1491938529080803
+              "varianceShare": 0.14791807178727615
             },
             {
               "step": 3,
-              "varianceShare": 0.14655212756795105
+              "varianceShare": 0.15000528454977274
             },
             {
               "step": 4,
-              "varianceShare": 0.3155917677071298
+              "varianceShare": 0.31740884414320886
             },
             {
               "step": 5,
-              "varianceShare": 0.3194201592375273
+              "varianceShare": 0.315020870477268
             }
           ]
         }
@@ -13815,6 +14067,41 @@
           "high": 0.2,
           "unit": "share of harm averted",
           "source": "Meta-analyses of historical retraining: modest +5-10% employment effects (Card/Kluve/Weber 2018 ALMP meta-analysis); program completion 10-30% (ToC chain_narrative)."
+        },
+        "addressable_population": {
+          "low": 120000000,
+          "central": 400000000,
+          "high": 800000000,
+          "unit": "AI-displaced workers",
+          "source": "400-800M affected; retraining addresses 120-400M if 30-50% succeed"
+        },
+        "baseline_burden_rate": {
+          "low": 0.05,
+          "central": 0.1,
+          "high": 0.2,
+          "unit": "displacement events/person/yr",
+          "source": "Mirrors ToC46 displacement base"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.1,
+          "central": 0.2,
+          "high": 0.4,
+          "unit": "dimensionless fraction",
+          "source": "Same AI-attributable displacement share"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.2,
+          "high": 0.35,
+          "unit": "deployment reach fraction",
+          "source": "Retraining completion 10-30%; investment insufficient"
+        },
+        "dalys_per_event": {
+          "low": 0.1,
+          "central": 0.15,
+          "high": 0.25,
+          "unit": "DALY-equiv per worker-yr",
+          "source": "WELLBY: averted unemployment via successful transition"
         }
       },
       "claims": [
@@ -13946,47 +14233,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.06608873720419192,
-          "central": 0.09917770706159473,
-          "high": 0.14430948229964924,
+          "low": 0.06576836910988225,
+          "central": 0.09867658122984371,
+          "high": 0.1432862628160266,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.189956409512241
+              "varianceShare": 0.1899155916197483
             },
             {
               "step": 2,
-              "varianceShare": 0.40104853154691184
+              "varianceShare": 0.40770050470430597
             },
             {
               "step": 3,
-              "varianceShare": 0.4089950589408472
+              "varianceShare": 0.4023839036759456
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 1034095.9960886114,
-          "central": 2134670.745071657,
-          "high": 4175829.7555332608,
+          "low": 1555.8170559457963,
+          "central": 4162.0126530494035,
+          "high": 10272.940921313255,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.189956409512241
+              "varianceShare": 0.1899155916197483
             },
             {
               "step": 2,
-              "varianceShare": 0.40104853154691184
+              "varianceShare": 0.40770050470430597
             },
             {
               "step": 3,
-              "varianceShare": 0.4089950589408472
+              "varianceShare": 0.4023839036759456
             }
           ]
         }
@@ -23307,7 +23594,43 @@
         },
         "createdAt": "2026-06-11 01:34:30"
       },
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 3600000,
+          "central": 5700000,
+          "high": 5700000,
+          "unit": "SA jobs at automation risk",
+          "source": "Accenture/Genesis: ~5.7M SA jobs at risk (~35%); 64 occupations ~3.6M at >=90% automatability (LRS/Genesis 2019)"
+        },
+        "baseline_burden_rate": {
+          "low": 0.05,
+          "central": 0.1,
+          "high": 0.2,
+          "unit": "displacement events/person/yr",
+          "source": "Big Four banks cut ~7000 net jobs 2019-24; sector displacement still largely projected"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.5,
+          "unit": "dimensionless fraction",
+          "source": "Three named sectors most AI-exposed; share of displacement genuinely AI/automation-driven"
+        },
+        "adoption_fraction": {
+          "low": 0.2,
+          "central": 0.4,
+          "high": 0.6,
+          "unit": "realization fraction",
+          "source": "Automation deployment pace in mining/BPO/finance"
+        },
+        "dalys_per_event": {
+          "low": 0.1,
+          "central": 0.15,
+          "high": 0.25,
+          "unit": "DALY-equiv per displacement-yr",
+          "source": "WELLBY/unemployment wellbeing loss ~0.1-0.2 DALY-equiv/yr; SA 31.4% unemployment amplifies reabsorption difficulty"
+        }
+      },
       "claims": [
         {
           "id": 71,
@@ -23647,63 +23970,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.00242019023766199,
-          "central": 0.007492594497137528,
-          "high": 0.01892222904519297,
+          "low": 0.002416922688351584,
+          "central": 0.00757244375030333,
+          "high": 0.0189938432778937,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.06510446754730512
+              "varianceShare": 0.06250817081824456
             },
             {
               "step": 2,
-              "varianceShare": 0.40307396142651414
+              "varianceShare": 0.40541385539366
             },
             {
               "step": 3,
-              "varianceShare": 0.04134603686327556
+              "varianceShare": 0.041700148618679385
             },
             {
               "step": 4,
-              "varianceShare": 0.08948711808313935
+              "varianceShare": 0.08591488553724685
             },
             {
               "step": 5,
-              "varianceShare": 0.4009884160797658
+              "varianceShare": 0.40446293963216934
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": -928274.9558812027,
-          "central": -317978.7561784142,
-          "high": -89320.64226479537,
+          "low": -224.38362945274724,
+          "central": -72.45739147469453,
+          "high": -19.143428294549803,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.06510446754730512
+              "varianceShare": 0.06250817081824456
             },
             {
               "step": 2,
-              "varianceShare": 0.40307396142651414
+              "varianceShare": 0.40541385539366
             },
             {
               "step": 3,
-              "varianceShare": 0.04134603686327556
+              "varianceShare": 0.041700148618679385
             },
             {
               "step": 4,
-              "varianceShare": 0.08948711808313935
+              "varianceShare": 0.08591488553724685
             },
             {
               "step": 5,
-              "varianceShare": 0.4009884160797658
+              "varianceShare": 0.40446293963216934
             }
           ]
         }
@@ -24235,6 +24558,21 @@
       "madeBy": "claude-opus-4-8",
       "tocId": null,
       "createdAt": "2026-06-14 00:36:31"
+    },
+    {
+      "id": 36,
+      "map": null,
+      "type": "investment-quantification",
+      "decision": "Ground-up DALY model populated for 11 Education ToCs (12,28,60,61,62,63,64,65,66,67,68). Education outcomes converted to DALY-equivalents via a learning-gain/credential-integrity wellbeing proxy (0.02-0.25 DALY-equiv per student-year), anchored on PIRLS 2021 (SA reading crisis), UNESCO out-of-school/proficiency figures, Bloom 2-sigma + AI-tutoring 0.2-0.6 SD meta-analyses, and Turnitin/AI-cheating adoption data.",
+      "rationale": "Education DALY batch. dalys_per_event is a deliberate wellbeing/learning-equivalent proxy (not a clinical DALY) since education impact is not a disease burden; flagged for David review of the conversion magnitude. Computed centrals track impact_scale: Transformational tutoring (63) ~1.7M, single-geography (12,28) modest.",
+      "runnerUp": "Categorical impact_scale fallback",
+      "confidence": "medium",
+      "reversalCondition": "David reviews the learning-DALY-equivalent conversion constant; an empirical education->DALY mapping would supersede the proxy.",
+      "reviewStatus": "pending",
+      "aggregateImpact": "high",
+      "madeBy": "claude-opus-4-8",
+      "tocId": null,
+      "createdAt": "2026-06-14 00:38:03"
     }
   ],
   "parameters": [
@@ -24473,9 +24811,9 @@
     {
       "map": "ai-for-good-global",
       "metric": "net-expected-impact",
-      "low": -59994592.872899085,
-      "central": 18998882.82719785,
-      "high": 93142729.61157694,
+      "low": 77645431.1858079,
+      "central": 120687877.12574667,
+      "high": 178178944.27875525,
       "unit": "people-equiv",
       "method": "draw-sum-10000",
       "sensitivity": null
@@ -24483,9 +24821,9 @@
     {
       "map": "ai-for-good-global",
       "metric": "net-expected-impact-comonotonic",
-      "low": -225551404.0103845,
-      "central": 6224027.685550226,
-      "high": 274573371.30794954,
+      "low": -24869598.625979245,
+      "central": 103776000.63070625,
+      "high": 302825972.1588301,
       "unit": "people-equiv",
       "method": "draw-sum-comonotonic-10000",
       "sensitivity": null
@@ -24493,9 +24831,9 @@
     {
       "map": "south-africa",
       "metric": "net-expected-impact",
-      "low": -484639.3577526872,
-      "central": 127745.45717927741,
-      "high": 643995.5254249421,
+      "low": 214265.34072420868,
+      "central": 458736.98980991205,
+      "high": 941268.7965880705,
       "unit": "people-equiv",
       "method": "draw-sum-10000",
       "sensitivity": null
@@ -24503,9 +24841,9 @@
     {
       "map": "south-africa",
       "metric": "net-expected-impact-comonotonic",
-      "low": -819420.7781870328,
-      "central": 67119.35684452154,
-      "high": 1043548.9012314263,
+      "low": 108629.7940647171,
+      "central": 385025.65563146106,
+      "high": 1132850.4000679273,
       "unit": "people-equiv",
       "method": "draw-sum-comonotonic-10000",
       "sensitivity": null
@@ -24696,9 +25034,9 @@
       "map": "ai-for-good-global",
       "metric": "net-expected-impact",
       "date": "2026-06-14",
-      "low": -59994592.872899085,
-      "central": 18998882.82719785,
-      "high": 93142729.61157694,
+      "low": 77645431.1858079,
+      "central": 120687877.12574667,
+      "high": 178178944.27875525,
       "unit": "people-equiv"
     },
     {
@@ -24723,9 +25061,9 @@
       "map": "south-africa",
       "metric": "net-expected-impact",
       "date": "2026-06-14",
-      "low": -484639.3577526872,
-      "central": 127745.45717927741,
-      "high": 643995.5254249421,
+      "low": 214265.34072420868,
+      "central": 458736.98980991205,
+      "high": 941268.7965880705,
       "unit": "people-equiv"
     }
   ]
