@@ -1,10 +1,10 @@
 {
   "meta": {
-    "exportedAt": "2026-06-14T00:40:51.409Z",
+    "exportedAt": "2026-06-14T00:42:43.531Z",
     "tocCount": 81,
     "claimCount": 365,
     "sourceCount": 418,
-    "decisionCount": 37
+    "decisionCount": 38
   },
   "maps": [
     {
@@ -3439,7 +3439,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 3000000,
+          "central": 8000000,
+          "high": 9000000,
+          "unit": "small nonprofits",
+          "source": "~90% of nonprofits have budgets <$1M (of ~10M global)"
+        },
+        "baseline_burden_rate": {
+          "low": 0.4,
+          "central": 0.6,
+          "high": 0.8,
+          "unit": "fraction capacity-constrained",
+          "source": "Most small orgs lack specialist capacity"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.03,
+          "central": 0.08,
+          "high": 0.18,
+          "unit": "dimensionless fraction",
+          "source": "AI unlocks 1-2 FTE-equivalent capacity; AI-attributable share"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.45,
+          "unit": "deployment reach fraction",
+          "source": "Small-org AI-tool adoption"
+        },
+        "dalys_per_event": {
+          "low": 0.3,
+          "central": 1,
+          "high": 4,
+          "unit": "DALY-equiv per org-yr",
+          "source": "Capacity-equivalent mission output wellbeing proxy per small org"
+        }
+      },
       "claims": [
         {
           "id": 249,
@@ -3518,47 +3554,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.06608696839271166,
-          "central": 0.09947416373512216,
-          "high": 0.1433136396122773,
+          "low": 0.06586285047773835,
+          "central": 0.09902862663163463,
+          "high": 0.14327812404601667,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.18730811186288884
+              "varianceShare": 0.1897243081171549
             },
             {
               "step": 2,
-              "varianceShare": 0.4110898353326801
+              "varianceShare": 0.4106207838724156
             },
             {
               "step": 3,
-              "varianceShare": 0.4016020528044311
+              "varianceShare": 0.3996549080104295
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 2040449.3429479902,
-          "central": 4256167.368442099,
-          "high": 8208226.957091978,
+          "low": 5225.0525240784655,
+          "central": 14655.925481838036,
+          "high": 37120.30671033906,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.18730811186288884
+              "varianceShare": 0.1897243081171549
             },
             {
               "step": 2,
-              "varianceShare": 0.4110898353326801
+              "varianceShare": 0.4106207838724156
             },
             {
               "step": 3,
-              "varianceShare": 0.4016020528044311
+              "varianceShare": 0.3996549080104295
             }
           ]
         }
@@ -3599,7 +3635,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 1000000,
+          "central": 5000000,
+          "high": 10000000,
+          "unit": "orgs at deskilling risk",
+          "source": "Organizations across all sectors risk internal-expertise loss"
+        },
+        "baseline_burden_rate": {
+          "low": 0.15,
+          "central": 0.3,
+          "high": 0.5,
+          "unit": "fraction developing dependency",
+          "source": "Share losing institutional knowledge to AI dependency"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.12,
+          "unit": "dimensionless fraction",
+          "source": "Share of resilience loss attributable to AI dependency"
+        },
+        "adoption_fraction": {
+          "low": 0.2,
+          "central": 0.4,
+          "high": 0.6,
+          "unit": "realization fraction",
+          "source": "AI-function-handover prevalence"
+        },
+        "dalys_per_event": {
+          "low": 0.1,
+          "central": 0.5,
+          "high": 2,
+          "unit": "DALY-equiv per org-yr",
+          "source": "Operational-crisis/resilience-loss wellbeing proxy per org"
+        }
+      },
       "claims": [
         {
           "id": 256,
@@ -3678,47 +3750,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.06624376076945146,
-          "central": 0.09883867481780848,
-          "high": 0.1418621805538151,
+          "low": 0.06632958741679677,
+          "central": 0.09910823917764044,
+          "high": 0.14183215259764093,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.18281187118420258
+              "varianceShare": 0.1863660890239916
             },
             {
               "step": 2,
-              "varianceShare": 0.40777563529409117
+              "varianceShare": 0.4123145313317922
             },
             {
               "step": 3,
-              "varianceShare": 0.4094124935217063
+              "varianceShare": 0.4013193796442162
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": -8175998.453134662,
-          "central": -4291054.070449229,
-          "high": -2028872.2625302619,
+          "low": -7932.391833531666,
+          "central": -2741.9093562154994,
+          "high": -866.8473273674941,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.18281187118420258
+              "varianceShare": 0.1863660890239916
             },
             {
               "step": 2,
-              "varianceShare": 0.40777563529409117
+              "varianceShare": 0.4123145313317922
             },
             {
               "step": 3,
-              "varianceShare": 0.4094124935217063
+              "varianceShare": 0.4013193796442162
             }
           ]
         }
@@ -3759,7 +3831,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 100000000,
+          "central": 500000000,
+          "high": 1000000000,
+          "unit": "beneficiaries of $500B+ spend",
+          "source": "~$500B+ annual philanthropic/development spending; 5% better allocation = $25B+ redirected"
+        },
+        "baseline_burden_rate": {
+          "low": 0.1,
+          "central": 0.2,
+          "high": 0.4,
+          "unit": "fraction under suboptimal allocation",
+          "source": "Share of spend currently misallocated"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.01,
+          "central": 0.03,
+          "high": 0.08,
+          "unit": "dimensionless fraction",
+          "source": "~5% allocation improvement; AI-synthesis-attributable share"
+        },
+        "adoption_fraction": {
+          "low": 0.05,
+          "central": 0.15,
+          "high": 0.35,
+          "unit": "deployment reach fraction",
+          "source": "AI-evidence-synthesis adoption by funders"
+        },
+        "dalys_per_event": {
+          "low": 0.05,
+          "central": 0.15,
+          "high": 0.4,
+          "unit": "DALY-equiv per beneficiary-yr",
+          "source": "Higher-impact-intervention wellbeing proxy per beneficiary"
+        }
+      },
       "claims": [
         {
           "id": 242,
@@ -3838,47 +3946,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.06564096476540839,
-          "central": 0.09908468271305834,
-          "high": 0.1430221956583096,
+          "low": 0.06615028996470564,
+          "central": 0.09890891224426848,
+          "high": 0.14267905311658657,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.18719568632637568
+              "varianceShare": 0.1892884944408228
             },
             {
               "step": 2,
-              "varianceShare": 0.4056593118490869
+              "varianceShare": 0.40654076699988373
             },
             {
               "step": 3,
-              "varianceShare": 0.4071450018245375
+              "varianceShare": 0.40417073855929336
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 2038592.9308221962,
-          "central": 4287470.467162145,
-          "high": 8159169.870960543,
+          "low": 4112.264210409446,
+          "central": 13393.856945006284,
+          "high": 38689.35744661901,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.18719568632637568
+              "varianceShare": 0.1892884944408228
             },
             {
               "step": 2,
-              "varianceShare": 0.4056593118490869
+              "varianceShare": 0.40654076699988373
             },
             {
               "step": 3,
-              "varianceShare": 0.4071450018245375
+              "varianceShare": 0.40417073855929336
             }
           ]
         }
@@ -3926,6 +4034,41 @@
           "high": 0.4,
           "unit": "share of harm averted",
           "source": "Organizational AI-literacy/training analogous to cybersecurity training: demonstrably changes adoption patterns but bounded effect (ToC chain_narrative); no direct evidence of preserved institutional knowledge."
+        },
+        "addressable_population": {
+          "low": 1000000,
+          "central": 5000000,
+          "high": 10000000,
+          "unit": "orgs at deskilling/gaming risk",
+          "source": "Organizations across all sectors (mirrors ToC38+39 harm base)"
+        },
+        "baseline_burden_rate": {
+          "low": 0.15,
+          "central": 0.3,
+          "high": 0.5,
+          "unit": "fraction at deskilling/drift risk",
+          "source": "Mirrors ToC39 deskilling base"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.12,
+          "unit": "dimensionless fraction",
+          "source": "Same AI-attributable harm base"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.2,
+          "high": 0.4,
+          "unit": "deployment reach fraction",
+          "source": "AI-literacy-program reach (underfunded like cybersecurity training)"
+        },
+        "dalys_per_event": {
+          "low": 0.1,
+          "central": 0.5,
+          "high": 2,
+          "unit": "DALY-equiv per org-yr",
+          "source": "Preserved-institutional-knowledge wellbeing proxy per org"
         }
       },
       "claims": [
@@ -4006,47 +4149,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.06563329632681479,
-          "central": 0.09819409298020579,
-          "high": 0.1415980896552208,
+          "low": 0.06566465103955291,
+          "central": 0.09844537670268398,
+          "high": 0.14135919541610997,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.18845880523618025
+              "varianceShare": 0.18746006879244345
             },
             {
               "step": 2,
-              "varianceShare": 0.4066127075731876
+              "varianceShare": 0.4088161248785644
             },
             {
               "step": 3,
-              "varianceShare": 0.40492848719063207
+              "varianceShare": 0.4037238063289922
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 1015814.5451731314,
-          "central": 2129872.4375716997,
-          "high": 4052642.4077496678,
+          "low": 121.66466686176102,
+          "central": 412.9114119355562,
+          "high": 1231.5766185177747,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.18845880523618025
+              "varianceShare": 0.18746006879244345
             },
             {
               "step": 2,
-              "varianceShare": 0.4066127075731876
+              "varianceShare": 0.4088161248785644
             },
             {
               "step": 3,
-              "varianceShare": 0.40492848719063207
+              "varianceShare": 0.4037238063289922
             }
           ]
         }
@@ -4087,7 +4230,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 500000000,
+          "central": 1000000000,
+          "high": 2000000000,
+          "unit": "people affected by corruption",
+          "source": "World Bank: $1-2.6T lost to corruption/yr in developing countries"
+        },
+        "baseline_burden_rate": {
+          "low": 0.15,
+          "central": 0.3,
+          "high": 0.5,
+          "unit": "fraction bearing corruption-waste harm",
+          "source": "Share whose services suffer from waste/corruption"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.01,
+          "central": 0.03,
+          "high": 0.08,
+          "unit": "dimensionless fraction",
+          "source": "AI anomaly-flagging could recover billions; AI-attributable share"
+        },
+        "adoption_fraction": {
+          "low": 0.05,
+          "central": 0.15,
+          "high": 0.35,
+          "unit": "deployment reach fraction",
+          "source": "Government/aid AI-monitoring adoption"
+        },
+        "dalys_per_event": {
+          "low": 0.05,
+          "central": 0.15,
+          "high": 0.4,
+          "unit": "DALY-equiv per person-yr",
+          "source": "Recovered-services wellbeing proxy per person"
+        }
+      },
       "claims": [
         {
           "id": 250,
@@ -4166,47 +4345,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.06594215433618643,
-          "central": 0.0995197031730848,
-          "high": 0.14381929294193518,
+          "low": 0.06600158360355307,
+          "central": 0.09927009039983417,
+          "high": 0.14272428700667722,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.1875061509041336
+              "varianceShare": 0.19150654322794639
             },
             {
               "step": 2,
-              "varianceShare": 0.4052337478205567
+              "varianceShare": 0.40420125946624
             },
             {
               "step": 3,
-              "varianceShare": 0.4072601012753096
+              "varianceShare": 0.4042921973058135
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 2074505.2309552245,
-          "central": 4291400.666701061,
-          "high": 8362097.299354707,
+          "low": 14119.033691863782,
+          "central": 41825.09606532208,
+          "high": 116051.6445458481,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.1875061509041336
+              "varianceShare": 0.19150654322794639
             },
             {
               "step": 2,
-              "varianceShare": 0.4052337478205567
+              "varianceShare": 0.40420125946624
             },
             {
               "step": 3,
-              "varianceShare": 0.4072601012753096
+              "varianceShare": 0.4042921973058135
             }
           ]
         }
@@ -4247,7 +4426,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 5000000,
+          "central": 10000000,
+          "high": 10000000,
+          "unit": "nonprofits globally",
+          "source": "~10M nonprofits globally"
+        },
+        "baseline_burden_rate": {
+          "low": 0.3,
+          "central": 0.5,
+          "high": 0.7,
+          "unit": "fraction with improvable operations",
+          "source": "Share with material operational inefficiency"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.03,
+          "central": 0.08,
+          "high": 0.18,
+          "unit": "dimensionless fraction",
+          "source": "~10% operational effectiveness uplift; AI-attributable share"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.45,
+          "unit": "deployment reach fraction",
+          "source": "Nonprofit AI-tool adoption"
+        },
+        "dalys_per_event": {
+          "low": 0.5,
+          "central": 2,
+          "high": 6,
+          "unit": "DALY-equiv per org-yr",
+          "source": "Each org serves many beneficiaries; mission-amplification wellbeing proxy per org"
+        }
+      },
       "claims": [
         {
           "id": 245,
@@ -4326,47 +4541,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.06595359780377531,
-          "central": 0.09811969075873724,
-          "high": 0.14149211870123166,
+          "low": 0.06632846567212745,
+          "central": 0.09907837163411068,
+          "high": 0.1419267844095766,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.18578773584870337
+              "varianceShare": 0.18973144892819585
             },
             {
               "step": 2,
-              "varianceShare": 0.4012882897383229
+              "varianceShare": 0.4105104993102984
             },
             {
               "step": 3,
-              "varianceShare": 0.4129239744129736
+              "varianceShare": 0.3997580517615058
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 20222915.339691676,
-          "central": 42065543.46499842,
-          "high": 81453376.24584804,
+          "low": 9072.0862428397,
+          "central": 24964.65416198536,
+          "high": 60803.25657882132,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.18578773584870337
+              "varianceShare": 0.18973144892819585
             },
             {
               "step": 2,
-              "varianceShare": 0.4012882897383229
+              "varianceShare": 0.4105104993102984
             },
             {
               "step": 3,
-              "varianceShare": 0.4129239744129736
+              "varianceShare": 0.3997580517615058
             }
           ]
         }
@@ -4407,7 +4622,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 1000000,
+          "central": 5000000,
+          "high": 10000000,
+          "unit": "orgs using AI metrics",
+          "source": "Every sector using AI-driven metrics (healthcare, education, social)"
+        },
+        "baseline_burden_rate": {
+          "low": 0.2,
+          "central": 0.35,
+          "high": 0.55,
+          "unit": "fraction susceptible to Goodhart drift",
+          "source": "Goodhart-law susceptibility where AI metrics guide decisions"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.12,
+          "unit": "dimensionless fraction",
+          "source": "Share of mission-drift harm attributable to AI optimization"
+        },
+        "adoption_fraction": {
+          "low": 0.2,
+          "central": 0.4,
+          "high": 0.6,
+          "unit": "realization fraction",
+          "source": "AI-metrics-driven decision-making prevalence"
+        },
+        "dalys_per_event": {
+          "low": 0.2,
+          "central": 0.8,
+          "high": 3,
+          "unit": "DALY-equiv per org-yr",
+          "source": "Misdirected resources -> lost beneficiary value wellbeing proxy per org"
+        }
+      },
       "claims": [
         {
           "id": 261,
@@ -4486,47 +4737,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.13710039660856463,
-          "central": 0.18849160694849815,
-          "high": 0.25038697654668657,
+          "low": 0.13684835040110505,
+          "central": 0.18879737991018974,
+          "high": 0.250566821396836,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.12679906475812683
+              "varianceShare": 0.12954310122931462
             },
             {
               "step": 2,
-              "varianceShare": 0.27401241519268316
+              "varianceShare": 0.2738553181025936
             },
             {
               "step": 3,
-              "varianceShare": 0.59918852004919
+              "varianceShare": 0.5966015806680918
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": -14933702.34038086,
-          "central": -8156310.621514024,
-          "high": -4089593.634692104,
+          "low": -25827.852719372575,
+          "central": -9621.357950935442,
+          "high": -3247.4983652433225,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.12679906475812683
+              "varianceShare": 0.12954310122931462
             },
             {
               "step": 2,
-              "varianceShare": 0.27401241519268316
+              "varianceShare": 0.2738553181025936
             },
             {
               "step": 3,
-              "varianceShare": 0.59918852004919
+              "varianceShare": 0.5966015806680918
             }
           ]
         }
@@ -4567,7 +4818,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 10000000,
+          "central": 20000000,
+          "high": 39000000,
+          "unit": "Californians under surveillance",
+          "source": "~39M CA residents; disproportionate on ~15M+ residents of color, ~10.4M immigrants"
+        },
+        "baseline_burden_rate": {
+          "low": 0.05,
+          "central": 0.12,
+          "high": 0.25,
+          "unit": "fraction bearing civil-liberties harm",
+          "source": "Documented FR-ban circumvention, ALPR-to-ICE sharing, predictive policing"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.05,
+          "central": 0.12,
+          "high": 0.3,
+          "unit": "dimensionless fraction",
+          "source": "Share of civil-liberties harm attributable to AI surveillance specifically"
+        },
+        "adoption_fraction": {
+          "low": 0.2,
+          "central": 0.4,
+          "high": 0.65,
+          "unit": "realization fraction",
+          "source": "AI surveillance infrastructure deployment"
+        },
+        "dalys_per_event": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.15,
+          "unit": "DALY-equiv per affected person-yr",
+          "source": "Privacy-loss/chilling-effect wellbeing-DALY proxy"
+        }
+      },
       "claims": [
         {
           "id": 347,
@@ -4779,63 +5066,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.07877331235782489,
-          "central": 0.1108976492400719,
-          "high": 0.15099824716577578,
+          "low": 0.07835447542705773,
+          "central": 0.11048763789043567,
+          "high": 0.1506794443850475,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.09270653803172937
+              "varianceShare": 0.09136607846640663
             },
             {
               "step": 2,
-              "varianceShare": 0.08943700407349695
+              "varianceShare": 0.09191318814294863
             },
             {
               "step": 3,
-              "varianceShare": 0.1981716540681611
+              "varianceShare": 0.19615512887971276
             },
             {
               "step": 4,
-              "varianceShare": 0.42289063633362584
+              "varianceShare": 0.42331487739518503
             },
             {
               "step": 5,
-              "varianceShare": 0.19679416749298673
+              "varianceShare": 0.19725072711574712
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": -8837909.445751283,
-          "central": -4774778.644095095,
-          "high": -2340145.9535869267,
+          "low": -3409.454271748171,
+          "central": -1350.548825121009,
+          "high": -497.53413449386704,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.09270653803172937
+              "varianceShare": 0.09136607846640663
             },
             {
               "step": 2,
-              "varianceShare": 0.08943700407349695
+              "varianceShare": 0.09191318814294863
             },
             {
               "step": 3,
-              "varianceShare": 0.1981716540681611
+              "varianceShare": 0.19615512887971276
             },
             {
               "step": 4,
-              "varianceShare": 0.42289063633362584
+              "varianceShare": 0.42331487739518503
             },
             {
               "step": 5,
-              "varianceShare": 0.19679416749298673
+              "varianceShare": 0.19725072711574712
             }
           ]
         }
@@ -4876,7 +5163,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 20000000,
+          "central": 27000000,
+          "high": 39000000,
+          "unit": "CA drivers/residents",
+          "source": "~27M CA licensed drivers; LA drivers lose 87-88h/yr to congestion"
+        },
+        "baseline_burden_rate": {
+          "low": 0.5,
+          "central": 0.7,
+          "high": 0.9,
+          "unit": "fraction congestion-affected",
+          "source": "Most urban CA drivers face significant congestion"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.12,
+          "unit": "dimensionless fraction",
+          "source": "AI traffic optimization share of congestion reduction"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.45,
+          "unit": "deployment reach fraction",
+          "source": "AI traffic/transit system deployment"
+        },
+        "dalys_per_event": {
+          "low": 0.01,
+          "central": 0.03,
+          "high": 0.08,
+          "unit": "DALY-equiv per driver-yr",
+          "source": "Time-loss/stress + emissions co-benefit wellbeing proxy"
+        }
+      },
       "claims": [
         {
           "id": 291,
@@ -5088,63 +5411,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.03802856789780738,
-          "central": 0.05804889407655071,
-          "high": 0.08514069667487072,
+          "low": 0.03797762461025888,
+          "central": 0.057914411731321655,
+          "high": 0.08483937790373061,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.06811098001662765
+              "varianceShare": 0.06858842039822417
             },
             {
               "step": 2,
-              "varianceShare": 0.14920115953794696
+              "varianceShare": 0.1496754638622591
             },
             {
               "step": 3,
-              "varianceShare": 0.14777991797728834
+              "varianceShare": 0.14898247263827277
             },
             {
               "step": 4,
-              "varianceShare": 0.31822983274453104
+              "varianceShare": 0.31784044602533124
             },
             {
               "step": 5,
-              "varianceShare": 0.316678109723606
+              "varianceShare": 0.3149131970759127
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 1202194.6544247502,
-          "central": 2503442.96209858,
-          "high": 4873866.670641803,
+          "low": 263.35676868095965,
+          "central": 657.457652313266,
+          "high": 1549.6288774039035,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.06811098001662765
+              "varianceShare": 0.06858842039822417
             },
             {
               "step": 2,
-              "varianceShare": 0.14920115953794696
+              "varianceShare": 0.1496754638622591
             },
             {
               "step": 3,
-              "varianceShare": 0.14777991797728834
+              "varianceShare": 0.14898247263827277
             },
             {
               "step": 4,
-              "varianceShare": 0.31822983274453104
+              "varianceShare": 0.31784044602533124
             },
             {
               "step": 5,
-              "varianceShare": 0.316678109723606
+              "varianceShare": 0.3149131970759127
             }
           ]
         }
@@ -5185,7 +5508,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 1000000000,
+          "central": 2000000000,
+          "high": 3200000000,
+          "unit": "people lacking primary-language info",
+          "source": "~40% of world lacks info access in primary language"
+        },
+        "baseline_burden_rate": {
+          "low": 0.2,
+          "central": 0.4,
+          "high": 0.6,
+          "unit": "fraction info-access-deprived",
+          "source": "Share materially deprived of health/legal/education info"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.12,
+          "unit": "dimensionless fraction",
+          "source": "Quality degrades sharply for low-resource languages; AI-attributable access share"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.45,
+          "unit": "deployment reach fraction",
+          "source": "AI translation deployment in low-resource settings"
+        },
+        "dalys_per_event": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.15,
+          "unit": "DALY-equiv per person-yr",
+          "source": "Information-access (health/legal/education) wellbeing proxy"
+        }
+      },
       "claims": [
         {
           "id": 244,
@@ -5264,47 +5623,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.08160839632283438,
-          "central": 0.1221398236494784,
-          "high": 0.17388531600575752,
+          "low": 0.08138694851631828,
+          "central": 0.12183779610161447,
+          "high": 0.1737729328136864,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.09856976389812334
+              "varianceShare": 0.09637327853963992
             },
             {
               "step": 2,
-              "varianceShare": 0.4537086684941017
+              "varianceShare": 0.45265590789782434
             },
             {
               "step": 3,
-              "varianceShare": 0.447721567607775
+              "varianceShare": 0.4509708135625358
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 2562954.5101790624,
-          "central": 5274370.127516432,
-          "high": 10093418.703720212,
+          "low": 37430.507998226494,
+          "central": 100855.59734787632,
+          "high": 251409.64410336147,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.09856976389812334
+              "varianceShare": 0.09637327853963992
             },
             {
               "step": 2,
-              "varianceShare": 0.4537086684941017
+              "varianceShare": 0.45265590789782434
             },
             {
               "step": 3,
-              "varianceShare": 0.447721567607775
+              "varianceShare": 0.4509708135625358
             }
           ]
         }
@@ -14458,7 +14817,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 2500000,
+          "central": 5000000,
+          "high": 5000000,
+          "unit": "papers at fabrication risk/yr",
+          "source": "~5M papers/yr; AI fabrication entering literature"
+        },
+        "baseline_burden_rate": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.1,
+          "unit": "fabricated/compromised fraction",
+          "source": "Public trust in science 73%->57% (Pew 2024); rising fabrication"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.5,
+          "unit": "dimensionless fraction",
+          "source": "LLMs drove marginal cost of fake papers toward zero; AI-attributable fabrication share"
+        },
+        "adoption_fraction": {
+          "low": 0.2,
+          "central": 0.4,
+          "high": 0.65,
+          "unit": "realization fraction",
+          "source": "Rate at which AI-fabricated content enters literature"
+        },
+        "dalys_per_event": {
+          "low": 1,
+          "central": 5,
+          "high": 20,
+          "unit": "DALY-equiv incurred per compromised paper",
+          "source": "Fabricated evidence -> clinical guidelines/policy harm proxy"
+        }
+      },
       "claims": [
         {
           "id": 218,
@@ -14588,47 +14983,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.027254673995009145,
-          "central": 0.06312928811809576,
-          "high": 0.12014634064898538,
+          "low": 0.026529318160524253,
+          "central": 0.06299681633931728,
+          "high": 0.12058813268201696,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.1048606990966271
+              "varianceShare": 0.10568126037592315
             },
             {
               "step": 2,
-              "varianceShare": 0.22720853666515878
+              "varianceShare": 0.22684077555265109
             },
             {
               "step": 3,
-              "varianceShare": 0.6679307642382142
+              "varianceShare": 0.6674779640714258
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": -6305773.239814183,
-          "central": -2635877.608618899,
-          "high": -944366.3635523956,
+          "low": -35858.97304891254,
+          "central": -11579.844411866294,
+          "high": -3148.44921291534,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.1048606990966271
+              "varianceShare": 0.10568126037592315
             },
             {
               "step": 2,
-              "varianceShare": 0.22720853666515878
+              "varianceShare": 0.22684077555265109
             },
             {
               "step": 3,
-              "varianceShare": 0.6679307642382142
+              "varianceShare": 0.6674779640714258
             }
           ]
         }
@@ -14676,6 +15071,41 @@
           "high": 0.5,
           "unit": "share of harm averted",
           "source": "Image forensics tools ~85-90% accuracy (Proofig/ImageTwin); ToC impact_estimate cites catching \"even 50%\" of fabricated content. No single tool covers all fabrication types simultaneously."
+        },
+        "addressable_population": {
+          "low": 2500000,
+          "central": 5000000,
+          "high": 5000000,
+          "unit": "papers screened/yr",
+          "source": "~5M papers/yr; catching even 50% prevents ~125K compromised papers"
+        },
+        "baseline_burden_rate": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.1,
+          "unit": "fabricated/compromised fraction",
+          "source": "~125K+ of ~5M = ~2.5%+ compromised; retraction rate tripled to ~0.2% (rising)"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.5,
+          "unit": "dimensionless fraction",
+          "source": "Image forensics 85-90% accuracy; share of fabrication AI tools can catch"
+        },
+        "adoption_fraction": {
+          "low": 0.05,
+          "central": 0.15,
+          "high": 0.35,
+          "unit": "deployment reach fraction",
+          "source": "Most of ~50,000 journals lack automated screening; publisher incentives weak"
+        },
+        "dalys_per_event": {
+          "low": 1,
+          "central": 5,
+          "high": 20,
+          "unit": "DALY-equiv per averted compromised paper",
+          "source": "Each fabricated paper can misdirect clinical/policy decisions; downstream-harm proxy"
         }
       },
       "claims": [
@@ -14807,47 +15237,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.02692988044932446,
-          "central": 0.06294581816845332,
-          "high": 0.12027034036547467,
+          "low": 0.02716070371682331,
+          "central": 0.06324973913625702,
+          "high": 0.11983754466380833,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.1075855267086086
+              "varianceShare": 0.10840642788172733
             },
             {
               "step": 2,
-              "varianceShare": 0.22474554681504552
+              "varianceShare": 0.22391528215902354
             },
             {
               "step": 3,
-              "varianceShare": 0.6676689264763458
+              "varianceShare": 0.6676782899592492
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 479267.74461334426,
-          "central": 1324524.1014751494,
-          "high": 3171375.4877597713,
+          "low": 447.1593505457195,
+          "central": 1683.7716660052424,
+          "high": 5782.456633086564,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.1075855267086086
+              "varianceShare": 0.10840642788172733
             },
             {
               "step": 2,
-              "varianceShare": 0.22474554681504552
+              "varianceShare": 0.22391528215902354
             },
             {
               "step": 3,
-              "varianceShare": 0.6676689264763458
+              "varianceShare": 0.6676782899592492
             }
           ]
         }
@@ -14888,7 +15318,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 2000000,
+          "central": 5000000,
+          "high": 10000000,
+          "unit": "researchers/institutions",
+          "source": "Global R&D ~$2.4T; experimental costs major barrier; AI cuts screening 50-90%"
+        },
+        "baseline_burden_rate": {
+          "low": 0.2,
+          "central": 0.4,
+          "high": 0.6,
+          "unit": "fraction cost-barred",
+          "source": "Share of research blocked by experimental cost"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.03,
+          "central": 0.08,
+          "high": 0.18,
+          "unit": "dimensionless fraction",
+          "source": "50-90% screening-cost reduction in some domains; AI-attributable share"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.45,
+          "unit": "deployment reach fraction",
+          "source": "AI-simulation-tool adoption"
+        },
+        "dalys_per_event": {
+          "low": 0.05,
+          "central": 0.2,
+          "high": 0.6,
+          "unit": "DALY-equiv per researcher-yr",
+          "source": "Democratized-research downstream-benefit wellbeing proxy"
+        }
+      },
       "claims": [
         {
           "id": 123,
@@ -15059,55 +15525,55 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.011651569211143459,
-          "central": 0.027700134360506258,
-          "high": 0.05535437425375568,
+          "low": 0.011672137311453001,
+          "central": 0.028062506927691258,
+          "high": 0.055444050914964835,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.08690736322155114
+              "varianceShare": 0.0880102303299613
             },
             {
               "step": 2,
-              "varianceShare": 0.18368841201563263
+              "varianceShare": 0.1846379636449358
             },
             {
               "step": 3,
-              "varianceShare": 0.18297408462816636
+              "varianceShare": 0.1859362800831598
             },
             {
               "step": 4,
-              "varianceShare": 0.5464301401346499
+              "varianceShare": 0.5414155259419432
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 409301.58387305605,
-          "central": 1167349.1075662395,
-          "high": 2904175.936043466,
+          "low": 95.78406359001629,
+          "central": 354.82210306810646,
+          "high": 1112.92482015513,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.08690736322155114
+              "varianceShare": 0.0880102303299613
             },
             {
               "step": 2,
-              "varianceShare": 0.18368841201563263
+              "varianceShare": 0.1846379636449358
             },
             {
               "step": 3,
-              "varianceShare": 0.18297408462816636
+              "varianceShare": 0.1859362800831598
             },
             {
               "step": 4,
-              "varianceShare": 0.5464301401346499
+              "varianceShare": 0.5414155259419432
             }
           ]
         }
@@ -15148,7 +15614,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 1000000000,
+          "central": 3000000000,
+          "high": 8000000000,
+          "unit": "people reachable by breakthroughs",
+          "source": "Science ~$2.4T enterprise; AlphaFold 200M+ structures, materials, math"
+        },
+        "baseline_burden_rate": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.1,
+          "unit": "fraction benefiting from a breakthrough/yr",
+          "source": "Share of population gaining health/material/energy benefit from breakthroughs/yr"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.01,
+          "central": 0.03,
+          "high": 0.08,
+          "unit": "dimensionless fraction",
+          "source": "AlphaFold etc real, but discovery-to-deployment lag long; conservative"
+        },
+        "adoption_fraction": {
+          "low": 0.05,
+          "central": 0.15,
+          "high": 0.35,
+          "unit": "deployment reach fraction",
+          "source": "Breakthrough-to-deployment realization"
+        },
+        "dalys_per_event": {
+          "low": 0.05,
+          "central": 0.2,
+          "high": 0.6,
+          "unit": "DALY-equiv per beneficiary-yr",
+          "source": "Blended downstream societal-benefit wellbeing proxy"
+        }
+      },
       "claims": [
         {
           "id": 118,
@@ -15319,55 +15821,55 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.022772997323689117,
-          "central": 0.05305260520562473,
-          "high": 0.10159326862557887,
+          "low": 0.023013942921688502,
+          "central": 0.053437273493404935,
+          "high": 0.10313945370676691,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.0469900670703223
+              "varianceShare": 0.04661889894186827
             },
             {
               "step": 2,
-              "varianceShare": 0.10223890419445592
+              "varianceShare": 0.1016985499666289
             },
             {
               "step": 3,
-              "varianceShare": 0.21447592686200515
+              "varianceShare": 0.21260295743611
             },
             {
               "step": 4,
-              "varianceShare": 0.6362951018732167
+              "varianceShare": 0.6390795936553929
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 7886297.3183341175,
-          "central": 21953187.36290612,
-          "high": 53471032.76418306,
+          "low": 4341.679600713585,
+          "central": 17331.15471292038,
+          "high": 62151.31631105083,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.0469900670703223
+              "varianceShare": 0.04661889894186827
             },
             {
               "step": 2,
-              "varianceShare": 0.10223890419445592
+              "varianceShare": 0.1016985499666289
             },
             {
               "step": 3,
-              "varianceShare": 0.21447592686200515
+              "varianceShare": 0.21260295743611
             },
             {
               "step": 4,
-              "varianceShare": 0.6362951018732167
+              "varianceShare": 0.6390795936553929
             }
           ]
         }
@@ -15408,7 +15910,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 5000000,
+          "central": 10000000,
+          "high": 20000000,
+          "unit": "researchers globally",
+          "source": "~5M papers/yr; researchers spend ~50% on lit review; millions of researchers"
+        },
+        "baseline_burden_rate": {
+          "low": 0.3,
+          "central": 0.5,
+          "high": 0.7,
+          "unit": "fraction time lost to lit review",
+          "source": "~50% of researcher time on literature review; ~15% unknowing replication"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.03,
+          "central": 0.08,
+          "high": 0.18,
+          "unit": "dimensionless fraction",
+          "source": "AI synthesis reclaims time; downstream-discovery-attributable share"
+        },
+        "adoption_fraction": {
+          "low": 0.15,
+          "central": 0.3,
+          "high": 0.55,
+          "unit": "deployment reach fraction",
+          "source": "AI-synthesis-tool adoption among researchers"
+        },
+        "dalys_per_event": {
+          "low": 0.1,
+          "central": 0.3,
+          "high": 1,
+          "unit": "DALY-equiv per researcher-yr",
+          "source": "Reclaimed-research-capacity -> downstream societal-benefit proxy"
+        }
+      },
       "claims": [
         {
           "id": 122,
@@ -15579,55 +16117,55 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.005632241029010336,
-          "central": 0.01713189073110257,
-          "high": 0.04209014228726268,
+          "low": 0.005637668809313236,
+          "central": 0.017317601825213712,
+          "high": 0.042465700315552274,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.0643471560719929
+              "varianceShare": 0.06335361145408598
             },
             {
               "step": 2,
-              "varianceShare": 0.13665540065175832
+              "varianceShare": 0.1367718521424081
             },
             {
               "step": 3,
-              "varianceShare": 0.4007520532531678
+              "varianceShare": 0.40156294614788574
             },
             {
               "step": 4,
-              "varianceShare": 0.398245390023081
+              "varianceShare": 0.39831159025562013
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 203660.40747209615,
-          "central": 727523.1206785713,
-          "high": 2090162.1674373483,
+          "low": 278.59049893935463,
+          "central": 1194.1398978352186,
+          "high": 4192.828740163709,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.0643471560719929
+              "varianceShare": 0.06335361145408598
             },
             {
               "step": 2,
-              "varianceShare": 0.13665540065175832
+              "varianceShare": 0.1367718521424081
             },
             {
               "step": 3,
-              "varianceShare": 0.4007520532531678
+              "varianceShare": 0.40156294614788574
             },
             {
               "step": 4,
-              "varianceShare": 0.398245390023081
+              "varianceShare": 0.39831159025562013
             }
           ]
         }
@@ -24840,6 +25378,21 @@
       "madeBy": "claude-opus-4-8",
       "tocId": null,
       "createdAt": "2026-06-14 00:39:42"
+    },
+    {
+      "id": 38,
+      "map": null,
+      "type": "investment-quantification",
+      "decision": "Ground-up DALY model populated for 7 ToCs across Agriculture/Water (14,23,33), Conservation/Environment (17), Economy/AI-Industry (25,35), Government/Public-Services (15). Anchored on Stats SA Census 2022 / GHS food-insecurity, USDA NASS CA water, DFFE rhino-poaching stats + Kuiper et al Science 2025, SARS 2023/24 compliance figures, and CA inequality/GDP data. Non-health outcomes use wellbeing-DALY-equivalent proxies (food security, water security, biodiversity, inequality, service access).",
+      "rationale": "Combined small-domain batch (Agriculture, Conservation, Economy, Government). All are single-geography (SA/CA) so DALY centrals are modest (10^2-10^3); ToC17 conservation is explicitly niche (112 DALY-equiv, Moderate scale). Headline Large scales reflect economic/regional value the health-DALY lens understates.",
+      "runnerUp": "Categorical impact_scale fallback",
+      "confidence": "medium",
+      "reversalCondition": "David reviews the food-security, water, biodiversity and inequality DALY-equivalent proxies.",
+      "reviewStatus": "pending",
+      "aggregateImpact": "medium",
+      "madeBy": "claude-opus-4-8",
+      "tocId": null,
+      "createdAt": "2026-06-14 00:41:02"
     }
   ],
   "parameters": [
@@ -25078,9 +25631,9 @@
     {
       "map": "ai-for-good-global",
       "metric": "net-expected-impact",
-      "low": 77936292.625706,
-      "central": 120787544.09591809,
-      "high": 177873732.38290933,
+      "low": 17901823.387602374,
+      "central": 40201826.95757866,
+      "high": 73688483.01706317,
       "unit": "people-equiv",
       "method": "draw-sum-10000",
       "sensitivity": null
@@ -25088,9 +25641,9 @@
     {
       "map": "ai-for-good-global",
       "metric": "net-expected-impact-comonotonic",
-      "low": -14855370.661870684,
-      "central": 103722700.06204677,
-      "high": 292717393.79432464,
+      "low": -16735462.283533158,
+      "central": 33791905.54650947,
+      "high": 115853162.11024106,
       "unit": "people-equiv",
       "method": "draw-sum-comonotonic-10000",
       "sensitivity": null
@@ -25301,9 +25854,9 @@
       "map": "ai-for-good-global",
       "metric": "net-expected-impact",
       "date": "2026-06-14",
-      "low": 77936292.625706,
-      "central": 120787544.09591809,
-      "high": 177873732.38290933,
+      "low": 17901823.387602374,
+      "central": 40201826.95757866,
+      "high": 73688483.01706317,
       "unit": "people-equiv"
     },
     {
