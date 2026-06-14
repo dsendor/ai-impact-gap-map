@@ -15,6 +15,14 @@ const db = new DatabaseSync(DB_PATH);
 
 const all = (sql, ...params) => db.prepare(sql).all(...params);
 
+// Build ground-up impact model lookup by toc_id
+const impactModelRows = all('SELECT toc_id, factor, value_low, value_central, value_high, unit, source FROM impact_models');
+const impactModels = {};
+for (const r of impactModelRows) {
+  if (!impactModels[r.toc_id]) impactModels[r.toc_id] = {};
+  impactModels[r.toc_id][r.factor] = { low: r.value_low, central: r.value_central, high: r.value_high, unit: r.unit ?? null, source: r.source ?? null };
+}
+
 const maps = all('SELECT * FROM map_instances ORDER BY priority');
 const theories = all('SELECT * FROM theories_of_change ORDER BY map_instance, domain, theory_of_change');
 const claims = all('SELECT * FROM claims ORDER BY toc_id, step');
@@ -146,6 +154,7 @@ const theoriesJson = theories.map((t) => {
           createdAt: review.created_at,
         }
       : null,
+    impactModel: impactModels[t.id] ?? null,
     claims: claimsByToc.get(t.id) ?? [],
     tocSources: sourcesByToc.get(t.id) ?? [],
     aggregates: aggregates

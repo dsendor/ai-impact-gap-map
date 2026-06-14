@@ -142,6 +142,8 @@ function quantile(sorted: number[], q: number): number {
   return sorted[lo] + (sorted[hi] - sorted[lo]) * (idx - lo);
 }
 
+export type ImpactModelFactor = { low: number; central: number; high: number };
+
 export interface ChainResult {
   // chain success probability
   pLow: number;
@@ -158,6 +160,8 @@ export interface ChainResult {
   sensitivity: { step: number; name: string; varianceShare: number }[];
   // raw draw array — only populated when aggregateChain is called with returnSamples:true
   eiSamples?: number[];
+  // which impact estimation method was used for this chain
+  impactMethod: 'ground-up' | 'categorical';
 }
 
 function stepEvidence(c: Claim): EvidenceLevel {
@@ -212,7 +216,7 @@ export function aggregateChain(
   if (effective.length === 0) {
     return {
       pLow: 0, pCentral: 0, pHigh: 0, eiLow: 0, eiCentral: 0, eiHigh: 0,
-      weakestLinkP: 0, weakestStep: null, sensitivity: [],
+      weakestLinkP: 0, weakestStep: null, sensitivity: [], impactMethod: 'categorical',
     };
   }
 
@@ -236,6 +240,11 @@ export function aggregateChain(
   const sign = params.typeSign[theory.type] ?? 1;
   const domainW = params.domainWeight[theory.domain] ?? 1;
 
+  const GROUND_UP_FACTORS = ['addressable_population', 'baseline_burden_rate', 'ai_attributable_fraction', 'adoption_fraction', 'dalys_per_event'] as const;
+  const tocModel = theory.impactModel ?? null;
+  const hasGroundUp = tocModel !== null && GROUND_UP_FACTORS.every((f) => tocModel[f] != null);
+  const impactMethod: 'ground-up' | 'categorical' = hasGroundUp ? 'ground-up' : 'categorical';
+
   for (let i = 0; i < draws; i++) {
     let p = 1;
     for (let s = 0; s < effective.length; s++) {
@@ -249,8 +258,23 @@ export function aggregateChain(
     }
     if (hasConfounder) p *= sampleTriangular(params.chainNegatingConfounderFactor, rand());
     chainSamples[i] = p;
-    const impactDraw = sampleTriangular(impact, rand());
-    rawEiSamples[i] = sign * domainW * p * impactDraw;
+    let impactDraw: number;
+    if (hasGroundUp && tocModel) {
+      impactDraw = sampleTriangular(tocModel.addressable_population as ImpactModelFactor, rand())
+        * sampleTriangular(tocModel.baseline_burden_rate as ImpactModelFactor, rand())
+        * sampleTriangular(tocModel.ai_attributable_fraction as ImpactModelFactor, rand())
+        * sampleTriangular(tocModel.adoption_fraction as ImpactModelFactor, rand())
+        * sampleTriangular(tocModel.dalys_per_event as ImpactModelFactor, rand());
+      if (theory.type === 'Mitigation') {
+        const af = tocModel.avertable_fraction as ImpactModelFactor | undefined;
+        impactDraw *= af ? sampleTriangular(af, rand()) : (params.typeSign['Mitigation'] ?? 0.5);
+      } else {
+        impactDraw *= (params.typeSign[theory.type] ?? 1);
+      }
+    } else {
+      impactDraw = sign * sampleTriangular(impact, rand());
+    }
+    rawEiSamples[i] = domainW * p * impactDraw;
     eiSamples[i] = rawEiSamples[i];
   }
 
@@ -292,6 +316,7 @@ export function aggregateChain(
     weakestLinkP,
     weakestStep,
     sensitivity,
+    impactMethod,
     ...(opts.returnSamples ? { eiSamples: rawEiSamples } : {}),
   };
 }

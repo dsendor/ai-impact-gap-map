@@ -1,6 +1,6 @@
 {
   "meta": {
-    "exportedAt": "2026-06-14T00:21:35.958Z",
+    "exportedAt": "2026-06-14T00:26:57.736Z",
     "tocCount": 81,
     "claimCount": 365,
     "sourceCount": 418,
@@ -83,6 +83,7 @@
         "California"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 325,
@@ -392,6 +393,7 @@
         "California"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 268,
@@ -700,6 +702,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 283,
@@ -1008,6 +1011,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [],
       "tocSources": [],
       "aggregates": []
@@ -1048,6 +1052,7 @@
         "California"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 275,
@@ -1356,6 +1361,7 @@
         "California"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 278,
@@ -1664,6 +1670,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 183,
@@ -2034,6 +2041,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 188,
@@ -2244,6 +2252,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 178,
@@ -2503,6 +2512,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 169,
@@ -2762,6 +2772,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 174,
@@ -3021,6 +3032,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [],
       "tocSources": [],
       "aggregates": []
@@ -3060,6 +3072,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 249,
@@ -3219,6 +3232,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 256,
@@ -3378,6 +3392,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 242,
@@ -3537,6 +3552,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 255,
@@ -3696,6 +3712,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 250,
@@ -3855,6 +3872,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 245,
@@ -4014,6 +4032,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 261,
@@ -4173,6 +4192,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 347,
@@ -4481,6 +4501,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 291,
@@ -4789,6 +4810,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 244,
@@ -4948,6 +4970,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 263,
@@ -5257,6 +5280,7 @@
         "California"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 312,
@@ -5565,6 +5589,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 135,
@@ -5807,6 +5832,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 137,
@@ -6032,6 +6058,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 142,
@@ -6191,6 +6218,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 148,
@@ -6367,6 +6395,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 131,
@@ -6658,6 +6687,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 150,
@@ -6817,6 +6847,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 164,
@@ -6993,6 +7024,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 146,
@@ -7169,6 +7201,7 @@
         "California"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 300,
@@ -7477,6 +7510,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 161,
@@ -7653,6 +7687,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 334,
@@ -7961,6 +7996,7 @@
         "California"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 304,
@@ -8270,6 +8306,7 @@
         "California"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 287,
@@ -8578,6 +8615,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 103,
@@ -8769,6 +8807,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 230,
@@ -8928,6 +8967,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 236,
@@ -9087,6 +9127,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 96,
@@ -9344,6 +9385,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 83,
@@ -9618,6 +9660,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 88,
@@ -9875,6 +9918,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 107,
@@ -10115,6 +10159,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 93,
@@ -10389,6 +10434,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 113,
@@ -10630,6 +10676,7 @@
         "California"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 318,
@@ -10889,6 +10936,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 193,
@@ -11148,6 +11196,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 207,
@@ -11358,6 +11407,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 196,
@@ -11569,6 +11619,7 @@
         "California"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 338,
@@ -11877,6 +11928,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 198,
@@ -12087,6 +12139,7 @@
         "California"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 308,
@@ -12395,6 +12448,7 @@
         "California"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 342,
@@ -12703,6 +12757,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 211,
@@ -12913,6 +12968,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 218,
@@ -13123,6 +13179,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 224,
@@ -13333,6 +13390,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 123,
@@ -13592,6 +13650,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 118,
@@ -13851,6 +13910,7 @@
         "Global"
       ],
       "skepticalReview": null,
+      "impactModel": null,
       "claims": [
         {
           "id": 122,
@@ -14131,6 +14191,7 @@
         },
         "createdAt": "2026-06-14 00:12:35"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 371,
@@ -14442,6 +14503,7 @@
         },
         "createdAt": "2026-06-14 00:00:08"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 355,
@@ -14754,6 +14816,7 @@
         },
         "createdAt": "2026-06-11 01:13:21"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 10,
@@ -15130,6 +15193,7 @@
         },
         "createdAt": "2026-06-11 01:12:37"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 14,
@@ -15458,6 +15522,7 @@
         },
         "createdAt": "2026-06-11 01:13:13"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 18,
@@ -15931,6 +15996,7 @@
         },
         "createdAt": "2026-06-11 01:13:27"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 23,
@@ -16388,6 +16454,7 @@
         },
         "createdAt": "2026-06-11 01:12:36"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 28,
@@ -16797,6 +16864,7 @@
         },
         "createdAt": "2026-06-11 01:13:13"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 38,
@@ -17254,6 +17322,7 @@
         },
         "createdAt": "2026-06-11 01:13:27"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 43,
@@ -17662,6 +17731,7 @@
         },
         "createdAt": "2026-06-14 00:09:06"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 367,
@@ -17974,6 +18044,7 @@
         },
         "createdAt": "2026-06-14 00:05:50"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 363,
@@ -18270,6 +18341,7 @@
         },
         "createdAt": "2026-06-11 01:14:06"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 33,
@@ -18743,6 +18815,7 @@
         },
         "createdAt": "2026-06-14 00:03:00"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 359,
@@ -19039,6 +19112,7 @@
         },
         "createdAt": "2026-06-13 23:53:18"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 351,
@@ -19335,6 +19409,7 @@
         },
         "createdAt": "2026-06-11 01:35:05"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 61,
@@ -19744,6 +19819,7 @@
         },
         "createdAt": "2026-06-11 01:35:04"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 47,
@@ -20136,6 +20212,7 @@
         },
         "createdAt": "2026-06-11 01:35:05"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 76,
@@ -20593,6 +20670,7 @@
         },
         "createdAt": "2026-06-11 01:35:04"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 51,
@@ -21098,6 +21176,7 @@
         },
         "createdAt": "2026-06-11 01:34:20"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 66,
@@ -21603,6 +21682,7 @@
         },
         "createdAt": "2026-06-11 01:35:05"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 56,
@@ -22044,6 +22124,7 @@
         },
         "createdAt": "2026-06-11 01:34:30"
       },
+      "impactModel": null,
       "claims": [
         {
           "id": 71,

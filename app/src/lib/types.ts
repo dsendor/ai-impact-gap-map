@@ -105,6 +105,14 @@ export interface AggregateRange {
   sensitivity: Record<string, unknown> | null;
 }
 
+export type ImpactModelFactorValue = {
+  low: number;
+  central: number;
+  high: number;
+  unit: string | null;
+  source: string | null;
+};
+
 export interface Theory {
   id: number;
   map: MapId;
@@ -141,6 +149,7 @@ export interface Theory {
   claims: Claim[];
   tocSources: SourceRef[];
   aggregates: AggregateRange[];
+  impactModel: Record<string, ImpactModelFactorValue> | null;
 }
 
 export interface Decision {

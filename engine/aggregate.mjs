@@ -74,6 +74,15 @@ for (const c of db.prepare('SELECT * FROM claims WHERE step > 0 ORDER BY step').
   (claimsByToc[c.toc_id] ??= []).push(c);
 }
 
+// Load ground-up impact model rows grouped by toc_id
+const impactModelRows = db.prepare(`SELECT toc_id, factor, value_low, value_central, value_high FROM impact_models`).all();
+const impactModels = {};
+for (const r of impactModelRows) {
+  if (!impactModels[r.toc_id]) impactModels[r.toc_id] = {};
+  impactModels[r.toc_id][r.factor] = { low: r.value_low, central: r.value_central, high: r.value_high };
+}
+const GROUND_UP_FACTORS = ['addressable_population', 'baseline_burden_rate', 'ai_attributable_fraction', 'adoption_fraction', 'dalys_per_event'];
+
 db.exec('BEGIN');
 db.exec('DELETE FROM aggregates');
 db.exec(`DELETE FROM timeseries WHERE snapshot_date = '${snapshotDate}'`);
@@ -95,6 +104,9 @@ for (const t of tocs) {
   const stepArrs = steps.map(() => new Array(draws));
   const impact = t.impact_scale ? impactW[t.impact_scale] : { low: 0, central: 0, high: 0 };
   const sign = typeSign[t.type] ?? 1;
+  const tocModel = impactModels[t.id] ?? null;
+  const hasGroundUp = tocModel && GROUND_UP_FACTORS.every((f) => tocModel[f]);
+  const impactMethod = hasGroundUp ? 'ground-up' : 'categorical';
   for (let i = 0; i < draws; i++) {
     let p = 1;
     for (let s = 0; s < steps.length; s++) {
@@ -106,8 +118,28 @@ for (const t of tocs) {
     }
     if (hasConfounder) p *= tri(confounderFactor, rand());
     chain[i] = p;
-    ei[i] = sign * p * tri(impact, rand());
+    let impactDraw;
+    if (hasGroundUp) {
+      impactDraw = tri(tocModel.addressable_population, rand())
+        * tri(tocModel.baseline_burden_rate, rand())
+        * tri(tocModel.ai_attributable_fraction, rand())
+        * tri(tocModel.adoption_fraction, rand())
+        * tri(tocModel.dalys_per_event, rand());
+      // For Mitigation: multiply by avertable_fraction if present, else fall back to type sign
+      if (t.type === 'Mitigation') {
+        impactDraw *= tocModel.avertable_fraction
+          ? tri(tocModel.avertable_fraction, rand())
+          : typeSign['Mitigation'];
+      } else {
+        // Benefit: sign = 1 (positive), Harm: sign = -1 (negative DALYs = burden)
+        impactDraw *= (typeSign[t.type] ?? 1);
+      }
+    } else {
+      impactDraw = sign * tri(impact, rand());
+    }
+    ei[i] = p * impactDraw;
   }
+  void impactMethod; // tracked per-ToC; analyst agent can query impact_models directly
   chain.sort((a, b) => a - b);
   // eiSorted: for comonotonic accumulator (perfectly correlated worst-case)
   const eiSorted = [...ei].sort((a, b) => a - b);

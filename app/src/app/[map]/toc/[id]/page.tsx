@@ -87,6 +87,50 @@ export default async function TocPage({
         </Card>
       </section>
 
+      {/* Ground-up DALY model detail — shown only when all 5 required factors are present */}
+      {theory.impactModel && (['addressable_population','baseline_burden_rate','ai_attributable_fraction','adoption_fraction','dalys_per_event'] as const).every((f) => theory.impactModel![f]) && (
+        <section>
+          <div className="mb-2 flex items-center gap-2">
+            <h2 className="text-base font-semibold">How this number is built</h2>
+            <span className="rounded bg-[#2d8a4e]/20 px-2 py-0.5 text-xs font-medium text-[#5cc985]">ground-up model</span>
+            <span className="text-xs text-muted">
+              {theory.type === 'Harm' ? 'DALYs incurred per year' : 'DALYs averted per year'}
+            </span>
+          </div>
+          <div className="overflow-x-auto rounded-xl border border-border">
+            <table className="w-full min-w-[640px] text-sm">
+              <thead>
+                <tr className="border-b border-border bg-surface text-left text-xs uppercase tracking-wide text-muted">
+                  <th className="px-3 py-2 font-medium">Factor</th>
+                  <th className="px-3 py-2 font-medium tabular-nums">Low</th>
+                  <th className="px-3 py-2 font-medium tabular-nums">Central</th>
+                  <th className="px-3 py-2 font-medium tabular-nums">High</th>
+                  <th className="px-3 py-2 font-medium">Unit</th>
+                  <th className="px-3 py-2 font-medium">Source</th>
+                </tr>
+              </thead>
+              <tbody>
+                {(['addressable_population','baseline_burden_rate','ai_attributable_fraction','adoption_fraction','dalys_per_event','avertable_fraction'] as const)
+                  .filter((f) => theory.impactModel![f])
+                  .map((f) => {
+                    const row = theory.impactModel![f]!;
+                    return (
+                      <tr key={f} className="border-b border-border/60">
+                        <td className="px-3 py-2 font-mono text-xs">{f}</td>
+                        <td className="px-3 py-2 tabular-nums text-muted">{row.low?.toLocaleString()}</td>
+                        <td className="px-3 py-2 tabular-nums font-medium">{row.central?.toLocaleString()}</td>
+                        <td className="px-3 py-2 tabular-nums text-muted">{row.high?.toLocaleString()}</td>
+                        <td className="px-3 py-2 text-xs text-muted">{row.unit ?? '—'}</td>
+                        <td className="px-3 py-2 text-xs text-muted">{row.source ?? '—'}</td>
+                      </tr>
+                    );
+                  })}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
+
       {theory.investableInsight && (
         <Card className="border-[#2d8a4e]/40 bg-[#2d8a4e]/10 p-4">
           <div className="text-xs font-semibold uppercase tracking-wide text-[#5cc985]">Investable insight</div>
