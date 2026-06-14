@@ -1,10 +1,10 @@
 {
   "meta": {
-    "exportedAt": "2026-06-14T00:42:43.531Z",
+    "exportedAt": "2026-06-14T00:43:41.714Z",
     "tocCount": 81,
     "claimCount": 365,
     "sourceCount": 418,
-    "decisionCount": 38
+    "decisionCount": 39
   },
   "maps": [
     {
@@ -8874,7 +8874,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 62000,
+          "central": 200000,
+          "high": 700000,
+          "unit": "CA entertainment workers",
+          "source": "~700K+ CA entertainment workers (BLS); CVL Economics 62K disrupted by 2026; 41K LA film/TV jobs lost since 2022"
+        },
+        "baseline_burden_rate": {
+          "low": 0.05,
+          "central": 0.1,
+          "high": 0.25,
+          "unit": "displacement events/person/yr",
+          "source": "40-50% of Hollywood union members currently unemployed; 17K direct losses since 2022"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.5,
+          "unit": "dimensionless fraction",
+          "source": "Share of entertainment displacement attributable to GenAI vs streaming/strike economics"
+        },
+        "adoption_fraction": {
+          "low": 0.2,
+          "central": 0.4,
+          "high": 0.65,
+          "unit": "realization fraction",
+          "source": "Studio GenAI substitution pace"
+        },
+        "dalys_per_event": {
+          "low": 0.1,
+          "central": 0.15,
+          "high": 0.25,
+          "unit": "DALY-equiv per displaced-worker-yr",
+          "source": "WELLBY/unemployment wellbeing loss"
+        }
+      },
       "claims": [
         {
           "id": 334,
@@ -9086,63 +9122,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.07801673224096772,
-          "central": 0.11024255482438827,
-          "high": 0.15000877452894298,
+          "low": 0.07866906489058759,
+          "central": 0.1104662621626447,
+          "high": 0.15013455984482954,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.09183660917107861
+              "varianceShare": 0.0895269516168764
             },
             {
               "step": 2,
-              "varianceShare": 0.0923904218407019
+              "varianceShare": 0.09147332515328364
             },
             {
               "step": 3,
-              "varianceShare": 0.19721620357199288
+              "varianceShare": 0.19599722410016496
             },
             {
               "step": 4,
-              "varianceShare": 0.4235588132045951
+              "varianceShare": 0.42503668768343056
             },
             {
               "step": 5,
-              "varianceShare": 0.19499795221163152
+              "varianceShare": 0.1979658114462446
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": -8863253.626080785,
-          "central": -4758022.667002834,
-          "high": -2378325.442130136,
+          "low": -188.42253868796405,
+          "central": -73.98332609168475,
+          "high": -27.092619106450815,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.09183660917107861
+              "varianceShare": 0.0895269516168764
             },
             {
               "step": 2,
-              "varianceShare": 0.0923904218407019
+              "varianceShare": 0.09147332515328364
             },
             {
               "step": 3,
-              "varianceShare": 0.19721620357199288
+              "varianceShare": 0.19599722410016496
             },
             {
               "step": 4,
-              "varianceShare": 0.4235588132045951
+              "varianceShare": 0.42503668768343056
             },
             {
               "step": 5,
-              "varianceShare": 0.19499795221163152
+              "varianceShare": 0.1979658114462446
             }
           ]
         }
@@ -12230,7 +12266,43 @@
         "California"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 5000000,
+          "central": 10000000,
+          "high": 17000000,
+          "unit": "CA renter households",
+          "source": "~17M CA renter households; 55.8% cost-burdened (2024 ACS)"
+        },
+        "baseline_burden_rate": {
+          "low": 0.3,
+          "central": 0.5,
+          "high": 0.7,
+          "unit": "cost-burdened fraction",
+          "source": "55.8% of CA renters cost-burdened; payments up 74% vs wages up 25%"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.12,
+          "unit": "dimensionless fraction",
+          "source": "AI boom concentrates demand in expensive metros; AI-attributable affordability slice"
+        },
+        "adoption_fraction": {
+          "low": 0.3,
+          "central": 0.5,
+          "high": 0.7,
+          "unit": "realization fraction",
+          "source": "AI-jobs concentration already realized in SF/Bay Area"
+        },
+        "dalys_per_event": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.15,
+          "unit": "DALY-equiv per household-yr",
+          "source": "Housing-cost-burden/displacement-stress wellbeing-DALY proxy"
+        }
+      },
       "claims": [
         {
           "id": 318,
@@ -12401,55 +12473,55 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.11461426448292271,
-          "central": 0.15953003891050493,
-          "high": 0.213463803735941,
+          "low": 0.11477225440001375,
+          "central": 0.15957893386376143,
+          "high": 0.21419362626216656,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.11271338086864863
+              "varianceShare": 0.11269631519274603
             },
             {
               "step": 2,
-              "varianceShare": 0.11529641229059484
+              "varianceShare": 0.11496857347823865
             },
             {
               "step": 3,
-              "varianceShare": 0.2411544463024609
+              "varianceShare": 0.24308281919959576
             },
             {
               "step": 4,
-              "varianceShare": 0.5308357605382955
+              "varianceShare": 0.5292522921294196
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": -12860523.688037867,
-          "central": -6821186.246808114,
-          "high": -3422941.4164213943,
+          "low": -3820.288285844444,
+          "central": -1651.189349839912,
+          "high": -664.7658582790817,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.11271338086864863
+              "varianceShare": 0.11269631519274603
             },
             {
               "step": 2,
-              "varianceShare": 0.11529641229059484
+              "varianceShare": 0.11496857347823865
             },
             {
               "step": 3,
-              "varianceShare": 0.2411544463024609
+              "varianceShare": 0.24308281919959576
             },
             {
               "step": 4,
-              "varianceShare": 0.5308357605382955
+              "varianceShare": 0.5292522921294196
             }
           ]
         }
@@ -25393,6 +25465,21 @@
       "madeBy": "claude-opus-4-8",
       "tocId": null,
       "createdAt": "2026-06-14 00:41:02"
+    },
+    {
+      "id": 39,
+      "map": null,
+      "type": "investment-quantification",
+      "decision": "Ground-up DALY model populated for 10 Cross-Domain ToCs (18,29,37,38,39,40,41,42,43,44) and 5 Scientific Research ToCs (50,51,52,53,54). Org-effectiveness ToCs (37,38,39,41,44) use a per-organization DALY-equivalent (each org amplifies/diminishes value to many beneficiaries); knowledge-access (42), corruption (43, World Bank $1-2.6T), surveillance (18), congestion (29) use per-person wellbeing proxies. Research-fraud pair (51 mitigation / 52 harm) mirror the science-map provenance/fraud framing at ~5M papers/yr x ~5% compromised x downstream clinical/policy DALY weight.",
+      "rationale": "Cross-Domain + Scientific Research batches. dalys_per_event proxies are wellbeing/downstream-benefit equivalents (organizational capacity, information access, research productivity) flagged for David review. Computed centrals span 5k-500k, consistent with Large/Transformational labels.",
+      "runnerUp": "Categorical impact_scale fallback",
+      "confidence": "medium",
+      "reversalCondition": "David reviews the per-organization and research-productivity DALY-equivalent proxies, especially the compromised-paper downstream-harm weight.",
+      "reviewStatus": "pending",
+      "aggregateImpact": "high",
+      "madeBy": "claude-opus-4-8",
+      "tocId": null,
+      "createdAt": "2026-06-14 00:42:54"
     }
   ],
   "parameters": [
@@ -25631,9 +25718,9 @@
     {
       "map": "ai-for-good-global",
       "metric": "net-expected-impact",
-      "low": 17901823.387602374,
-      "central": 40201826.95757866,
-      "high": 73688483.01706317,
+      "low": 31146729.108043995,
+      "central": 53004284.91686848,
+      "high": 85702441.55053154,
       "unit": "people-equiv",
       "method": "draw-sum-10000",
       "sensitivity": null
@@ -25641,9 +25728,9 @@
     {
       "map": "ai-for-good-global",
       "metric": "net-expected-impact-comonotonic",
-      "low": -16735462.283533158,
-      "central": 33791905.54650947,
-      "high": 115853162.11024106,
+      "low": 4984306.31976096,
+      "central": 45369389.28764448,
+      "high": 121653737.1103152,
       "unit": "people-equiv",
       "method": "draw-sum-comonotonic-10000",
       "sensitivity": null
@@ -25854,9 +25941,9 @@
       "map": "ai-for-good-global",
       "metric": "net-expected-impact",
       "date": "2026-06-14",
-      "low": 17901823.387602374,
-      "central": 40201826.95757866,
-      "high": 73688483.01706317,
+      "low": 31146729.108043995,
+      "central": 53004284.91686848,
+      "high": 85702441.55053154,
       "unit": "people-equiv"
     },
     {
