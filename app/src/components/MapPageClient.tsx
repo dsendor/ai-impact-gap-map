@@ -24,6 +24,7 @@ interface MapPageClientProps {
     investmentReady: number;
     totalGaps: number;
     net: { low: number; central: number; high: number };
+    netComonotonic?: { low: number; central: number; high: number };
   };
   baselineCount: number;
 }
@@ -173,7 +174,16 @@ export function MapPageClient({
           <StatCard
             label="Net expected impact"
             value={<span className="text-xl">{formatPeople(summary.net.central)}</span>}
-            sub={`range ${formatPeople(summary.net.low)} – ${formatPeople(summary.net.high)} · people-equiv/yr`}
+            sub={
+              <>
+                <span>range {formatPeople(summary.net.low)} – {formatPeople(summary.net.high)} · people-equiv/yr</span>
+                {summary.netComonotonic && (
+                  <span className="block mt-1 text-xs text-muted opacity-70">
+                    Comonotonic upper bound: {formatPeople(summary.netComonotonic.high)} (assumes all ToCs succeed together)
+                  </span>
+                )}
+              </>
+            }
           />
         )}
       </section>

@@ -12,6 +12,15 @@ import {
 } from './aggregation';
 import type { MapId, Theory } from './types';
 
+function quantile(sorted: number[], q: number): number {
+  if (sorted.length === 0) return 0;
+  const idx = (sorted.length - 1) * q;
+  const lo = Math.floor(idx);
+  const hi = Math.ceil(idx);
+  if (lo === hi) return sorted[lo];
+  return sorted[lo] + (sorted[hi] - sorted[lo]) * (idx - lo);
+}
+
 export const defaultParams: WorkbenchParams = paramsFromRows(data.parameters);
 
 export interface ComputedTheory {
@@ -38,6 +47,52 @@ export function rankByExpectedImpact(items: ComputedTheory[]): ComputedTheory[] 
   return [...items].sort((a, b) => Math.abs(b.result.eiCentral) - Math.abs(a.result.eiCentral));
 }
 
+// mapNet sums draw arrays elementwise across all non-excluded ToCs for a map,
+// then takes quantiles of the sum. This is statistically correct under the
+// independence assumption (each ToC is seeded differently). The comonotonic
+// variant sums sorted draws — a worst-case upper bound assuming all ToCs succeed
+// or fail together (maximum correlation).
+export function mapNet(
+  map: MapId,
+  params: WorkbenchParams = defaultParams
+): {
+  indep: { low: number; central: number; high: number };
+  comonotonic: { low: number; central: number; high: number };
+} {
+  const items = computeForMap(map, params).filter(
+    (c) => !['EXCLUDED-RISK', 'BLOCKED'].includes(c.theory.status)
+  );
+  const draws = Math.max(200, params.monteCarloDraws);
+  const netIndep: number[] = new Array(draws).fill(0);
+  const netComon: number[] = new Array(draws).fill(0);
+
+  for (const { theory } of items) {
+    const res = aggregateChain(theory, params, { returnSamples: true });
+    const samples = res.eiSamples!;
+    const sorted = [...samples].sort((a, b) => a - b);
+    for (let i = 0; i < draws; i++) {
+      netIndep[i] += samples[i];
+      netComon[i] += sorted[i];
+    }
+  }
+
+  netIndep.sort((a, b) => a - b);
+  netComon.sort((a, b) => a - b);
+
+  return {
+    indep: {
+      low: quantile(netIndep, 0.1),
+      central: quantile(netIndep, 0.5),
+      high: quantile(netIndep, 0.9),
+    },
+    comonotonic: {
+      low: quantile(netComon, 0.1),
+      central: quantile(netComon, 0.5),
+      high: quantile(netComon, 0.9),
+    },
+  };
+}
+
 export function mapSummary(map: MapId, params: WorkbenchParams = defaultParams) {
   const items = computeForMap(map, params).filter(
     (c) => !['EXCLUDED-RISK', 'BLOCKED'].includes(c.theory.status)
@@ -45,15 +100,9 @@ export function mapSummary(map: MapId, params: WorkbenchParams = defaultParams) 
   const benefits = items.filter((c) => c.theory.type === 'Benefit');
   const investmentReady = items.filter((c) => c.theory.status === 'investment-ready').length;
   const gaps = items.reduce((n, c) => n + (c.theory.numberOfGaps ?? 0), 0);
-  // Net expected-impact index range (sum of signed eiLow/eiCentral/eiHigh).
-  const net = items.reduce(
-    (acc, c) => ({
-      low: acc.low + c.result.eiLow,
-      central: acc.central + c.result.eiCentral,
-      high: acc.high + c.result.eiHigh,
-    }),
-    { low: 0, central: 0, high: 0 }
-  );
+  // Net expected-impact index: computed via draw-array elementwise sum (correct
+  // under independence) rather than summing per-ToC quantiles (invalid in general).
+  const { indep: net, comonotonic: netComonotonic } = mapNet(map, params);
   return {
     tocCount: items.length,
     benefitCount: benefits.length,
@@ -62,6 +111,7 @@ export function mapSummary(map: MapId, params: WorkbenchParams = defaultParams) 
     investmentReady,
     totalGaps: gaps,
     net,
+    netComonotonic,
   };
 }
 

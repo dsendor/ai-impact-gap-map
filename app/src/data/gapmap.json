@@ -1,6 +1,6 @@
 {
   "meta": {
-    "exportedAt": "2026-06-14T00:14:03.367Z",
+    "exportedAt": "2026-06-14T00:21:35.958Z",
     "tocCount": 81,
     "claimCount": 365,
     "sourceCount": 418,
@@ -23144,31 +23144,61 @@
     {
       "map": "ai-for-science",
       "metric": "net-expected-impact",
-      "low": 5198097.067321207,
-      "central": 42296796.722990334,
-      "high": 113830525.7866679,
+      "low": 27809551.969776556,
+      "central": 49471135.68690841,
+      "high": 82049146.56722838,
       "unit": "people-equiv",
-      "method": "sum",
+      "method": "draw-sum-10000",
+      "sensitivity": null
+    },
+    {
+      "map": "ai-for-science",
+      "metric": "net-expected-impact-comonotonic",
+      "low": 5198097.067321205,
+      "central": 42296796.722990334,
+      "high": 113830525.78666788,
+      "unit": "people-equiv",
+      "method": "draw-sum-comonotonic-10000",
       "sensitivity": null
     },
     {
       "map": "ai-for-good-global",
       "metric": "net-expected-impact",
-      "low": -218554144.32347348,
-      "central": 192704008.93575025,
-      "high": 721093524.971881,
+      "low": 123635164.45134953,
+      "central": 227231863.51627547,
+      "high": 331668647.05438423,
       "unit": "people-equiv",
-      "method": "sum",
+      "method": "draw-sum-10000",
+      "sensitivity": null
+    },
+    {
+      "map": "ai-for-good-global",
+      "metric": "net-expected-impact-comonotonic",
+      "low": -218554144.32347354,
+      "central": 192704008.9357503,
+      "high": 721093524.9718807,
+      "unit": "people-equiv",
+      "method": "draw-sum-comonotonic-10000",
       "sensitivity": null
     },
     {
       "map": "south-africa",
       "metric": "net-expected-impact",
+      "low": 2366654.779719044,
+      "central": 4252408.071878266,
+      "high": 6993074.047449236,
+      "unit": "people-equiv",
+      "method": "draw-sum-10000",
+      "sensitivity": null
+    },
+    {
+      "map": "south-africa",
+      "metric": "net-expected-impact-comonotonic",
       "low": 778863.8910672885,
-      "central": 3843072.3510454507,
+      "central": 3843072.35104545,
       "high": 9084583.645756433,
       "unit": "people-equiv",
-      "method": "sum",
+      "method": "draw-sum-comonotonic-10000",
       "sensitivity": null
     }
   ],
@@ -23330,9 +23360,9 @@
       "map": "ai-for-science",
       "metric": "net-expected-impact",
       "date": "2026-06-14",
-      "low": 5198097.067321207,
-      "central": 42296796.722990334,
-      "high": 113830525.7866679,
+      "low": 27809551.969776556,
+      "central": 49471135.68690841,
+      "high": 82049146.56722838,
       "unit": "people-equiv"
     },
     {
@@ -23357,9 +23387,9 @@
       "map": "ai-for-good-global",
       "metric": "net-expected-impact",
       "date": "2026-06-14",
-      "low": -218554144.32347348,
-      "central": 192704008.93575025,
-      "high": 721093524.971881,
+      "low": 123635164.45134953,
+      "central": 227231863.51627547,
+      "high": 331668647.05438423,
       "unit": "people-equiv"
     },
     {
@@ -23384,9 +23414,9 @@
       "map": "south-africa",
       "metric": "net-expected-impact",
       "date": "2026-06-14",
-      "low": 778863.8910672885,
-      "central": 3843072.3510454507,
-      "high": 9084583.645756433,
+      "low": 2366654.779719044,
+      "central": 4252408.071878266,
+      "high": 6993074.047449236,
       "unit": "people-equiv"
     }
   ]

@@ -80,6 +80,11 @@ db.exec(`DELETE FROM timeseries WHERE snapshot_date = '${snapshotDate}'`);
 const insAgg = db.prepare(`INSERT INTO aggregates (map_instance, toc_id, metric, value_low, value_central, value_high, unit, method, params_hash, sensitivity) VALUES (?,?,?,?,?,?,?,?,?,?)`);
 const insTs = db.prepare(`INSERT INTO timeseries (map_instance, metric, snapshot_date, value_low, value_central, value_high, unit) VALUES (?,?,?,?,?,?,?)`);
 
+// netByMap accumulates draw arrays (not quantile sums) so map-level P10/P50/P90
+// are taken from the elementwise-summed distribution rather than summing quantiles
+// (which is only valid for independent normals, not in general).
+//   netIndep: raw ei draws summed — correct under independence (different PRNG seeds per ToC)
+//   netComon: sorted ei draws summed — comonotonic upper bound (worst-case correlation)
 const netByMap = {};
 for (const t of tocs) {
   const steps = claimsByToc[t.id] ?? [];
@@ -104,23 +109,33 @@ for (const t of tocs) {
     ei[i] = sign * p * tri(impact, rand());
   }
   chain.sort((a, b) => a - b);
-  ei.sort((a, b) => a - b);
+  // eiSorted: for comonotonic accumulator (perfectly correlated worst-case)
+  const eiSorted = [...ei].sort((a, b) => a - b);
+  // ei itself is NOT sorted here — keep raw draw order for the independence accumulator
   const variances = stepArrs.map((arr) => {
     const m = arr.reduce((a, b) => a + b, 0) / arr.length;
     return arr.reduce((a, b) => a + (b - m) ** 2, 0) / arr.length;
   });
   const totalVar = variances.reduce((a, b) => a + b, 0) || 1;
   const sensitivity = JSON.stringify(steps.map((s, i) => ({ step: s.step, varianceShare: variances[i] / totalVar })));
+  // Per-ToC aggregates use the sorted eiSorted for P10/P50/P90
   insAgg.run(t.map_instance, t.id, 'chain-success-probability', quantile(chain, 0.1), quantile(chain, 0.5), quantile(chain, 0.9), 'probability', `monte-carlo-${draws}`, 'default', sensitivity);
-  insAgg.run(t.map_instance, t.id, 'expected-impact-index', quantile(ei, 0.1), quantile(ei, 0.5), quantile(ei, 0.9), 'people-equiv', `monte-carlo-${draws}`, 'default', sensitivity);
+  insAgg.run(t.map_instance, t.id, 'expected-impact-index', quantile(eiSorted, 0.1), quantile(eiSorted, 0.5), quantile(eiSorted, 0.9), 'people-equiv', `monte-carlo-${draws}`, 'default', sensitivity);
   // Cross-listing (David review 2026-06-12): science ToCs also count toward the
   // AI Impact Gap Map (global) net figures, mirroring app/src/lib/compute.ts.
   const targets = t.map_instance === 'ai-for-science'
     ? [t.map_instance, 'ai-for-good-global']
     : [t.map_instance];
   for (const m of targets) {
-    const net = (netByMap[m] ??= { low: 0, central: 0, high: 0, n: 0, ready: 0, evSum: 0 });
-    net.low += quantile(ei, 0.1); net.central += quantile(ei, 0.5); net.high += quantile(ei, 0.9);
+    const net = (netByMap[m] ??= {
+      netIndep: new Array(draws).fill(0),  // elementwise sum of raw ei draws
+      netComon: new Array(draws).fill(0),  // elementwise sum of sorted ei draws
+      n: 0, ready: 0, evSum: 0,
+    });
+    for (let i = 0; i < draws; i++) {
+      net.netIndep[i] += ei[i];
+      net.netComon[i] += eiSorted[i];
+    }
     net.n += 1;
     if (t.status === 'investment-ready') net.ready += 1;
     const evScore = { Strong: 3, Moderate: 2, Speculative: 1, None: 0 }[t.weakest_evidence_level] ?? 0;
@@ -129,14 +144,29 @@ for (const t of tocs) {
 }
 
 for (const [map, net] of Object.entries(netByMap)) {
-  insAgg.run(map, null, 'net-expected-impact', net.low, net.central, net.high, 'people-equiv', 'sum', 'default', null);
+  // Sort the accumulated draw arrays before taking quantiles
+  net.netIndep.sort((a, b) => a - b);
+  net.netComon.sort((a, b) => a - b);
+  const indepLow = quantile(net.netIndep, 0.1);
+  const indepCentral = quantile(net.netIndep, 0.5);
+  const indepHigh = quantile(net.netIndep, 0.9);
+  const comonLow = quantile(net.netComon, 0.1);
+  const comonCentral = quantile(net.netComon, 0.5);
+  const comonHigh = quantile(net.netComon, 0.9);
+  // Independent-draws net (correct under independence assumption)
+  insAgg.run(map, null, 'net-expected-impact', indepLow, indepCentral, indepHigh, 'people-equiv', `draw-sum-${draws}`, 'default', null);
+  // Comonotonic upper bound (assumes all ToCs move together — widest possible band)
+  insAgg.run(map, null, 'net-expected-impact-comonotonic', comonLow, comonCentral, comonHigh, 'people-equiv', `draw-sum-comonotonic-${draws}`, 'default', null);
   // Trajectory seed: one time point at launch (the living map fills monthly).
   insTs.run(map, 'pct-investment-ready', snapshotDate, net.ready / net.n, net.ready / net.n, net.ready / net.n, 'fraction');
   insTs.run(map, 'mean-weakest-evidence', snapshotDate, net.evSum / net.n, net.evSum / net.n, net.evSum / net.n, 'score-0-3');
-  insTs.run(map, 'net-expected-impact', snapshotDate, net.low, net.central, net.high, 'people-equiv');
+  insTs.run(map, 'net-expected-impact', snapshotDate, indepLow, indepCentral, indepHigh, 'people-equiv');
 }
 db.exec('COMMIT');
 console.log(`Aggregates written for ${tocs.length} ToCs across ${Object.keys(netByMap).length} map(s); timeseries seeded @ ${snapshotDate}.`);
 for (const [map, net] of Object.entries(netByMap)) {
-  console.log(`  ${map}: net EI ${(net.central / 1e6).toFixed(1)}M people-equiv [${(net.low / 1e6).toFixed(1)}–${(net.high / 1e6).toFixed(1)}], ${net.ready}/${net.n} investment-ready`);
+  const indepCentral = quantile(net.netIndep, 0.5);
+  const indepLow = quantile(net.netIndep, 0.1);
+  const indepHigh = quantile(net.netIndep, 0.9);
+  console.log(`  ${map}: net EI ${(indepCentral / 1e6).toFixed(1)}M people-equiv [${(indepLow / 1e6).toFixed(1)}–${(indepHigh / 1e6).toFixed(1)}], ${net.ready}/${net.n} investment-ready`);
 }

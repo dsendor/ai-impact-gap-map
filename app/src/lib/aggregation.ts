@@ -156,6 +156,8 @@ export interface ChainResult {
   weakestStep: number | null;
   // per-step mean contribution to chain-probability variance (tornado input)
   sensitivity: { step: number; name: string; varianceShare: number }[];
+  // raw draw array — only populated when aggregateChain is called with returnSamples:true
+  eiSamples?: number[];
 }
 
 function stepEvidence(c: Claim): EvidenceLevel {
@@ -168,7 +170,7 @@ function stepEvidence(c: Claim): EvidenceLevel {
 export function aggregateChain(
   theory: Theory,
   params: WorkbenchParams,
-  opts: { hasUncontrolledConfounder?: boolean } = {}
+  opts: { hasUncontrolledConfounder?: boolean; returnSamples?: boolean } = {}
 ): ChainResult {
   const steps = theory.claims
     .filter((c) => (c.step ?? 0) > 0)
@@ -222,6 +224,8 @@ export function aggregateChain(
   const rand = mulberry32(0x9e3779b1 ^ theory.id);
 
   const chainSamples: number[] = new Array(draws);
+  // rawEiSamples preserves draw order for elementwise summation in mapNet()
+  const rawEiSamples: number[] = new Array(draws);
   const eiSamples: number[] = new Array(draws);
   // accumulate per-step samples for variance attribution
   const stepSamples: number[][] = effective.map(() => new Array(draws));
@@ -246,7 +250,8 @@ export function aggregateChain(
     if (hasConfounder) p *= sampleTriangular(params.chainNegatingConfounderFactor, rand());
     chainSamples[i] = p;
     const impactDraw = sampleTriangular(impact, rand());
-    eiSamples[i] = sign * domainW * p * impactDraw;
+    rawEiSamples[i] = sign * domainW * p * impactDraw;
+    eiSamples[i] = rawEiSamples[i];
   }
 
   chainSamples.sort((a, b) => a - b);
@@ -287,6 +292,7 @@ export function aggregateChain(
     weakestLinkP,
     weakestStep,
     sensitivity,
+    ...(opts.returnSamples ? { eiSamples: rawEiSamples } : {}),
   };
 }
 
