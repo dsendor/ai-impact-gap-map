@@ -1,6 +1,6 @@
 {
   "meta": {
-    "exportedAt": "2026-06-14T00:31:14.645Z",
+    "exportedAt": "2026-06-14T00:34:06.920Z",
     "tocCount": 81,
     "claimCount": 365,
     "sourceCount": 418,
@@ -8346,7 +8346,43 @@
         "California"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 39000000,
+          "central": 39000000,
+          "high": 39000000,
+          "unit": "Californians",
+          "source": "CA Dept of Finance ~39M residents; CA life science output $396B (2024)"
+        },
+        "baseline_burden_rate": {
+          "low": 0.005,
+          "central": 0.01,
+          "high": 0.02,
+          "unit": "fraction/yr benefiting from a new therapy",
+          "source": "Approx: 3-5 additional novel therapies/yr from 50% timeline acceleration; small fraction of population gains health benefit"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.1,
+          "unit": "dimensionless fraction",
+          "source": "No evidence AI cluster acceleration raises FDA approval rates (chain weak Steps 3-4); conservative attributable share"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.2,
+          "high": 0.35,
+          "unit": "deployment reach fraction",
+          "source": "Therapy diffusion among CA patients who would benefit"
+        },
+        "dalys_per_event": {
+          "low": 0.1,
+          "central": 0.3,
+          "high": 0.8,
+          "unit": "DALYs per beneficiary/yr",
+          "source": "Approximate per-beneficiary health gain from incremental targeted therapy access"
+        }
+      },
       "claims": [
         {
           "id": 287,
@@ -8558,63 +8594,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.03804456249493892,
-          "central": 0.05820848787275014,
-          "high": 0.08469310373568978,
+          "low": 0.037957435398110896,
+          "central": 0.05822100386895931,
+          "high": 0.08521098733789835,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.06999670675882336
+              "varianceShare": 0.06813809058780484
             },
             {
               "step": 2,
-              "varianceShare": 0.14691698056582758
+              "varianceShare": 0.14757485688727984
             },
             {
               "step": 3,
-              "varianceShare": 0.31618133931683334
+              "varianceShare": 0.31927452250628574
             },
             {
               "step": 4,
-              "varianceShare": 0.31734653041532424
+              "varianceShare": 0.31726625650587065
             },
             {
               "step": 5,
-              "varianceShare": 0.14955844294319154
+              "varianceShare": 0.14774627351275896
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 1212974.244800535,
-          "central": 2514977.3859063527,
-          "high": 4814455.987684317,
+          "low": 44.230577504646355,
+          "central": 109.11802019948661,
+          "high": 256.2749228348037,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.06999670675882336
+              "varianceShare": 0.06813809058780484
             },
             {
               "step": 2,
-              "varianceShare": 0.14691698056582758
+              "varianceShare": 0.14757485688727984
             },
             {
               "step": 3,
-              "varianceShare": 0.31618133931683334
+              "varianceShare": 0.31927452250628574
             },
             {
               "step": 4,
-              "varianceShare": 0.31734653041532424
+              "varianceShare": 0.31726625650587065
             },
             {
               "step": 5,
-              "varianceShare": 0.14955844294319154
+              "varianceShare": 0.14774627351275896
             }
           ]
         }
@@ -8655,7 +8691,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 60000000,
+          "central": 80000000,
+          "high": 100000000,
+          "unit": "US patients with access-limiting cost barriers",
+          "source": "US healthcare admin ~$1T/yr (34% of spend); access barriers affect tens of millions"
+        },
+        "baseline_burden_rate": {
+          "low": 0.05,
+          "central": 0.1,
+          "high": 0.2,
+          "unit": "DALY-bearing fraction/yr",
+          "source": "Fraction facing care-access-driven health burden annually"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.01,
+          "central": 0.03,
+          "high": 0.07,
+          "unit": "dimensionless fraction",
+          "source": "No evidence savings pass through to patients vs absorbed as profit (chain breaks Step 3) — conservative"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.45,
+          "unit": "deployment reach fraction",
+          "source": "Nuance DAX/Abridge admin-automation penetration"
+        },
+        "dalys_per_event": {
+          "low": 0.1,
+          "central": 0.3,
+          "high": 0.8,
+          "unit": "DALYs averted/yr per person",
+          "source": "Per-person health gain from improved access (QoL-weighted)"
+        }
+      },
       "claims": [
         {
           "id": 103,
@@ -8758,55 +8830,55 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.11404049090455036,
-          "central": 0.15907724566987022,
-          "high": 0.2131203376002847,
+          "low": 0.11425937678659376,
+          "central": 0.15912554612043162,
+          "high": 0.21234587000822303,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.11222521415933738
+              "varianceShare": 0.11247795751842027
             },
             {
               "step": 2,
-              "varianceShare": 0.24734704819883452
+              "varianceShare": 0.24800137647283182
             },
             {
               "step": 3,
-              "varianceShare": 0.5275848475821349
+              "varianceShare": 0.5267390374389663
             },
             {
               "step": 4,
-              "varianceShare": 0.11284289005969325
+              "varianceShare": 0.11278162856978174
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 3422290.1588124125,
-          "central": 6916436.242398379,
-          "high": 12857190.982857354,
+          "low": 1802.5585813506316,
+          "central": 4724.454224575784,
+          "high": 11465.153851305073,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.11222521415933738
+              "varianceShare": 0.11247795751842027
             },
             {
               "step": 2,
-              "varianceShare": 0.24734704819883452
+              "varianceShare": 0.24800137647283182
             },
             {
               "step": 3,
-              "varianceShare": 0.5275848475821349
+              "varianceShare": 0.5267390374389663
             },
             {
               "step": 4,
-              "varianceShare": 0.11284289005969325
+              "varianceShare": 0.11278162856978174
             }
           ]
         }
@@ -8847,7 +8919,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 2000000000,
+          "central": 3000000000,
+          "high": 3600000000,
+          "unit": "people at risk",
+          "source": "~3.6B lack essential services; underrepresented populations exposed to AI diagnostic bias"
+        },
+        "baseline_burden_rate": {
+          "low": 0.02,
+          "central": 0.04,
+          "high": 0.08,
+          "unit": "DALY-bearing events/person/yr",
+          "source": "Treatable diagnosis-dependent event rate"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.005,
+          "central": 0.02,
+          "high": 0.05,
+          "unit": "dimensionless fraction",
+          "source": "Obermeyer 2019 documents bias; no systematic measurement of differential clinical outcomes at scale — conservative"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.45,
+          "unit": "deployment reach fraction",
+          "source": "AI diagnostic penetration among exposed populations"
+        },
+        "dalys_per_event": {
+          "low": 1,
+          "central": 3,
+          "high": 8,
+          "unit": "DALYs incurred per event",
+          "source": "Blended diagnosis-dependent event DALYs"
+        }
+      },
       "claims": [
         {
           "id": 230,
@@ -8926,47 +9034,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.13686524917312248,
-          "central": 0.1885532167824231,
-          "high": 0.24997373754257377,
+          "low": 0.13590649279514427,
+          "central": 0.18905345428445267,
+          "high": 0.2508903815922567,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.13109184638640778
+              "varianceShare": 0.12689660563475832
             },
             {
               "step": 2,
-              "varianceShare": 0.279223083563329
+              "varianceShare": 0.27222632223226767
             },
             {
               "step": 3,
-              "varianceShare": 0.5896850700502633
+              "varianceShare": 0.600877072132974
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": -14866417.373105424,
-          "central": -8185876.317661199,
-          "high": -4048824.429249102,
+          "low": -1327137.2335354236,
+          "central": -540828.5622998385,
+          "high": -198966.1347526181,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.13109184638640778
+              "varianceShare": 0.12689660563475832
             },
             {
               "step": 2,
-              "varianceShare": 0.279223083563329
+              "varianceShare": 0.27222632223226767
             },
             {
               "step": 3,
-              "varianceShare": 0.5896850700502633
+              "varianceShare": 0.600877072132974
             }
           ]
         }
@@ -9014,6 +9122,41 @@
           "high": 0.4,
           "unit": "share of harm averted",
           "source": "Healthcare AI bias audits: 223+ FDA-approved AI devices; emerging FDA/EU AI Act frameworks not consistently enforced; almost no closed-loop bias-reduction evidence (ToC chain_narrative)."
+        },
+        "addressable_population": {
+          "low": 2000000000,
+          "central": 3000000000,
+          "high": 3600000000,
+          "unit": "people at risk of biased AI diagnosis",
+          "source": "~3.6B lack essential services; underrepresented populations subject to AI diagnostic bias"
+        },
+        "baseline_burden_rate": {
+          "low": 0.02,
+          "central": 0.04,
+          "high": 0.08,
+          "unit": "DALY-bearing events/person/yr",
+          "source": "Same treatable-event base as global health (mirrors ToC72 harm)"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.01,
+          "central": 0.03,
+          "high": 0.07,
+          "unit": "dimensionless fraction",
+          "source": "Demographic performance gaps (Obermeyer 2019) affect a share of outcomes; audits address the bias-attributable slice"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.45,
+          "unit": "deployment reach fraction",
+          "source": "223+ FDA AI devices; emerging FDA/EU AI Act mandates, inconsistent enforcement"
+        },
+        "dalys_per_event": {
+          "low": 1,
+          "central": 3,
+          "high": 8,
+          "unit": "DALYs per event",
+          "source": "Blended diagnosis-dependent event DALYs (mirrors global-health benefit scale)"
         }
       },
       "claims": [
@@ -9094,47 +9237,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.06576381911201011,
-          "central": 0.09829718549478007,
-          "high": 0.14290327954514775,
+          "low": 0.06578405244366814,
+          "central": 0.09863075481241598,
+          "high": 0.14266422635181691,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.19091732603800673
+              "varianceShare": 0.19013861057067083
             },
             {
               "step": 2,
-              "varianceShare": 0.40867617126346406
+              "varianceShare": 0.406085834941902
             },
             {
               "step": 3,
-              "varianceShare": 0.40040650269852934
+              "varianceShare": 0.40377555448742725
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 1019977.208545569,
-          "central": 2125974.5730442256,
-          "high": 4113175.198453252,
+          "low": 40316.59313276362,
+          "central": 110087.39662226703,
+          "high": 283635.52217944036,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.19091732603800673
+              "varianceShare": 0.19013861057067083
             },
             {
               "step": 2,
-              "varianceShare": 0.40867617126346406
+              "varianceShare": 0.406085834941902
             },
             {
               "step": 3,
-              "varianceShare": 0.40040650269852934
+              "varianceShare": 0.40377555448742725
             }
           ]
         }
@@ -9175,7 +9318,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 250000,
+          "central": 3000000,
+          "high": 5200000,
+          "unit": "preventable deaths/yr addressable",
+          "source": "~250K preventable US deaths/yr from errors; WHO 5.2M deaths/yr poor-quality care LMICs"
+        },
+        "baseline_burden_rate": {
+          "low": 1,
+          "central": 1,
+          "high": 1,
+          "unit": "population already deaths/yr",
+          "source": "Addressable population framed as preventable deaths; burden rate=1"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.12,
+          "unit": "dimensionless fraction",
+          "source": "Alert override 49-96%, Epic sepsis no mortality benefit (JAMA 2022); fraction of errors avertable"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.45,
+          "unit": "deployment reach fraction",
+          "source": "EHR-integrated CDS penetration"
+        },
+        "dalys_per_event": {
+          "low": 15,
+          "central": 25,
+          "high": 35,
+          "unit": "DALYs per averted death",
+          "source": "Preventable-death YLL; mixed-age inpatient deaths ~25 YLL mean"
+        }
+      },
       "claims": [
         {
           "id": 96,
@@ -9336,63 +9515,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.03780250054671901,
-          "central": 0.057969929057394676,
-          "high": 0.08525505962345276,
+          "low": 0.037845500608658156,
+          "central": 0.0579296299459639,
+          "high": 0.0856113898248621,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.06822882248888483
+              "varianceShare": 0.06732208793432609
             },
             {
               "step": 2,
-              "varianceShare": 0.14657409738609087
+              "varianceShare": 0.1467400014603863
             },
             {
               "step": 3,
-              "varianceShare": 0.32013232801744373
+              "varianceShare": 0.3137816602629157
             },
             {
               "step": 4,
-              "varianceShare": 0.14721526747795946
+              "varianceShare": 0.14681816818746615
             },
             {
               "step": 5,
-              "varianceShare": 0.31784948462962115
+              "varianceShare": 0.32533808215490584
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 1180421.0321106894,
-          "central": 2481275.0395121416,
-          "high": 4836693.4990949305,
+          "low": 21800.10792788721,
+          "central": 59064.60150458626,
+          "high": 137744.08596976643,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.06822882248888483
+              "varianceShare": 0.06732208793432609
             },
             {
               "step": 2,
-              "varianceShare": 0.14657409738609087
+              "varianceShare": 0.1467400014603863
             },
             {
               "step": 3,
-              "varianceShare": 0.32013232801744373
+              "varianceShare": 0.3137816602629157
             },
             {
               "step": 4,
-              "varianceShare": 0.14721526747795946
+              "varianceShare": 0.14681816818746615
             },
             {
               "step": 5,
-              "varianceShare": 0.31784948462962115
+              "varianceShare": 0.32533808215490584
             }
           ]
         }
@@ -9433,7 +9612,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 2000000,
+          "central": 2500000,
+          "high": 3000000,
+          "unit": "cancer deaths addressable/yr",
+          "source": "GBD: ~10M cancer deaths/yr; AI screening addresses ~2-3M (breast, lung, colorectal, cervical)"
+        },
+        "baseline_burden_rate": {
+          "low": 1,
+          "central": 1,
+          "high": 1,
+          "unit": "events are already deaths/yr",
+          "source": "Addressable population expressed directly as deaths/yr; burden rate = 1"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.05,
+          "central": 0.12,
+          "high": 0.25,
+          "unit": "dimensionless fraction",
+          "source": "Stage-shift survival gain (Stage I breast 99% vs IV 29%); fraction of deaths avertable via earlier AI detection"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.45,
+          "unit": "deployment reach fraction",
+          "source": "223+ FDA devices deployed; workflow integration and cross-population generalization gaps"
+        },
+        "dalys_per_event": {
+          "low": 16,
+          "central": 20,
+          "high": 24,
+          "unit": "DALYs per averted cancer death",
+          "source": "GBD: ~24 DALYs/cancer death (208.3M DALYs / 8.7M deaths, 96% YLL); screen-detected cancers skew mid-age"
+        }
+      },
       "claims": [
         {
           "id": 83,
@@ -9611,63 +9826,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.07795726747003909,
-          "central": 0.11023682172667754,
-          "high": 0.1502564011276061,
+          "low": 0.07835623729051523,
+          "central": 0.10972463756140383,
+          "high": 0.1508441910438907,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.09197192550345032
+              "varianceShare": 0.09014811017505532
             },
             {
               "step": 2,
-              "varianceShare": 0.19817630252802976
+              "varianceShare": 0.19921235113594324
             },
             {
               "step": 3,
-              "varianceShare": 0.19911608633413774
+              "varianceShare": 0.19415943793746807
             },
             {
               "step": 4,
-              "varianceShare": 0.09125489695637747
+              "varianceShare": 0.09203283396225764
             },
             {
               "step": 5,
-              "varianceShare": 0.41948078867800476
+              "varianceShare": 0.4244472667892758
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 23414926.47161655,
-          "central": 47734495.1285743,
-          "high": 88404683.30255716,
+          "low": 95993.96478700107,
+          "central": 189096.12351320684,
+          "high": 350662.8647213264,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.09197192550345032
+              "varianceShare": 0.09014811017505532
             },
             {
               "step": 2,
-              "varianceShare": 0.19817630252802976
+              "varianceShare": 0.19921235113594324
             },
             {
               "step": 3,
-              "varianceShare": 0.19911608633413774
+              "varianceShare": 0.19415943793746807
             },
             {
               "step": 4,
-              "varianceShare": 0.09125489695637747
+              "varianceShare": 0.09203283396225764
             },
             {
               "step": 5,
-              "varianceShare": 0.41948078867800476
+              "varianceShare": 0.4244472667892758
             }
           ]
         }
@@ -9708,7 +9923,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 500000000,
+          "central": 1000000000,
+          "high": 2000000000,
+          "unit": "patients reachable by new/cheaper treatments",
+          "source": "$1.3T global pharma R&D; neglected-disease populations unlocked if costs halve"
+        },
+        "baseline_burden_rate": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.1,
+          "unit": "DALY-bearing fraction/yr",
+          "source": "Fraction of reachable population with a condition addressable by a new therapy/yr"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.01,
+          "central": 0.03,
+          "high": 0.08,
+          "unit": "dimensionless fraction",
+          "source": "Insilico Phase II <30mo vs 4.5yr, but no trial-success-rate gain data, pharma incentives uncertain (chain weak from Step 2)"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.2,
+          "high": 0.4,
+          "unit": "deployment reach fraction",
+          "source": "Therapy diffusion to reachable patients incl. neglected diseases"
+        },
+        "dalys_per_event": {
+          "low": 0.5,
+          "central": 2,
+          "high": 6,
+          "unit": "DALYs averted per treated patient",
+          "source": "Blended therapy benefit (chronic morbidity DW reduction to oncology YLL)"
+        }
+      },
       "claims": [
         {
           "id": 88,
@@ -9869,63 +10120,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.03783194870529749,
-          "central": 0.05801769110288492,
-          "high": 0.08488653563203584,
+          "low": 0.03814710060794624,
+          "central": 0.05846808437967978,
+          "high": 0.08554334417505849,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.0691373493650545
+              "varianceShare": 0.06781525588730132
             },
             {
               "step": 2,
-              "varianceShare": 0.3205949469167724
+              "varianceShare": 0.31567051685147385
             },
             {
               "step": 3,
-              "varianceShare": 0.14974412470621856
+              "varianceShare": 0.15023486259402513
             },
             {
               "step": 4,
-              "varianceShare": 0.3138349223067105
+              "varianceShare": 0.31759162358189824
             },
             {
               "step": 5,
-              "varianceShare": 0.14668865670524395
+              "varianceShare": 0.14868774108530153
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 11920997.95382294,
-          "central": 25294008.247640766,
-          "high": 48395693.94672084,
+          "low": 24603.578628852643,
+          "central": 77117.22917209018,
+          "high": 217378.88782557676,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.0691373493650545
+              "varianceShare": 0.06781525588730132
             },
             {
               "step": 2,
-              "varianceShare": 0.3205949469167724
+              "varianceShare": 0.31567051685147385
             },
             {
               "step": 3,
-              "varianceShare": 0.14974412470621856
+              "varianceShare": 0.15023486259402513
             },
             {
               "step": 4,
-              "varianceShare": 0.3138349223067105
+              "varianceShare": 0.31759162358189824
             },
             {
               "step": 5,
-              "varianceShare": 0.14668865670524395
+              "varianceShare": 0.14868774108530153
             }
           ]
         }
@@ -9966,7 +10217,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 19300000,
+          "central": 19300000,
+          "high": 25000000,
+          "unit": "new cancer cases/yr globally",
+          "source": "GLOBOCAN/GBD: ~19.3M new cancer cases/yr; precision oncology ~30% with actionable mutations"
+        },
+        "baseline_burden_rate": {
+          "low": 0.2,
+          "central": 0.3,
+          "high": 0.4,
+          "unit": "fraction with actionable mutations",
+          "source": "~30% of patients have actionable mutations (precision oncology)"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.1,
+          "unit": "dimensionless fraction",
+          "source": "Most AI genomic associations small effect/limited clinical utility; non-oncology aspirational (chain breaks middle)"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.2,
+          "high": 0.4,
+          "unit": "deployment reach fraction",
+          "source": "Genomic-testing access among cancer patients globally"
+        },
+        "dalys_per_event": {
+          "low": 1,
+          "central": 3,
+          "high": 8,
+          "unit": "DALYs averted per patient",
+          "source": "Targeted-therapy outcome gain (PFS/OS improvement) per actionable-mutation patient"
+        }
+      },
       "claims": [
         {
           "id": 107,
@@ -10110,63 +10397,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.07829230344077619,
-          "central": 0.1107004916603862,
-          "high": 0.1494459199637161,
+          "low": 0.07846769713543218,
+          "central": 0.11027126965000589,
+          "high": 0.15037413073397227,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.09165627307746534
+              "varianceShare": 0.0906636339426894
             },
             {
               "step": 2,
-              "varianceShare": 0.1969313135473442
+              "varianceShare": 0.19637882068109216
             },
             {
               "step": 3,
-              "varianceShare": 0.19959991436954774
+              "varianceShare": 0.19507114639150624
             },
             {
               "step": 4,
-              "varianceShare": 0.09256116087140959
+              "varianceShare": 0.09282164547246989
             },
             {
               "step": 5,
-              "varianceShare": 0.41925133813423326
+              "varianceShare": 0.4250647535122424
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 2371501.5149727217,
-          "central": 4784401.823245326,
-          "high": 8858928.91884003,
+          "low": 13531.803894573995,
+          "central": 31665.476362131005,
+          "high": 69479.31484612336,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.09165627307746534
+              "varianceShare": 0.0906636339426894
             },
             {
               "step": 2,
-              "varianceShare": 0.1969313135473442
+              "varianceShare": 0.19637882068109216
             },
             {
               "step": 3,
-              "varianceShare": 0.19959991436954774
+              "varianceShare": 0.19507114639150624
             },
             {
               "step": 4,
-              "varianceShare": 0.09256116087140959
+              "varianceShare": 0.09282164547246989
             },
             {
               "step": 5,
-              "varianceShare": 0.41925133813423326
+              "varianceShare": 0.4250647535122424
             }
           ]
         }
@@ -10207,7 +10494,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 2000000000,
+          "central": 3000000000,
+          "high": 4600000000,
+          "unit": "people lacking essential health services",
+          "source": "WHO/World Bank Dec 2025: ~4.6B lack essential health services"
+        },
+        "baseline_burden_rate": {
+          "low": 0.02,
+          "central": 0.04,
+          "high": 0.08,
+          "unit": "DALY-bearing events/person/yr",
+          "source": "~5M under-5 deaths/yr from treatable conditions + broad untreated morbidity; pooled event rate"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.1,
+          "unit": "dimensionless fraction",
+          "source": "Deployment mostly pilot-stage (Step 2); CHW usability speculative (Step 3); no population outcome measurement"
+        },
+        "adoption_fraction": {
+          "low": 0.05,
+          "central": 0.15,
+          "high": 0.3,
+          "unit": "deployment reach fraction",
+          "source": "Smartphone diagnostics (Google retinal, Butterfly iQ) at early CHW scale"
+        },
+        "dalys_per_event": {
+          "low": 1,
+          "central": 3,
+          "high": 8,
+          "unit": "DALYs averted per event",
+          "source": "Mix of child-mortality (high YLL ~30) and morbidity (low DW) events; weighted down"
+        }
+      },
       "claims": [
         {
           "id": 93,
@@ -10385,63 +10708,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.010083727875976098,
-          "central": 0.02385498144808737,
-          "high": 0.04743770895813219,
+          "low": 0.009899811447972306,
+          "central": 0.023605143288894133,
+          "high": 0.04707088220313079,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.03800886070968289
+              "varianceShare": 0.03883710468778058
             },
             {
               "step": 2,
-              "varianceShare": 0.082467519122136
+              "varianceShare": 0.08273536879688242
             },
             {
               "step": 3,
-              "varianceShare": 0.17646851772379954
+              "varianceShare": 0.17700970409196762
             },
             {
               "step": 4,
-              "varianceShare": 0.17685462760122606
+              "varianceShare": 0.18134309436812246
             },
             {
               "step": 5,
-              "varianceShare": 0.5262004748431555
+              "varianceShare": 0.520074728055247
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 3565887.0274877995,
-          "central": 10124676.476877159,
-          "high": 25064796.47336189,
+          "low": 30444.393322867163,
+          "central": 106622.03399087637,
+          "high": 323010.8087624356,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.03800886070968289
+              "varianceShare": 0.03883710468778058
             },
             {
               "step": 2,
-              "varianceShare": 0.082467519122136
+              "varianceShare": 0.08273536879688242
             },
             {
               "step": 3,
-              "varianceShare": 0.17646851772379954
+              "varianceShare": 0.17700970409196762
             },
             {
               "step": 4,
-              "varianceShare": 0.17685462760122606
+              "varianceShare": 0.18134309436812246
             },
             {
               "step": 5,
-              "varianceShare": 0.5262004748431555
+              "varianceShare": 0.520074728055247
             }
           ]
         }
@@ -10482,7 +10805,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 750000000,
+          "central": 800000000,
+          "high": 1000000000,
+          "unit": "people untreated globally",
+          "source": "WHO: ~1B with mental health conditions, ~75% in LMICs untreated"
+        },
+        "baseline_burden_rate": {
+          "low": 0.1,
+          "central": 0.15,
+          "high": 0.2,
+          "unit": "DALY-bearing fraction/yr",
+          "source": "GBD: depression/anxiety disability weights ~0.15-0.66; fraction in active disabling episode/yr"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.1,
+          "unit": "dimensionless fraction",
+          "source": "No long-term evidence AI tools produce clinically meaningful improvement at population scale (chain breaks Steps 3-4)"
+        },
+        "adoption_fraction": {
+          "low": 0.05,
+          "central": 0.15,
+          "high": 0.3,
+          "unit": "deployment reach fraction",
+          "source": "Smartphone-delivered tools (Woebot/Wysa); LMIC connectivity and engagement limits"
+        },
+        "dalys_per_event": {
+          "low": 0.1,
+          "central": 0.2,
+          "high": 0.4,
+          "unit": "DALYs averted/yr per treated person",
+          "source": "GBD depression DW ~0.15-0.40 x partial symptom reduction"
+        }
+      },
       "claims": [
         {
           "id": 113,
@@ -10626,63 +10985,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.013297059742174034,
-          "central": 0.030108959989460535,
-          "high": 0.05906470365912364,
+          "low": 0.012997358451911231,
+          "central": 0.030302156495683127,
+          "high": 0.05839959264539325,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.08879091221494681
+              "varianceShare": 0.08789437788241537
             },
             {
               "step": 2,
-              "varianceShare": 0.08851427654534308
+              "varianceShare": 0.08858054120948848
             },
             {
               "step": 3,
-              "varianceShare": 0.1874636279806564
+              "varianceShare": 0.18747964336116857
             },
             {
               "step": 4,
-              "varianceShare": 0.5475574384467804
+              "varianceShare": 0.5482082635454725
             },
             {
               "step": 5,
-              "varianceShare": 0.08767374481227344
+              "varianceShare": 0.08783717400145512
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 461302.6880970264,
-          "central": 1258729.1438756492,
-          "high": 3073385.4173182044,
+          "low": 2440.256217934263,
+          "central": 7311.264543694828,
+          "high": 19038.320922534956,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.08879091221494681
+              "varianceShare": 0.08789437788241537
             },
             {
               "step": 2,
-              "varianceShare": 0.08851427654534308
+              "varianceShare": 0.08858054120948848
             },
             {
               "step": 3,
-              "varianceShare": 0.1874636279806564
+              "varianceShare": 0.18747964336116857
             },
             {
               "step": 4,
-              "varianceShare": 0.5475574384467804
+              "varianceShare": 0.5482082635454725
             },
             {
               "step": 5,
-              "varianceShare": 0.08767374481227344
+              "varianceShare": 0.08783717400145512
             }
           ]
         }
@@ -21754,7 +22113,43 @@
         },
         "createdAt": "2026-06-11 01:35:05"
       },
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 249000,
+          "central": 300000,
+          "high": 400000,
+          "unit": "incident TB cases/yr in SA",
+          "source": "WHO Global TB Report 2025: ~249,000 incident TB cases in SA 2024, plus undiagnosed prevalent/subclinical pool (SA TB Prevalence Survey 2017-19)"
+        },
+        "baseline_burden_rate": {
+          "low": 0.069,
+          "central": 0.085,
+          "high": 0.1,
+          "unit": "TB case-fatality rate",
+          "source": "WHO Global TB Report 2025: ~6.9-10% TB case-fatality; ~54,000 TB deaths / ~249,000 cases in SA"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.05,
+          "central": 0.12,
+          "high": 0.25,
+          "unit": "dimensionless fraction",
+          "source": "CAD4TB/qXR ~0.86-0.88 AUC, ~90% sensitivity (SA national prevalence survey validation); fraction of deaths avertable via earlier detection/treatment initiation"
+        },
+        "adoption_fraction": {
+          "low": 0.15,
+          "central": 0.3,
+          "high": 0.5,
+          "unit": "deployment reach fraction",
+          "source": "SA public-clinic CXR/GeneXpert network reach; WHO-endorsed CAD rollout still partial"
+        },
+        "dalys_per_event": {
+          "low": 25,
+          "central": 30,
+          "high": 35,
+          "unit": "DALYs per averted death",
+          "source": "GBD/IHME TB: high YLL given young HIV-coinfected SA deaths; ~30+ YLL per premature TB death"
+        }
+      },
       "claims": [
         {
           "id": 56,
@@ -22078,63 +22473,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.012592263170115397,
-          "central": 0.029381419211419617,
-          "high": 0.057749688808156625,
+          "low": 0.012438699397326607,
+          "central": 0.02915079807978321,
+          "high": 0.05676311700651416,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.04547652205910911
+              "varianceShare": 0.04571362506892462
             },
             {
               "step": 2,
-              "varianceShare": 0.0986080260455767
+              "varianceShare": 0.09787667351654959
             },
             {
               "step": 3,
-              "varianceShare": 0.6256178392559429
+              "varianceShare": 0.624531093401628
             },
             {
               "step": 4,
-              "varianceShare": 0.09634606458242811
+              "varianceShare": 0.09697762001768519
             },
             {
               "step": 5,
-              "varianceShare": 0.1339515480569432
+              "varianceShare": 0.13490098799521255
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 435945.1643377102,
-          "central": 1241884.9908886552,
-          "high": 2970136.8816678105,
+          "low": 348.9273702863488,
+          "central": 933.430980145665,
+          "high": 2231.253093759491,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.04547652205910911
+              "varianceShare": 0.04571362506892462
             },
             {
               "step": 2,
-              "varianceShare": 0.0986080260455767
+              "varianceShare": 0.09787667351654959
             },
             {
               "step": 3,
-              "varianceShare": 0.6256178392559429
+              "varianceShare": 0.624531093401628
             },
             {
               "step": 4,
-              "varianceShare": 0.09634606458242811
+              "varianceShare": 0.09697762001768519
             },
             {
               "step": 5,
-              "varianceShare": 0.1339515480569432
+              "varianceShare": 0.13490098799521255
             }
           ]
         }
@@ -23332,9 +23727,9 @@
     {
       "map": "ai-for-good-global",
       "metric": "net-expected-impact",
-      "low": 123635164.45134953,
-      "central": 227231863.51627547,
-      "high": 331668647.05438423,
+      "low": 24190746.45804842,
+      "central": 121357117.35825919,
+      "high": 216910755.5334794,
       "unit": "people-equiv",
       "method": "draw-sum-10000",
       "sensitivity": null
@@ -23342,9 +23737,9 @@
     {
       "map": "ai-for-good-global",
       "metric": "net-expected-impact-comonotonic",
-      "low": -218554144.32347354,
-      "central": 192704008.9357503,
-      "high": 721093524.9718807,
+      "low": -253354164.99709907,
+      "central": 97699880.32799098,
+      "high": 525937050.77349055,
       "unit": "people-equiv",
       "method": "draw-sum-comonotonic-10000",
       "sensitivity": null
@@ -23352,9 +23747,9 @@
     {
       "map": "south-africa",
       "metric": "net-expected-impact",
-      "low": 2366654.779719044,
-      "central": 4252408.071878266,
-      "high": 6993074.047449236,
+      "low": 1295644.235657474,
+      "central": 2747906.953854265,
+      "high": 4994450.808182009,
       "unit": "people-equiv",
       "method": "draw-sum-10000",
       "sensitivity": null
@@ -23362,9 +23757,9 @@
     {
       "map": "south-africa",
       "metric": "net-expected-impact-comonotonic",
-      "low": 778863.8910672885,
-      "central": 3843072.35104545,
-      "high": 9084583.645756433,
+      "low": 343267.65409986454,
+      "central": 2602120.791136941,
+      "high": 6116678.017182382,
       "unit": "people-equiv",
       "method": "draw-sum-comonotonic-10000",
       "sensitivity": null
@@ -23555,9 +23950,9 @@
       "map": "ai-for-good-global",
       "metric": "net-expected-impact",
       "date": "2026-06-14",
-      "low": 123635164.45134953,
-      "central": 227231863.51627547,
-      "high": 331668647.05438423,
+      "low": 24190746.45804842,
+      "central": 121357117.35825919,
+      "high": 216910755.5334794,
       "unit": "people-equiv"
     },
     {
@@ -23582,9 +23977,9 @@
       "map": "south-africa",
       "metric": "net-expected-impact",
       "date": "2026-06-14",
-      "low": 2366654.779719044,
-      "central": 4252408.071878266,
-      "high": 6993074.047449236,
+      "low": 1295644.235657474,
+      "central": 2747906.953854265,
+      "high": 4994450.808182009,
       "unit": "people-equiv"
     }
   ]
