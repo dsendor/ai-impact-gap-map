@@ -34,6 +34,12 @@ export interface WorkbenchParams {
   typeSign: Record<TocType, number>;
   transferability: Record<string, number>;
   domainWeight: Record<string, number>;
+  // Q6 conservative-harm preset. When true, Harm chains use wider precautionary
+  // probability bands for thin-evidence steps (None/Speculative) and never take a
+  // downward transferability discount. OFF by default.
+  harmPrecaution: boolean;
+  harmPrecautionBands: { None: Range; Speculative: Range };
+  harmTransferabilityFloor: number;
 }
 
 export const DEFAULT_PARAMS: WorkbenchParams = {
@@ -54,6 +60,12 @@ export const DEFAULT_PARAMS: WorkbenchParams = {
   typeSign: { Benefit: 1, Mitigation: 0.5, Harm: -1 },
   transferability: { direct: 1.0, adjacent: 0.8, distant: 0.55 },
   domainWeight: {},
+  harmPrecaution: false,
+  harmPrecautionBands: {
+    None: { low: 0.2, central: 0.45, high: 0.8 },
+    Speculative: { low: 0.35, central: 0.55, high: 0.85 },
+  },
+  harmTransferabilityFloor: 1.0,
 };
 
 export const PRESETS: Record<string, Partial<WorkbenchParams> & { label: string }> = {
@@ -70,6 +82,13 @@ export const PRESETS: Record<string, Partial<WorkbenchParams> & { label: string 
       'Government/Public Services': 1.5,
     },
   },
+  // Q6 (David 2026-06-13): conservative-harm preset. Default OFF. When ON, Harm
+  // chains use wider precautionary bands for thin-evidence steps and take no
+  // downward transferability discount. Surfaced as a Weights-Workbench toggle.
+  'harm-precaution': {
+    label: 'Harm precaution',
+    harmPrecaution: true,
+  },
 };
 
 export function applyPreset(base: WorkbenchParams, presetId: string): WorkbenchParams {
@@ -83,6 +102,7 @@ export function applyPreset(base: WorkbenchParams, presetId: string): WorkbenchP
     typeSign: { ...base.typeSign, ...(preset.typeSign ?? {}) },
     transferability: { ...base.transferability, ...(preset.transferability ?? {}) },
     domainWeight: { ...base.domainWeight, ...(preset.domainWeight ?? {}) },
+    harmPrecautionBands: { ...base.harmPrecautionBands, ...(preset.harmPrecautionBands ?? {}) },
   };
 }
 
@@ -103,6 +123,12 @@ export function paramsFromRows(rows: Parameter[]): WorkbenchParams {
       p.typeSign[row.key.slice(5) as TocType] = v.value ?? 0;
     } else if (row.category === 'transferability-discount') {
       p.transferability[row.key] = v.value ?? 1;
+    } else if (row.category === 'other' && row.key === 'harm-precaution.None') {
+      p.harmPrecautionBands.None = v;
+    } else if (row.category === 'other' && row.key === 'harm-precaution.Speculative') {
+      p.harmPrecautionBands.Speculative = v;
+    } else if (row.category === 'other' && row.key === 'harm-precaution.discount_floor') {
+      p.harmTransferabilityFloor = v.value ?? 1;
     }
   }
   return p;
@@ -224,6 +250,22 @@ export function aggregateChain(
     opts.hasUncontrolledConfounder ??
     Boolean(theory.keyConfounders && theory.keyConfounders.trim().length > 0);
 
+  // Q6 conservative-harm: for Harm chains under the precaution preset, thin-evidence
+  // steps (None/Speculative) use wider precautionary bands and harms take no
+  // downward transferability discount (multiplier clamped to >= floor, default 1.0).
+  const precaution = params.harmPrecaution && theory.type === 'Harm';
+  const evidenceBand = (tier: EvidenceLevel): Range => {
+    if (precaution && (tier === 'None' || tier === 'Speculative')) {
+      return params.harmPrecautionBands[tier];
+    }
+    return params.evidenceProb[tier];
+  };
+  const transferMult = (disc: string | null | undefined): number => {
+    if (!disc || params.transferability[disc] == null) return 1;
+    const m = params.transferability[disc];
+    return precaution ? Math.max(m, params.harmTransferabilityFloor) : m;
+  };
+
   const draws = Math.max(200, params.monteCarloDraws);
   const rand = mulberry32(0x9e3779b1 ^ theory.id);
 
@@ -250,9 +292,8 @@ export function aggregateChain(
     for (let s = 0; s < effective.length; s++) {
       const claim = effective[s];
       const tier = stepEvidence(claim);
-      let ps = sampleTriangular(params.evidenceProb[tier], rand());
-      const disc = claim.transferabilityDiscount;
-      if (disc && params.transferability[disc] != null) ps *= params.transferability[disc];
+      let ps = sampleTriangular(evidenceBand(tier), rand());
+      ps *= transferMult(claim.transferabilityDiscount);
       stepSamples[s][i] = ps;
       p *= ps;
     }
@@ -285,9 +326,8 @@ export function aggregateChain(
   let weakestStep: number | null = null;
   let weakestLinkP = 1;
   effective.forEach((claim, s) => {
-    let pc = params.evidenceProb[stepEvidence(claim)].central;
-    const disc = claim.transferabilityDiscount;
-    if (disc && params.transferability[disc] != null) pc *= params.transferability[disc];
+    let pc = evidenceBand(stepEvidence(claim)).central;
+    pc *= transferMult(claim.transferabilityDiscount);
     if (pc < weakestLinkP) {
       weakestLinkP = pc;
       weakestStep = claim.step ?? s + 1;

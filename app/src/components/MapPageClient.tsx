@@ -25,6 +25,7 @@ interface MapPageClientProps {
     totalGaps: number;
     net: { low: number; central: number; high: number };
     netComonotonic?: { low: number; central: number; high: number };
+    grossHarm: number;
   };
   baselineCount: number;
 }
@@ -183,6 +184,21 @@ export function MapPageClient({
                   </span>
                 )}
               </>
+            }
+          />
+        )}
+        {summary.grossHarm > 0 && (
+          <StatCard
+            label="Total harm exposure (P90)"
+            value={
+              <span className="text-xl text-[#e8776a]">
+                −{formatPeople(summary.grossHarm)}
+              </span>
+            }
+            sub={
+              <span className="text-[#e8776a]/80">
+                conservative tail · sum of worst-case harm magnitudes · people-equiv/yr · not netted
+              </span>
             }
           />
         )}

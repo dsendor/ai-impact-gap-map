@@ -76,6 +76,10 @@ export interface SkepticalReview {
   reviewer: string;
   preMortem: string | null;
   whatsBroken: string | null;
+  // Harm ToCs: leading indicators that the harm is materialising (Q6). null for non-Harm.
+  earlyWarningIndicators:
+    | { indicator: string; threshold: string; dataSource: string; currentStatus: string }[]
+    | null;
   whatsSalvageable: string | null;
   evidenceLevelBefore: EvidenceLevel | null;
   evidenceLevelAfter: EvidenceLevel | null;

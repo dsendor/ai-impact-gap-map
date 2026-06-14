@@ -248,6 +248,39 @@ export default async function TocPage({
                 <p className="mt-1 whitespace-pre-line text-sm">{review.whatsSalvageable ?? '—'}</p>
               </Card>
             </div>
+            {review.earlyWarningIndicators && review.earlyWarningIndicators.length > 0 && (
+              <Card className="border-[#c0392b]/30 p-4">
+                <div className="text-xs font-semibold uppercase tracking-wide text-[#e8776a]">
+                  Early-warning indicators
+                </div>
+                <p className="mt-1 text-xs text-muted">
+                  Leading signals that this harm is materialising. Thin evidence does not exonerate a harm —
+                  these are watched rather than dismissed.
+                </p>
+                <div className="mt-3 overflow-x-auto">
+                  <table className="w-full text-left text-sm">
+                    <thead>
+                      <tr className="border-b border-border text-xs uppercase tracking-wide text-muted">
+                        <th className="py-1.5 pr-3 font-medium">Indicator</th>
+                        <th className="py-1.5 pr-3 font-medium">Threshold</th>
+                        <th className="py-1.5 pr-3 font-medium">Data source</th>
+                        <th className="py-1.5 font-medium">Current status</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {review.earlyWarningIndicators.map((e, i) => (
+                        <tr key={i} className="border-b border-border/50 align-top">
+                          <td className="py-2 pr-3 font-medium">{e.indicator}</td>
+                          <td className="py-2 pr-3 text-muted">{e.threshold}</td>
+                          <td className="py-2 pr-3 text-muted">{e.dataSource}</td>
+                          <td className="py-2 text-muted">{e.currentStatus}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </Card>
+            )}
             <details className="rounded-xl border border-border bg-surface p-4">
               <summary className="cursor-pointer text-sm font-medium">All six checks</summary>
               <dl className="mt-3 space-y-2 text-sm">

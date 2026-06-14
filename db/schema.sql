@@ -234,6 +234,7 @@ CREATE TABLE IF NOT EXISTS claims_qc (
     end_state_feasibility           TEXT,   -- Check 5
     dag_built                       INTEGER NOT NULL DEFAULT 0 CHECK (dag_built IN (0, 1)),  -- Check 6
     whats_broken                    TEXT,   -- required output section
+    early_warning_indicators        TEXT,   -- Harm ToCs: JSON [{indicator, threshold, data_source, current_status}] (migration 004)
     whats_salvageable               TEXT,   -- secondary, optional output section
     evidence_level_before           TEXT    CHECK (evidence_level_before IN ('Strong', 'Moderate', 'Speculative', 'None')),
     evidence_level_after            TEXT    CHECK (evidence_level_after  IN ('Strong', 'Moderate', 'Speculative', 'None')),

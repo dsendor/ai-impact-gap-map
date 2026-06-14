@@ -103,6 +103,17 @@ export function mapSummary(map: MapId, params: WorkbenchParams = defaultParams) 
   // Net expected-impact index: computed via draw-array elementwise sum (correct
   // under independence) rather than summing per-ToC quantiles (invalid in general).
   const { indep: net, comonotonic: netComonotonic } = mapNet(map, params);
+  // Gross harm exposure at the conservative P90 tail (Q6): sum the worst-case
+  // magnitude of every active Harm chain, kept separate from the net figure so a
+  // sea of benefits cannot net a large tail-risk harm down to invisibility. Harm
+  // ei draws are negative (sign = -1), so the conservative tail (largest harm) is
+  // the most-negative quantile, eiLow; we take its magnitude.
+  const grossHarm = items
+    .filter((c) => c.theory.type === 'Harm')
+    .reduce((sum, c) => {
+      const result = aggregateChain(c.theory, params);
+      return sum + Math.abs(result.eiLow);
+    }, 0);
   return {
     tocCount: items.length,
     benefitCount: benefits.length,
@@ -112,6 +123,7 @@ export function mapSummary(map: MapId, params: WorkbenchParams = defaultParams) 
     totalGaps: gaps,
     net,
     netComonotonic,
+    grossHarm,
   };
 }
 

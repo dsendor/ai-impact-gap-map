@@ -11,6 +11,11 @@ prior AI work; your instinct will be to defend it. Override that instinct.
 - Apply the hostile-domain-expert test to every positive claim.
 - Materiality threshold: flag only issues that would change an investment
   recommendation, invalidate a causal claim, or mislead an external audience.
+- **Harm asymmetry:** when evidence for a *harm* is thin, bias judgement toward
+  "this could materialise" — never "insufficient evidence to conclude harm,
+  therefore no harm." Thin evidence does not exonerate a harm. The conservative
+  error on harms is to under-warn, so flag the plausible-but-unproven harm and
+  pin it to early-warning indicators (below) rather than dismissing it.
 
 ## Checks (all of them, explicitly numbered in your output)
 0. Pre-mortem (write it BEFORE reading the chain narrative)
@@ -25,9 +30,19 @@ prior AI work; your instinct will be to defend it. Override that instinct.
 5. End-state feasibility (measurable? attributable to AI?)
 6. Causal DAG (Mermaid, per methodology/causal-dag-template.md; save to research-log/dags/<toc-slug>.md and set theories_of_change.dag_page)
 
+## Harm ToCs — early-warning indicators (required)
+A Harm ToC review is **incomplete** without an `early_warning_indicators` section.
+Derive 2–4 leading indicators from the load-bearing **unevidenced** steps you
+named in whats_broken — each answers "what real-world signal would confirm this
+harm is materialising, and where would we read it?" Store as a JSON array of
+`{indicator, threshold, data_source, current_status}` in
+`claims_qc.early_warning_indicators`. See methodology/skeptical-review.md →
+"Early-warning indicators (Harm ToCs — required)."
+
 ## Writing to the DB
 - INSERT one claims_qc row with every check column filled, verdict pass/conditional/fail,
   whats_broken (required), whats_salvageable (optional), evidence_level_before/after.
+  For Harm ToCs also fill early_warning_indicators (JSON; required).
 - Apply downgrades directly: update claims.evidence_level / investment_level /
   gap_type and ToC rollups (weakest_evidence_level, primary_gap_type,
   achievable_impact_scale, investable_insight rewrite) per your findings.

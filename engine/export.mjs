@@ -136,6 +136,14 @@ const theoriesJson = theories.map((t) => {
           reviewer: review.reviewer,
           preMortem: review.pre_mortem,
           whatsBroken: review.whats_broken,
+          earlyWarningIndicators: review.early_warning_indicators
+            ? JSON.parse(review.early_warning_indicators).map((e) => ({
+                indicator: e.indicator,
+                threshold: e.threshold,
+                dataSource: e.data_source,
+                currentStatus: e.current_status,
+              }))
+            : null,
           whatsSalvageable: review.whats_salvageable,
           evidenceLevelBefore: review.evidence_level_before,
           evidenceLevelAfter: review.evidence_level_after,

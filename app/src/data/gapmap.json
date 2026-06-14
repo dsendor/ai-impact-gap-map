@@ -1,10 +1,10 @@
 {
   "meta": {
-    "exportedAt": "2026-06-14T00:43:41.714Z",
+    "exportedAt": "2026-06-14T00:52:44.437Z",
     "tocCount": 81,
     "claimCount": 365,
     "sourceCount": 418,
-    "decisionCount": 39
+    "decisionCount": 40
   },
   "maps": [
     {
@@ -82,7 +82,42 @@
         "Global",
         "California"
       ],
-      "skepticalReview": null,
+      "skepticalReview": {
+        "verdict": "conditional",
+        "reviewer": "claude-opus-4-8 (proactive harm pass, Q6)",
+        "preMortem": null,
+        "whatsBroken": "No full skeptical review run yet; early-warning indicators added proactively per Q6 conservative-harm pass (David 2026-06-13). Indicators derive from the chain's unevidenced terminal/displacement steps.",
+        "earlyWarningIndicators": [
+          {
+            "indicator": "Manual farm-labor demand in CA",
+            "threshold": "Measured decline in farmworker employment attributable to automation (not drought/immigration policy)",
+            "dataSource": "CA EDD agricultural employment; USDA NASS farm-labor surveys",
+            "currentStatus": "Deployment Moderate; labor-demand reduction Speculative; confounded by drought and immigration enforcement"
+          },
+          {
+            "indicator": "Community-level economic distress in ag regions (Central Valley)",
+            "threshold": "Rising housing instability / food insecurity in automation-exposed counties",
+            "dataSource": "USDA food-security data; county economic indicators",
+            "currentStatus": "Cascading community impact Speculative — downstream of an unproven displacement step"
+          }
+        ],
+        "whatsSalvageable": null,
+        "evidenceLevelBefore": null,
+        "evidenceLevelAfter": null,
+        "checks": {
+          "tieredImpact": null,
+          "whoBenefits": null,
+          "confounderCompleteness": null,
+          "investableInsightStressTest": null,
+          "adjacentInvestmentCheck": null,
+          "investmentLevelSanity": null,
+          "investmentLevelVerification": null,
+          "capitalSourcesAnnotation": null,
+          "endStateFeasibility": null,
+          "dagBuilt": false
+        },
+        "createdAt": "2026-06-14 00:48:38"
+      },
       "impactModel": {
         "addressable_population": {
           "low": 800000,
@@ -1118,7 +1153,42 @@
       "geographyTags": [
         "Global"
       ],
-      "skepticalReview": null,
+      "skepticalReview": {
+        "verdict": "conditional",
+        "reviewer": "claude-opus-4-8 (proactive harm pass, Q6)",
+        "preMortem": null,
+        "whatsBroken": "No full skeptical review run yet; early-warning indicators added proactively per Q6 conservative-harm pass (David 2026-06-13). Indicators derive from the chain's unevidenced terminal/displacement steps.",
+        "earlyWarningIndicators": [
+          {
+            "indicator": "Data-center load growth vs CA grid additions",
+            "threshold": "Data-center demand growth outpacing renewable+transmission additions for 2+ years",
+            "dataSource": "CAISO load forecasts; CEC data-center electricity reports",
+            "currentStatus": "Demand growth Strong; net grid-strain attribution to AI specifically is Moderate"
+          },
+          {
+            "indicator": "AI-attributable share of CA retail electricity rate increases",
+            "threshold": "Any regulator finding attributing measurable rate rise to data-center demand",
+            "dataSource": "CPUC rate-case filings; CEC",
+            "currentStatus": "Higher-cost step Moderate; AI-specific share not isolated from broader rate drivers"
+          }
+        ],
+        "whatsSalvageable": null,
+        "evidenceLevelBefore": null,
+        "evidenceLevelAfter": null,
+        "checks": {
+          "tieredImpact": null,
+          "whoBenefits": null,
+          "confounderCompleteness": null,
+          "investableInsightStressTest": null,
+          "adjacentInvestmentCheck": null,
+          "investmentLevelSanity": null,
+          "investmentLevelVerification": null,
+          "capitalSourcesAnnotation": null,
+          "endStateFeasibility": null,
+          "dagBuilt": false
+        },
+        "createdAt": "2026-06-14 00:48:38"
+      },
       "impactModel": null,
       "claims": [],
       "tocSources": [],
@@ -1849,7 +1919,42 @@
       "geographyTags": [
         "Global"
       ],
-      "skepticalReview": null,
+      "skepticalReview": {
+        "verdict": "conditional",
+        "reviewer": "claude-opus-4-8 (proactive harm pass, Q6)",
+        "preMortem": null,
+        "whatsBroken": "No full skeptical review run yet; early-warning indicators added proactively per Q6 conservative-harm pass (David 2026-06-13). Indicators derive from the chain's unevidenced terminal/displacement steps.",
+        "earlyWarningIndicators": [
+          {
+            "indicator": "Fossil-fuel capacity built/retained for data-center load",
+            "threshold": "New or delayed-retirement gas capacity explicitly justified by data-center demand",
+            "dataSource": "CAISO interconnection queue; CEC generation reports; EIA-860",
+            "currentStatus": "Compute demand and grid strain Strong; fossil-lock-in step Speculative"
+          },
+          {
+            "indicator": "CA decarbonization-trajectory slippage attributable to AI load",
+            "threshold": "Measured delay in clean-energy share traceable to data-center demand",
+            "dataSource": "CARB GHG inventory; CEC SB 100 progress reports",
+            "currentStatus": "Delayed-decarbonization terminal step Speculative — attribution to AI not isolated from overall load growth"
+          }
+        ],
+        "whatsSalvageable": null,
+        "evidenceLevelBefore": null,
+        "evidenceLevelAfter": null,
+        "checks": {
+          "tieredImpact": null,
+          "whoBenefits": null,
+          "confounderCompleteness": null,
+          "investableInsightStressTest": null,
+          "adjacentInvestmentCheck": null,
+          "investmentLevelSanity": null,
+          "investmentLevelVerification": null,
+          "capitalSourcesAnnotation": null,
+          "endStateFeasibility": null,
+          "dagBuilt": false
+        },
+        "createdAt": "2026-06-14 00:48:38"
+      },
       "impactModel": {
         "addressable_population": {
           "low": 24000000,
@@ -3634,7 +3739,42 @@
       "geographyTags": [
         "Global"
       ],
-      "skepticalReview": null,
+      "skepticalReview": {
+        "verdict": "conditional",
+        "reviewer": "claude-opus-4-8 (proactive harm pass, Q6)",
+        "preMortem": null,
+        "whatsBroken": "No full skeptical review run yet; early-warning indicators added proactively per Q6 conservative-harm pass (David 2026-06-13). Indicators derive from the chain's unevidenced terminal/displacement steps.",
+        "earlyWarningIndicators": [
+          {
+            "indicator": "Staff capacity to perform core functions without AI",
+            "threshold": "Measured decline in unaided staff performance on analysis/writing tasks in AI-adopting orgs",
+            "dataSource": "Organizational L&D assessments; longitudinal skill audits",
+            "currentStatus": "Delegation Moderate; deskilling Speculative — no longitudinal measurement"
+          },
+          {
+            "indicator": "Resilience failures during AI outages/degradation",
+            "threshold": "Documented operational failures when AI systems are unavailable/wrong in deskilled orgs",
+            "dataSource": "Incident post-mortems; sector resilience surveys",
+            "currentStatus": "Reduced-resilience terminal step Speculative — a conditional future failure mode"
+          }
+        ],
+        "whatsSalvageable": null,
+        "evidenceLevelBefore": null,
+        "evidenceLevelAfter": null,
+        "checks": {
+          "tieredImpact": null,
+          "whoBenefits": null,
+          "confounderCompleteness": null,
+          "investableInsightStressTest": null,
+          "adjacentInvestmentCheck": null,
+          "investmentLevelSanity": null,
+          "investmentLevelVerification": null,
+          "capitalSourcesAnnotation": null,
+          "endStateFeasibility": null,
+          "dagBuilt": false
+        },
+        "createdAt": "2026-06-14 00:48:38"
+      },
       "impactModel": {
         "addressable_population": {
           "low": 1000000,
@@ -4621,7 +4761,42 @@
       "geographyTags": [
         "Global"
       ],
-      "skepticalReview": null,
+      "skepticalReview": {
+        "verdict": "conditional",
+        "reviewer": "claude-opus-4-8 (proactive harm pass, Q6)",
+        "preMortem": null,
+        "whatsBroken": "No full skeptical review run yet; early-warning indicators added proactively per Q6 conservative-harm pass (David 2026-06-13). Indicators derive from the chain's unevidenced terminal/displacement steps.",
+        "earlyWarningIndicators": [
+          {
+            "indicator": "Documented metric-gaming incidents in AI-optimized social programs",
+            "threshold": "Recurring cases where optimized proxies diverge from mission outcomes in funded programs",
+            "dataSource": "Philanthropy evaluation reports; Stanford Social Innovation Review case studies",
+            "currentStatus": "Proxy-optimization Strong (Goodhart well-established); sector-wide mission-drift Speculative"
+          },
+          {
+            "indicator": "Sector-level social-impact vs proxy-metric divergence",
+            "threshold": "Evaluations showing measured outcomes flat/declining while tracked proxies improve",
+            "dataSource": "GiveWell / 3ie impact evaluations; foundation outcome audits",
+            "currentStatus": "Mission-drift terminal step Speculative — asserted from theory, not measured at sector scale"
+          }
+        ],
+        "whatsSalvageable": null,
+        "evidenceLevelBefore": null,
+        "evidenceLevelAfter": null,
+        "checks": {
+          "tieredImpact": null,
+          "whoBenefits": null,
+          "confounderCompleteness": null,
+          "investableInsightStressTest": null,
+          "adjacentInvestmentCheck": null,
+          "investmentLevelSanity": null,
+          "investmentLevelVerification": null,
+          "capitalSourcesAnnotation": null,
+          "endStateFeasibility": null,
+          "dagBuilt": false
+        },
+        "createdAt": "2026-06-14 00:48:38"
+      },
       "impactModel": {
         "addressable_population": {
           "low": 1000000,
@@ -4817,7 +4992,48 @@
       "geographyTags": [
         "Global"
       ],
-      "skepticalReview": null,
+      "skepticalReview": {
+        "verdict": "conditional",
+        "reviewer": "claude-opus-4-8 (proactive harm pass, Q6)",
+        "preMortem": null,
+        "whatsBroken": "No full skeptical review run yet; early-warning indicators added proactively per Q6 conservative-harm pass (David 2026-06-13). Indicators derive from the chain's unevidenced terminal/displacement steps.",
+        "earlyWarningIndicators": [
+          {
+            "indicator": "Documented out-of-scope use / sharing of CA surveillance data",
+            "threshold": "Confirmed cases of ALPR/drone/predictive data shared beyond authorized scope (e.g., to ICE or third parties)",
+            "dataSource": "EFF Atlas of Surveillance; CA SB 34 ALPR audit reports; ACLU of California",
+            "currentStatus": "Deployment Strong; misuse documented in isolated cases but systematic out-of-scope rate not measured"
+          },
+          {
+            "indicator": "Measured chilling effect on speech/assembly",
+            "threshold": "Survey or quasi-experimental evidence of reduced protest/assembly attributable to surveillance awareness",
+            "dataSource": "Pew surveillance-attitudes surveys; academic chilling-effect studies",
+            "currentStatus": "Chilling effect is the chain's Speculative step — asserted, not measured"
+          },
+          {
+            "indicator": "Biased-enforcement disparity from surveillance-driven policing",
+            "threshold": "Audited demographic disparity in stops/arrests traceable to AI surveillance tooling",
+            "dataSource": "CA DOJ RIPA stop-data reports; predictive-policing audits",
+            "currentStatus": "Plausible but not isolated from baseline enforcement disparities"
+          }
+        ],
+        "whatsSalvageable": null,
+        "evidenceLevelBefore": null,
+        "evidenceLevelAfter": null,
+        "checks": {
+          "tieredImpact": null,
+          "whoBenefits": null,
+          "confounderCompleteness": null,
+          "investableInsightStressTest": null,
+          "adjacentInvestmentCheck": null,
+          "investmentLevelSanity": null,
+          "investmentLevelVerification": null,
+          "capitalSourcesAnnotation": null,
+          "endStateFeasibility": null,
+          "dagBuilt": false
+        },
+        "createdAt": "2026-06-14 00:48:38"
+      },
       "impactModel": {
         "addressable_population": {
           "low": 10000000,
@@ -6049,7 +6265,42 @@
         "Global",
         "California"
       ],
-      "skepticalReview": null,
+      "skepticalReview": {
+        "verdict": "conditional",
+        "reviewer": "claude-opus-4-8 (proactive harm pass, Q6)",
+        "preMortem": null,
+        "whatsBroken": "No full skeptical review run yet; early-warning indicators added proactively per Q6 conservative-harm pass (David 2026-06-13). Indicators derive from the chain's unevidenced terminal/displacement steps.",
+        "earlyWarningIndicators": [
+          {
+            "indicator": "AI-attributable capital/labor income split in CA",
+            "threshold": "Capital share of AI-sector value rising faster than wage share, isolated from general trends",
+            "dataSource": "BEA CA income accounts; CA FTB top-income data",
+            "currentStatus": "Value concentration Strong; AI-specific causal share of inequality is Speculative terminal step"
+          },
+          {
+            "indicator": "Top-income concentration trajectory, California",
+            "threshold": "CA top-1% income share accelerating in AI-exposed sectors",
+            "dataSource": "CA Franchise Tax Board; World Inequality Database (US/CA)",
+            "currentStatus": "Wealth concentration Strong; bifurcation/social-cohesion endpoint Speculative"
+          }
+        ],
+        "whatsSalvageable": null,
+        "evidenceLevelBefore": null,
+        "evidenceLevelAfter": null,
+        "checks": {
+          "tieredImpact": null,
+          "whoBenefits": null,
+          "confounderCompleteness": null,
+          "investableInsightStressTest": null,
+          "adjacentInvestmentCheck": null,
+          "investmentLevelSanity": null,
+          "investmentLevelVerification": null,
+          "capitalSourcesAnnotation": null,
+          "endStateFeasibility": null,
+          "dagBuilt": false
+        },
+        "createdAt": "2026-06-14 00:48:38"
+      },
       "impactModel": {
         "addressable_population": {
           "low": 10000000,
@@ -6935,7 +7186,42 @@
       "geographyTags": [
         "Global"
       ],
-      "skepticalReview": null,
+      "skepticalReview": {
+        "verdict": "conditional",
+        "reviewer": "claude-opus-4-8 (proactive harm pass, Q6)",
+        "preMortem": null,
+        "whatsBroken": "No full skeptical review run yet; early-warning indicators added proactively per Q6 conservative-harm pass (David 2026-06-13). Indicators derive from the chain's unevidenced terminal/displacement steps.",
+        "earlyWarningIndicators": [
+          {
+            "indicator": "Critical-thinking / independent-skill assessment trends",
+            "threshold": "Measured decline in unaided analytical performance among heavy-AI-use students",
+            "dataSource": "NAEP; OECD PISA problem-solving; controlled classroom studies",
+            "currentStatus": "All steps Speculative; over-reliance plausible but skill-erosion not yet measured"
+          },
+          {
+            "indicator": "Workforce-readiness gap for AI-reliant graduates",
+            "threshold": "Employer-reported analytical-skill deficits rising in recent cohorts",
+            "dataSource": "NACE employer surveys; workforce-readiness studies",
+            "currentStatus": "Workforce-impact terminal step Speculative — downstream of unproven skill-erosion"
+          }
+        ],
+        "whatsSalvageable": null,
+        "evidenceLevelBefore": null,
+        "evidenceLevelAfter": null,
+        "checks": {
+          "tieredImpact": null,
+          "whoBenefits": null,
+          "confounderCompleteness": null,
+          "investableInsightStressTest": null,
+          "adjacentInvestmentCheck": null,
+          "investmentLevelSanity": null,
+          "investmentLevelVerification": null,
+          "capitalSourcesAnnotation": null,
+          "endStateFeasibility": null,
+          "dagBuilt": false
+        },
+        "createdAt": "2026-06-14 00:48:38"
+      },
       "impactModel": {
         "addressable_population": {
           "low": 160000000,
@@ -7679,7 +7965,42 @@
       "geographyTags": [
         "Global"
       ],
-      "skepticalReview": null,
+      "skepticalReview": {
+        "verdict": "conditional",
+        "reviewer": "claude-opus-4-8 (proactive harm pass, Q6)",
+        "preMortem": null,
+        "whatsBroken": "No full skeptical review run yet; early-warning indicators added proactively per Q6 conservative-harm pass (David 2026-06-13). Indicators derive from the chain's unevidenced terminal/displacement steps.",
+        "earlyWarningIndicators": [
+          {
+            "indicator": "Demographic disparity in AI-assessment-driven course placements",
+            "threshold": "Audited placement-rate gap by race/SES attributable to AI scoring",
+            "dataSource": "District placement audits; ED OCR data; algorithmic-audit studies",
+            "currentStatus": "All three steps Speculative; bias plausible but placement-disparity not yet measured at scale"
+          },
+          {
+            "indicator": "Advanced-course/college-access gap downstream of AI placement",
+            "threshold": "Widening access gap traceable to earlier AI-driven placements",
+            "dataSource": "NCES longitudinal studies; College Board access data",
+            "currentStatus": "Compounding-inequality terminal step Speculative — long-horizon projection"
+          }
+        ],
+        "whatsSalvageable": null,
+        "evidenceLevelBefore": null,
+        "evidenceLevelAfter": null,
+        "checks": {
+          "tieredImpact": null,
+          "whoBenefits": null,
+          "confounderCompleteness": null,
+          "investableInsightStressTest": null,
+          "adjacentInvestmentCheck": null,
+          "investmentLevelSanity": null,
+          "investmentLevelVerification": null,
+          "capitalSourcesAnnotation": null,
+          "endStateFeasibility": null,
+          "dagBuilt": false
+        },
+        "createdAt": "2026-06-14 00:48:38"
+      },
       "impactModel": {
         "addressable_population": {
           "low": 10000000,
@@ -8660,7 +8981,42 @@
       "geographyTags": [
         "Global"
       ],
-      "skepticalReview": null,
+      "skepticalReview": {
+        "verdict": "conditional",
+        "reviewer": "claude-opus-4-8 (proactive harm pass, Q6)",
+        "preMortem": null,
+        "whatsBroken": "No full skeptical review run yet; early-warning indicators added proactively per Q6 conservative-harm pass (David 2026-06-13). Indicators derive from the chain's unevidenced terminal/displacement steps.",
+        "earlyWarningIndicators": [
+          {
+            "indicator": "Prevalence of AI-enabled academic misconduct",
+            "threshold": "Detection-adjusted AI-cheating rate normalising above prior misconduct baselines",
+            "dataSource": "ICAI academic-integrity surveys; Turnitin AI-use reports",
+            "currentStatus": "Normalized cheating Moderate; detection ineffective"
+          },
+          {
+            "indicator": "Employer/institutional discounting of credentials",
+            "threshold": "Evidence employers measurably devalue degrees due to AI-cheating concerns",
+            "dataSource": "Employer credential-trust surveys; hiring-practice studies",
+            "currentStatus": "Credential-devaluation and trust-erosion steps Speculative — asserted, not observed"
+          }
+        ],
+        "whatsSalvageable": null,
+        "evidenceLevelBefore": null,
+        "evidenceLevelAfter": null,
+        "checks": {
+          "tieredImpact": null,
+          "whoBenefits": null,
+          "confounderCompleteness": null,
+          "investableInsightStressTest": null,
+          "adjacentInvestmentCheck": null,
+          "investmentLevelSanity": null,
+          "investmentLevelVerification": null,
+          "capitalSourcesAnnotation": null,
+          "endStateFeasibility": null,
+          "dagBuilt": false
+        },
+        "createdAt": "2026-06-14 00:48:38"
+      },
       "impactModel": {
         "addressable_population": {
           "low": 200000000,
@@ -8873,7 +9229,42 @@
       "geographyTags": [
         "Global"
       ],
-      "skepticalReview": null,
+      "skepticalReview": {
+        "verdict": "conditional",
+        "reviewer": "claude-opus-4-8 (proactive harm pass, Q6)",
+        "preMortem": null,
+        "whatsBroken": "No full skeptical review run yet; early-warning indicators added proactively per Q6 conservative-harm pass (David 2026-06-13). Indicators derive from the chain's unevidenced terminal/displacement steps.",
+        "earlyWarningIndicators": [
+          {
+            "indicator": "AI-attributable creative-job losses in CA entertainment",
+            "threshold": "Guild/BLS data showing net creative-role decline attributable to AI substitution",
+            "dataSource": "IATSE/WGA/SAG-AFTRA employment data; CA EDD entertainment-sector payroll",
+            "currentStatus": "Tool capability and studio adoption Strong; displacement Moderate; entry-pipeline collapse Speculative"
+          },
+          {
+            "indicator": "Entry-level creative-pipeline intake",
+            "threshold": "Sustained decline in entry-level hires/apprenticeships in VFX, writers' rooms",
+            "dataSource": "Guild membership intake; Animation Guild rosters",
+            "currentStatus": "Pipeline collapse is the Speculative terminal step — asserted, not observed"
+          }
+        ],
+        "whatsSalvageable": null,
+        "evidenceLevelBefore": null,
+        "evidenceLevelAfter": null,
+        "checks": {
+          "tieredImpact": null,
+          "whoBenefits": null,
+          "confounderCompleteness": null,
+          "investableInsightStressTest": null,
+          "adjacentInvestmentCheck": null,
+          "investmentLevelSanity": null,
+          "investmentLevelVerification": null,
+          "capitalSourcesAnnotation": null,
+          "endStateFeasibility": null,
+          "dagBuilt": false
+        },
+        "createdAt": "2026-06-14 00:48:38"
+      },
       "impactModel": {
         "addressable_population": {
           "low": 62000,
@@ -10101,7 +10492,42 @@
       "geographyTags": [
         "Global"
       ],
-      "skepticalReview": null,
+      "skepticalReview": {
+        "verdict": "conditional",
+        "reviewer": "claude-opus-4-8 (proactive harm pass, Q6)",
+        "preMortem": null,
+        "whatsBroken": "No full skeptical review run yet; early-warning indicators added proactively per Q6 conservative-harm pass (David 2026-06-13). Indicators derive from the chain's unevidenced terminal/displacement steps.",
+        "earlyWarningIndicators": [
+          {
+            "indicator": "Subgroup performance gap in deployed clinical AI",
+            "threshold": "Audited diagnostic-accuracy gap by race/sex in clinically deployed AI tools",
+            "dataSource": "FDA adverse-event reporting; clinical-AI bias audits; JAMA/Lancet validation studies",
+            "currentStatus": "Non-representative-data risk Strong; realized care-quality disparity Moderate"
+          },
+          {
+            "indicator": "Differential AI-mediated health outcomes",
+            "threshold": "Measured outcome disparity attributable to AI-tool care differences",
+            "dataSource": "CDC health-disparity surveillance; health-system EHR outcome audits",
+            "currentStatus": "Compounding-health-inequality terminal step Speculative — outcome attribution to AI not yet isolated"
+          }
+        ],
+        "whatsSalvageable": null,
+        "evidenceLevelBefore": null,
+        "evidenceLevelAfter": null,
+        "checks": {
+          "tieredImpact": null,
+          "whoBenefits": null,
+          "confounderCompleteness": null,
+          "investableInsightStressTest": null,
+          "adjacentInvestmentCheck": null,
+          "investmentLevelSanity": null,
+          "investmentLevelVerification": null,
+          "capitalSourcesAnnotation": null,
+          "endStateFeasibility": null,
+          "dagBuilt": false
+        },
+        "createdAt": "2026-06-14 00:48:38"
+      },
       "impactModel": {
         "addressable_population": {
           "low": 2000000000,
@@ -12265,7 +12691,42 @@
         "Global",
         "California"
       ],
-      "skepticalReview": null,
+      "skepticalReview": {
+        "verdict": "conditional",
+        "reviewer": "claude-opus-4-8 (proactive harm pass, Q6)",
+        "preMortem": null,
+        "whatsBroken": "No full skeptical review run yet; early-warning indicators added proactively per Q6 conservative-harm pass (David 2026-06-13). Indicators derive from the chain's unevidenced terminal/displacement steps.",
+        "earlyWarningIndicators": [
+          {
+            "indicator": "AI-job-driven housing-cost pressure in CA metros",
+            "threshold": "Rent/price growth in AI hubs measurably exceeding comparable non-AI metros",
+            "dataSource": "Zillow/Redfin metro indices; CA HCD housing data",
+            "currentStatus": "Job concentration and cost pressure Strong; displacement of non-tech residents Moderate"
+          },
+          {
+            "indicator": "Displacement of lower-income residents from AI hubs",
+            "threshold": "Net out-migration of below-median-income households from AI-hub counties",
+            "dataSource": "IRS migration data; ACS county-to-county flows",
+            "currentStatus": "Displacement Moderate; inequality-deepening step Speculative"
+          }
+        ],
+        "whatsSalvageable": null,
+        "evidenceLevelBefore": null,
+        "evidenceLevelAfter": null,
+        "checks": {
+          "tieredImpact": null,
+          "whoBenefits": null,
+          "confounderCompleteness": null,
+          "investableInsightStressTest": null,
+          "adjacentInvestmentCheck": null,
+          "investmentLevelSanity": null,
+          "investmentLevelVerification": null,
+          "capitalSourcesAnnotation": null,
+          "endStateFeasibility": null,
+          "dagBuilt": false
+        },
+        "createdAt": "2026-06-14 00:48:38"
+      },
       "impactModel": {
         "addressable_population": {
           "low": 5000000,
@@ -12857,7 +13318,42 @@
       "geographyTags": [
         "Global"
       ],
-      "skepticalReview": null,
+      "skepticalReview": {
+        "verdict": "conditional",
+        "reviewer": "claude-opus-4-8 (proactive harm pass, Q6)",
+        "preMortem": null,
+        "whatsBroken": "No full skeptical review run yet; early-warning indicators added proactively per Q6 conservative-harm pass (David 2026-06-13). Indicators derive from the chain's unevidenced terminal/displacement steps.",
+        "earlyWarningIndicators": [
+          {
+            "indicator": "Cross-occupation AI-attributable displacement rate",
+            "threshold": "Realized (task-based, not automatability) displacement rising above OECD 9-14% band",
+            "dataSource": "OECD Employment Outlook; BLS displaced-worker surveys",
+            "currentStatus": "Automation capability Strong; net displacement Moderate; widely over-stated by automatability artefacts"
+          },
+          {
+            "indicator": "Displacement concentration among vulnerable populations",
+            "threshold": "Reemployment-gap disparity widening for low-wage/less-educated cohorts",
+            "dataSource": "BLS displaced-worker survey; longitudinal wage records",
+            "currentStatus": "Inequality-widening step Speculative — downstream of an only-Moderate displacement step"
+          }
+        ],
+        "whatsSalvageable": null,
+        "evidenceLevelBefore": null,
+        "evidenceLevelAfter": null,
+        "checks": {
+          "tieredImpact": null,
+          "whoBenefits": null,
+          "confounderCompleteness": null,
+          "investableInsightStressTest": null,
+          "adjacentInvestmentCheck": null,
+          "investmentLevelSanity": null,
+          "investmentLevelVerification": null,
+          "capitalSourcesAnnotation": null,
+          "endStateFeasibility": null,
+          "dagBuilt": false
+        },
+        "createdAt": "2026-06-14 00:48:38"
+      },
       "impactModel": {
         "addressable_population": {
           "low": 300000000,
@@ -13352,7 +13848,48 @@
         "Global",
         "California"
       ],
-      "skepticalReview": null,
+      "skepticalReview": {
+        "verdict": "conditional",
+        "reviewer": "claude-opus-4-8 (proactive harm pass, Q6)",
+        "preMortem": null,
+        "whatsBroken": "No full skeptical review run yet; early-warning indicators added proactively per Q6 conservative-harm pass (David 2026-06-13). Indicators derive from the chain's unevidenced terminal/displacement steps.",
+        "earlyWarningIndicators": [
+          {
+            "indicator": "AV rideshare market share in CA cities",
+            "threshold": ">15% of rideshare trips served by AVs in any major CA market",
+            "dataSource": "CA PUC AV deployment quarterly reports; Waymo/Cruise disclosures",
+            "currentStatus": "Commercial deployment Strong (S1); market-share capture only Moderate"
+          },
+          {
+            "indicator": "Gig driver earnings trend in AV-active markets",
+            "threshold": "Measurable real-earnings decline for human rideshare drivers in SF/LA vs control markets",
+            "dataSource": "CA EDD gig-economy wage data; academic rideshare-earnings studies",
+            "currentStatus": "Decline is Moderate/Speculative; not yet isolated from broader gig-market dynamics"
+          },
+          {
+            "indicator": "Reemployment outcomes for displaced gig drivers",
+            "threshold": "Cohort evidence of prolonged underemployment among ex-rideshare drivers",
+            "dataSource": "CA EDD longitudinal wage records",
+            "currentStatus": "Reemployment barrier is Speculative — asserted, not tracked"
+          }
+        ],
+        "whatsSalvageable": null,
+        "evidenceLevelBefore": null,
+        "evidenceLevelAfter": null,
+        "checks": {
+          "tieredImpact": null,
+          "whoBenefits": null,
+          "confounderCompleteness": null,
+          "investableInsightStressTest": null,
+          "adjacentInvestmentCheck": null,
+          "investmentLevelSanity": null,
+          "investmentLevelVerification": null,
+          "capitalSourcesAnnotation": null,
+          "endStateFeasibility": null,
+          "dagBuilt": false
+        },
+        "createdAt": "2026-06-14 00:48:38"
+      },
       "impactModel": {
         "addressable_population": {
           "low": 800000,
@@ -13944,7 +14481,42 @@
       "geographyTags": [
         "California"
       ],
-      "skepticalReview": null,
+      "skepticalReview": {
+        "verdict": "conditional",
+        "reviewer": "claude-opus-4-8 (proactive harm pass, Q6)",
+        "preMortem": null,
+        "whatsBroken": "No full skeptical review run yet; early-warning indicators added proactively per Q6 conservative-harm pass (David 2026-06-13). Indicators derive from the chain's unevidenced terminal/displacement steps.",
+        "earlyWarningIndicators": [
+          {
+            "indicator": "Net CA tech-sector employment",
+            "threshold": "Sustained net tech-employment decline attributable to AI automation vs macro cycle",
+            "dataSource": "BLS QCEW (CA tech NAICS); CA EDD",
+            "currentStatus": "Headcount reduction Moderate; CA concentration Moderate; AI-attribution not isolated from 2023-25 layoffs"
+          },
+          {
+            "indicator": "Tech-dependent CA tax-revenue trend",
+            "threshold": "Measurable erosion of income/cap-gains revenue traceable to tech job losses",
+            "dataSource": "CA Legislative Analyst's Office revenue reports",
+            "currentStatus": "Revenue-erosion and broader-shock steps Speculative — downstream projections"
+          }
+        ],
+        "whatsSalvageable": null,
+        "evidenceLevelBefore": null,
+        "evidenceLevelAfter": null,
+        "checks": {
+          "tieredImpact": null,
+          "whoBenefits": null,
+          "confounderCompleteness": null,
+          "investableInsightStressTest": null,
+          "adjacentInvestmentCheck": null,
+          "investmentLevelSanity": null,
+          "investmentLevelVerification": null,
+          "capitalSourcesAnnotation": null,
+          "endStateFeasibility": null,
+          "dagBuilt": false
+        },
+        "createdAt": "2026-06-14 00:48:38"
+      },
       "impactModel": {
         "addressable_population": {
           "low": 186000,
@@ -14289,7 +14861,48 @@
       "geographyTags": [
         "California"
       ],
-      "skepticalReview": null,
+      "skepticalReview": {
+        "verdict": "conditional",
+        "reviewer": "claude-opus-4-8 (proactive harm pass, Q6)",
+        "preMortem": null,
+        "whatsBroken": "No full skeptical review run yet; early-warning indicators added proactively per Q6 conservative-harm pass (David 2026-06-13). Indicators derive from the chain's unevidenced terminal/displacement steps.",
+        "earlyWarningIndicators": [
+          {
+            "indicator": "Junior/entry-level software hiring rate, California",
+            "threshold": "Sustained >20% YoY decline in entry-level SWE postings beyond macro tech-cycle",
+            "dataSource": "Lightcast / LinkedIn Economic Graph; CompTIA tech jobs report",
+            "currentStatus": "Hiring reduction Moderate; not isolated from 2023-25 tech contraction"
+          },
+          {
+            "indicator": "CS enrollment / pipeline trajectory",
+            "threshold": "Multi-year decline in CS degree completions tied to job-prospect signals",
+            "dataSource": "NCES IPEDS; CRA Taulbee Survey",
+            "currentStatus": "Pipeline contraction Speculative — forward-looking, not observed"
+          },
+          {
+            "indicator": "Senior-developer shortage signal",
+            "threshold": "Rising unfilled-senior-role duration attributable to thinned junior pipeline",
+            "dataSource": "Lightcast time-to-fill; BLS JOLTS (CA)",
+            "currentStatus": "Long-term senior gap Speculative — a multi-year projection with no current signal"
+          }
+        ],
+        "whatsSalvageable": null,
+        "evidenceLevelBefore": null,
+        "evidenceLevelAfter": null,
+        "checks": {
+          "tieredImpact": null,
+          "whoBenefits": null,
+          "confounderCompleteness": null,
+          "investableInsightStressTest": null,
+          "adjacentInvestmentCheck": null,
+          "investmentLevelSanity": null,
+          "investmentLevelVerification": null,
+          "capitalSourcesAnnotation": null,
+          "endStateFeasibility": null,
+          "dagBuilt": false
+        },
+        "createdAt": "2026-06-14 00:48:38"
+      },
       "impactModel": {
         "addressable_population": {
           "low": 69000,
@@ -14888,7 +15501,42 @@
       "geographyTags": [
         "Global"
       ],
-      "skepticalReview": null,
+      "skepticalReview": {
+        "verdict": "conditional",
+        "reviewer": "claude-opus-4-8 (proactive harm pass, Q6)",
+        "preMortem": null,
+        "whatsBroken": "No full skeptical review run yet; early-warning indicators added proactively per Q6 conservative-harm pass (David 2026-06-13). Indicators derive from the chain's unevidenced terminal/displacement steps.",
+        "earlyWarningIndicators": [
+          {
+            "indicator": "Peer-review screening failure rate for fabricated content",
+            "threshold": "Rising share of fabricated papers passing peer review undetected",
+            "dataSource": "STM Integrity Hub; COPE; Retraction Watch",
+            "currentStatus": "Fabrication-cost reduction Moderate; review-overwhelm Speculative"
+          },
+          {
+            "indicator": "Isolated AI-fabrication effect on trust in research institutions",
+            "threshold": "Any study isolating AI-fabrication-attributable institutional-trust decline",
+            "dataSource": "Pew/Wellcome global science-trust monitors",
+            "currentStatus": "Terminal trust-erosion step rated None — zero attribution evidence"
+          }
+        ],
+        "whatsSalvageable": null,
+        "evidenceLevelBefore": null,
+        "evidenceLevelAfter": null,
+        "checks": {
+          "tieredImpact": null,
+          "whoBenefits": null,
+          "confounderCompleteness": null,
+          "investableInsightStressTest": null,
+          "adjacentInvestmentCheck": null,
+          "investmentLevelSanity": null,
+          "investmentLevelVerification": null,
+          "capitalSourcesAnnotation": null,
+          "endStateFeasibility": null,
+          "dagBuilt": false
+        },
+        "createdAt": "2026-06-14 00:48:38"
+      },
       "impactModel": {
         "addressable_population": {
           "low": 2500000,
@@ -16282,6 +16930,7 @@
         "reviewer": "claude-opus-4-8 (skeptic pass, isolated stance)",
         "preMortem": "Assume total failure: emulators are distillers, not discoverers. Neural subgrid parameterizations learn spurious non-physical correlations that destabilize coupled climate runs, and the closures that work merely reproduce behavior already present in the expensive storm-resolving simulations they were trained on — the simulation, not the AI, holds the physics. \"New earth-science discovery\" never materializes as a mechanism the community adopts as novel; AI stays a cheaper, faster surrogate of known physics.",
         "whatsBroken": "The discovery endpoint breaks on a reproduction-vs-discovery gap identical in shape to symbolic regression: ML subgrid closures are learned FROM expensive storm-resolving simulations, so what looks like AI \"process understanding\" is often the training simulation distilled — the physics lives in the sim, not the network. Worse, NN parameterizations demonstrably learn spurious non-physical correlations that destabilize coupled climate runs, undermining both insight and deployment, and emulators degrade on extremes/out-of-distribution states exactly where new mechanisms would matter. No new earth-science mechanism is yet uniquely attributable to an AI emulator. Reading the chain as \"AI is discovering new earth science\" overclaims.",
+        "earlyWarningIndicators": null,
         "whatsSalvageable": "Steps 1-2 are real: hybrid emulators reproduce genuine dynamical processes (geostrophic balance, tropical waves, eddy-mean-flow) at a fraction of the compute, and equation-discovery + causally-informed DL already produce interpretable, physically-consistent closures — a real step beyond black-box emulation. The fundable action (interpretable/causal closure methods + physical-consistency/stability validation to separate discovery from reproduction) is specific and survives Check 3. Major rating is the honest ceiling for a process-discovery direction whose new-mechanism payoff is still emerging.",
         "evidenceLevelBefore": "Strong",
         "evidenceLevelAfter": "Speculative",
@@ -16594,6 +17243,7 @@
         "reviewer": "claude-opus-4-8 (skeptic pass, isolated stance)",
         "preMortem": "Assume total failure: AI is a triage instrument, not a discoverer. It re-finds known object classes faster while the genuinely new astrophysics comes from the survey hardware and human theorists. Anomaly detectors flood astronomers with candidates, but spectroscopic follow-up capacity (the true bottleneck) does not scale, so the anomalies that would be new physics are never confirmed. \"New astrophysics attributable to AI\" never gets isolated from the telescope.",
         "whatsBroken": "The step-4 \"New Astrophysics\" terminal is overclaimed if read as \"AI discovers new laws\": AI is the triage/discovery instrument, and the deepest results still require survey hardware, spectroscopic confirmation, and human theory — attribution to AI specifically is contested. The spectroscopic-follow-up bottleneck caps how many anomalies become confirmed discoveries, and ML selection effects bias which objects surface. These limit the terminal claim.",
+        "earlyWarningIndicators": null,
         "whatsSalvageable": "Steps 1-2 are unusually strong for a science ToC: AI is the ONLY feasible triage at LSST scale and has already delivered CONFIRMED discoveries (69 exoplanets, autonomous SN follow-up). The Major discovery rating is well-supported — a previously-unanswerable class of survey-scale population and rare-event questions becomes answerable. Investable action (fund follow-up + label/benchmark infrastructure, not more classifiers) is specific and addresses the binding confounder. Passes.",
         "evidenceLevelBefore": "Strong",
         "evidenceLevelAfter": "Moderate",
@@ -16907,6 +17557,7 @@
         "reviewer": "skeptic-subagent",
         "preMortem": "Assume this chain delivered zero measurable gain in scientific trustworthiness. Why was it always doomed? Because it solved the wrong problem. The reproducibility crisis is not a pipetting problem — it is an incentive problem. Scientists selectively report, p-hack, HARK, and chase publications because that is what careers reward; Baker 2016 (n=1,576) put selective reporting (66%) and pressure to publish at the top of the causal list, with manual execution error nowhere near it. You can robot-log every action perfectly and the literature stays just as untrustworthy, because the dishonesty and motivated reasoning happen at the analysis, reporting, and publication layers that no robot touches. Worse, the flagship demo (A-Lab) was itself shown to have reproduced confident error — ~0 of 41 'novel' compounds were genuinely new — so automation can manufacture trustworthy-looking falsehoods at scale. And even where it works, it works only in automatable wet-lab chemistry/materials; the fields with the worst trust problems (psychology, economics, much preclinical biology) are statistical and conceptual, outside robotic reach. The chain is Strong at the front, irrelevant in the middle, and speculative-to-untested at the end.",
         "whatsBroken": "SKEPTICAL REVIEW — WHAT'S BROKEN. The chain solves the wrong problem. (1) Step 3 (None): mechanical reproducibility does not fix the reproducibility crisis because the crisis is incentive-driven — selective reporting (66%, Baker 2016 n=1,576), pressure to publish, p-hacking, HARKing — all downstream of and untouched by automation. Robot-logging every action leaves the literature exactly as untrustworthy. AI changes this: No. (2) Chain-negating confounder confirmed: automation amplifies confident error. The A-Lab reanalysis (Leeman/Palgrave/Schoop, ChemRxiv 2024) found ~0 of 41 'novel' compounds genuinely new because automated XRD/Rietveld characterization was novice-level — automation reproduced and scaled an error, manufacturing false trust. The mechanism meant to deliver the end state can invert its sign. (3) Step 4 (Speculative): no measured or attributable link from automation to population-level scientific trustworthiness; the evidence base is confined to automatable wet-lab chemistry/materials, while the worst trust problems (psychology 46% replication, economics, much preclinical biology) are statistical/conceptual and outside robotic reach. AI-scientist agents (Sakana) at the writeup layer were independently shown to degrade quality (shallow lit review, ~5 citations/paper, automation bias). (4) The original investable insight's central claim — that automation-native replication infrastructure is 'essentially unfunded' — is false: Schmidt Futures' 2022 Bioautomation Challenge, DARPA SD2 (Strateos), and Carnegie Mellon institutional adoption already fund exactly this. The Strong evidence at Steps 1–2 is real but beside the point: it buys throughput and procedural reproducibility, not trustworthiness.",
+        "earlyWarningIndicators": null,
         "whatsSalvageable": "SKEPTICAL REVIEW — WHAT'S SALVAGEABLE (secondary). One bet survives: automation-native REPLICATION infrastructure — funding cloud labs and autonomous platforms to re-execute high-impact published results, with AI characterization/QC explicitly validated against expert ground truth (directly targeting the A-Lab failure mode). This is the only formulation that (a) addresses the binding confounder it can reach rather than the one it cannot, and (b) tests, rather than assumes, whether automation raises independent replication rates. It is correctly scoped at under-$100M total adjacent capital, so there is room for additional patient philanthropic/NSF/DOE money. BUT it must be framed as 'the map validates what informed capital (Schmidt Futures, DARPA, Astera/FAS) already sees,' not as a neglected discovery. It does not rescue the trustworthiness end state — it only tests one narrow measurable proxy. Tiering: Promising — longer road (real signal, but the headline claim breaks and the salvage is a measurement bet, not a fundable fix for the crisis).",
         "evidenceLevelBefore": "None",
         "evidenceLevelAfter": "None",
@@ -17284,6 +17935,7 @@
         "reviewer": "skeptic-subagent",
         "preMortem": "This chain failed because it confused 'I can read the literature faster' with 'science moves faster.' Literature review was never the rate-limiting step in any empirical field; experiments, instrument time, recruitment, replication and peer review are, and an LLM that summarizes papers in seconds touches none of them (Amdahl ceiling). Worse, the same tool that accelerated synthesis flooded the literature with fabricated citations (12-fold rise in PMC by early 2026), so the net effect on validated discovery was plausibly negative. The one RCT that ever claimed a discovery speedup was fraudulent and disavowed by MIT. What got funded was a productivity-theater layer of search wrappers selling time-saved on a sub-task nobody's throughput was bottlenecked on, while no one measured the only thing that mattered, because that measurement takes years and ships no product.",
         "whatsBroken": "The chain's headline promise, accelerated DISCOVERY, rests on two unproven causal leaps that AI accuracy cannot fix. S2->S3 hits an Amdahl ceiling: literature review is a small slice of empirical research-cycle time, so even a 10x review speedup barely moves end-to-end throughput; no study isolates the synthesis->throughput effect. S3->S4 has zero credible causal evidence: the one supporting RCT was fraudulent and disavowed, and the countervailing 'volume is not discovery' pattern suggests faster output may flatten novelty. Worst, the chain-negating confounder (citation fabrication) means the very tool that speeds synthesis is contaminating the literature at a 12-fold-rising rate, so 'faster' may mean 'faster injection of error,' flipping the chain's sign. The terminal claim is also barely attributable to AI given all the confounding factors in discovery rate. Reading Step 1's Strong rating as 'AI synthesis is reliable' is a category error the linear chain invites, Strong holds ONLY for screening speed/recall, not for output faithfulness.",
+        "earlyWarningIndicators": null,
         "whatsSalvageable": "The S1->S2 sub-chain is real and Large for the review-task population: AI screening at human-comparable recall (validated, multi-domain, Cochrane) genuinely compresses the review/synthesis phase. That is a defensible, already-funded efficiency win, but it is NOT the chain's stated ambition (accelerated discovery) and needs no new capital. The genuinely investable element is the measurement insight: a pre-registered evaluation of the full causal chain (full-cycle time-motion + longitudinal validated-discovery/retraction tracking + open faithfulness benchmarks) targets exactly the unfunded steps 3-4, survives the adjacent-investment check (<$100M on measurement), and would settle whether this is acceleration or productivity theater. It is fundable but long-horizon (Needs Evidence + Time), so 'research-complete / promising thesis,' not 'investment-ready.'",
         "evidenceLevelBefore": "Strong",
         "evidenceLevelAfter": "Strong",
@@ -17613,6 +18265,7 @@
         "reviewer": "skeptic-subagent",
         "preMortem": "Written before reading the chain narrative. This chain fails because AI's leverage is real only at the very first step (cheap candidate generation) and leaks out completely across a long, non-AI-constrained pipeline. Predicting a stable structure is not the same as making it, and the published independent critiques say most predictions are trivial variants of known compounds, so step 1's output may never feed steps 2-5. Even granting a perfect new material, the lab-to-grid lag is 10-20+ years while the emissions clock demands a 43% cut by 2030 — the timelines do not overlap, so faster discovery cannot move policy-relevant emissions. The actual emissions bottleneck is the deployment system (interconnection queues, transmission, permitting), which AI materials discovery does not touch. And the discovery layer everyone wants to fund is already drowning in >$1.3B of VC, so the headline 'fund AI materials discovery for climate' is both mis-targeted and redundant.",
         "whatsBroken": "The chain borrows the moral weight of an emissions endpoint it cannot reach. Pure critique, no hedging: (1) AI's real leverage is confined to S1 (candidate generation); the Strong rating belongs to a research-acceleration capability, not to emissions. (2) S1→S2 is asserted, not demonstrated: the strongest published independent assessment (Cheetham & Seshadri 2024) finds scant evidence GNoME compounds are simultaneously novel, credible, and useful, and the A-Lab re-analysis found its products largely not new — so the front of the chain may never connect to the back. (3) S4 has NO evidence: not one AI-discovered material has been commercialized into a clean-energy product; the claim is assumed. (4) The lab-to-grid lag (10-20+ yr, some sources 20-50) is structurally longer than the 2030 emissions clock — discoveries made now cannot move the emissions target the chain invokes, so the headline causal claim is timeline-incoherent. (5) The emissions bottleneck is the deployment system (interconnection queues — 112 GW withdrew in 2024 — transmission, permitting), which AI materials discovery does not touch; better materials are neither necessary nor sufficient. (6) The discovery layer the headline implies funding is already >$1.3B-funded by VC, so the naive 'fund AI materials discovery for climate' thesis is both mis-targeted and redundant. (7) AI's own load growth (C5) may offset the grid decarbonization the chain claims to enable. A hostile domain expert would say: real materials-science progress, zero demonstrated climate attribution.",
+        "earlyWarningIndicators": null,
         "whatsSalvageable": "After the full critique: one defensible, fundable insight survives, but only when stripped of the emissions framing. The synthesizability + characterization + qualification COMMONS — shared open synthesizability benchmarks, public characterization infrastructure, and accelerated battery/solar qualification testbeds — is a genuine public-good gap that VC structurally under-supplies because the payback horizon is too long (verified: the >$1.3B flood is all at the discovery/autonomous-synthesis layer, none at the open commons). A $50-200M philanthropic/government 'make-test-qualify' program attacks the S2 evidence gap and the S4 qualification interface, the two places the chain actually breaks that money can address. Its honest payoff is faster, more-reliable materials qualification (Large value for the materials-research and clean-energy-manufacturing communities), NOT measurable near-term emissions reduction. Signal: Promising — longer road. Not Ready to Fund, because the achievable payoff is research/infrastructure acceleration on a long horizon, not the climate endpoint, and the primary gap mixes evidence with patient capital.",
         "evidenceLevelBefore": "None",
         "evidenceLevelAfter": "None",
@@ -18087,6 +18740,7 @@
         "reviewer": "skeptic-subagent",
         "preMortem": "Assume this chain delivered no measurable impact. It failed because it conflated two incommensurable questions: (1) can AI do research-grade math, and (2) does more verified math measurably strengthen science. The first got resolved by benchmark wins that don't translate to open-ended theory-building; the second was never measurable at all. The chain leaned on 'stronger foundations for science' as its payoff, but that end-state has a multi-decade lag and no metric isolating mathematics', let alone AI-math's, contribution from compute, funding, instrumentation, and human theory. So the realized impact stayed a narrow productivity gain for ~80k mathematicians who mostly don't even use proof assistants, while the headline ambition remained unattributable forever. Funders who backed it for the 'foundations of science' story got a verification-tooling bet dressed up as a civilizational one.",
         "whatsBroken": "1) END STATE IS UNATTRIBUTABLE (Step 5, None). 'Stronger foundations for science' has no metric, a multi-decade lag, and is multi-causal — it can never be measured or credited to AI math. This is a measurement impossibility, not a data gap, and no study fixes it. The chain's entire Large/Transformational ambition lives here and is unfundable. 2) VERIFICATION != DISCOVERY (Step 4, Speculative). Formal verification raises rigor of already-known results; it does not generate the new mathematics science needs. The 'more verified math -> better science' link is plausible-but-untested at the level of scientific outcomes. 3) THE INVESTABLE INSIGHT'S FACTUAL ANCHOR IS STALE AND FALSIFIED. It pitched funding open autoformalization tooling + mathlib-scale libraries 'vs. the existing ~$9.2M fund,' but that fund is now $18M (Sept 2025) with $5M to Lean FRO and $5M to Mathlib doing exactly that work, plus the AI for Math Initiative and an Imperial donation — the tooling layer is already funded. 4) ADOPTION BOTTLENECK (C3). Most working mathematicians do not use proof assistants; AI does not remove the human/cultural cost, capping how much verified math reaches the literature. The full chain as written — IMO gold all the way to the foundations of science — does not deliver investable guidance; only the trimmed verification+research-transfer sub-chain does.",
+        "earlyWarningIndicators": null,
         "whatsSalvageable": "The Steps 1->3 verification-and-research-transfer sub-chain is real and, at review-time, stronger than the researcher rated it: Step 3 rises Speculative->Moderate on independently-verified evidence (GPT-5.4 Pro 38% FrontierMath Tier 4; Epoch AI-verified open-problem solve unsolved since 2019; AlphaEvolve 23/67 peer-reviewed, arXiv 2511.02864 with Tao). The salvageable, fundable core is NOT the tooling (already funded) and NOT 'foundations for science' (unattributable), but the ONE missing piece: independent longitudinal/RCT-style measurement of whether AI assistance accelerates OPEN research-math productivity (theory-building, literature synthesis) versus merely solving well-posed problems — the C1 question. That is sub-$100M, has no current owner, and would tell funders whether the heavily-funded capability bets reach real research. Promising thesis, but the chain stays research-complete: the insight had to be rewritten down to a study, and the end-state remains unattributable, so it does not clear the investment-ready bar.",
         "evidenceLevelBefore": "None",
         "evidenceLevelAfter": "None",
@@ -18545,6 +19199,7 @@
         "reviewer": "skeptic-subagent",
         "preMortem": "Assume the chain delivered no measurable impact. It failed because AI solved the wrong problem: structure prediction (S1) was genuinely solved, but a static apo fold is not a binding-competent active-site pocket, an affinity, or a clinical outcome — so the Strong evidence at the front never propagated past S2. The chain's real bottleneck — Phase II/III clinical efficacy — is biology-limited and is exactly the part AI discovery does not touch; faster, cheaper candidates piled up at the same ~40% Phase II wall (Recursion's REC-994 discontinued May 2025 is the canonical failure). The flattering Phase I numbers were survivorship: a tiny (n=24), recent, sponsor-selected cohort measuring drug-like chemistry, not efficacy. And because incumbent pharma already spends ~$288B/yr, any approvals that did appear could not be attributed to AI without a counterfactual nobody ran. By June 2026, zero AI-discovered drugs are FDA-approved and the first is only projected for 2027-2028 — the terminal claim was always a forecast dressed as a result.",
         "whatsBroken": "1) The chain's only Strong link (S1, structure prediction) is severed from the rest by confounder C1: a predicted apo fold is not a binding-competent holo pocket. Karelina et al. 2023 show docking to AlphaFold models is no better than homology models and far worse than experimental holo structures. The 'AlphaFold solved it' headline is true for basic biology and nearly irrelevant to the drug-APPROVAL endpoint the ToC claims. The S1->S2 transition is therefore Speculative, not a smooth hand-off. 2) The terminal step S5 ('more approved treatments') is rated None and the rating is correct: as of June 2026 zero AI-discovered drugs are FDA-approved (first projected 2027-2028), no Phase III efficacy readout has confirmed better outcomes, and Recursion's lead REC-994 was DISCONTINUED in May 2025 after long-term data failed to confirm efficacy. The endpoint is assumed, not tested. 3) The flattering Phase I success number (80-90%, n=24) that makes the chain look survivable is survivorship/selection bias (C3) measuring drug-like CHEMISTRY, not EFFICACY — and it reverts to the historic ~40% at Phase II, the biology wall AI does not touch. 4) The chain is biology-limited where it claims to be discovery-limited: the rate-limiting cost of drug development is clinical efficacy and translational failure (C2), the one part faster AI discovery cannot accelerate. 5) Attribution is structurally impossible against the ~$288B/yr incumbent-R&D counterfactual (C4) — even a future approval cannot be credited to AI without a matched comparator nobody is running. The Transformational impact_scale is therefore unearned; achievable impact is Large at best, and only for the discovery-acceleration sub-story (S1 + S3), benefiting pharma/VC, not yet patients.",
+        "earlyWarningIndicators": null,
         "whatsSalvageable": "The discovery-acceleration middle of the chain is real and Large: S1 (structure prediction, Strong) plus S3 (faster time-to-candidate, Moderate; Insilico Rentosertib target->Phase IIa in ~2.5yr, >173 programs in clinical development) constitute a defensible, narrower ToC — 'AI compresses the discovery PHASE' — that does not depend on the broken S4/S5 endpoint. The investable insight survives Check 3 intact and is unusually well-targeted: an independent, prospective efficacy-benchmarking registry ('J-PAL for AI drug discovery') with matched conventional comparators directly addresses C2, C3, and C4 simultaneously, and open holo/protein-ligand datasets address C1. This is a genuine public-goods evidence gap that ~$3.8B/yr of VC and ~$288B/yr of pharma R&D structurally will NOT fill, because no commercial sponsor is incentivized to fund evidence that could kill its own pipeline. A $50-150M philanthropic/public consortium is the fundable action. It is Needs Evidence + Time, not Ready-to-fund — it can prove or kill the chain, not complete it.",
         "evidenceLevelBefore": "None",
         "evidenceLevelAfter": "None",
@@ -18955,6 +19610,7 @@
         "reviewer": "skeptic-subagent",
         "preMortem": "Assume the chain delivers no measurable disaster resilience. It failed because the project mistook a forecast-skill achievement for a resilience achievement. AI cheaply reproduced medium-range NWP skill, but the deaths-and-damage outcome is governed by the last mile — whether a warning reaches an exposed person and triggers protective action — which is institutional, not computational. The ~2B uncovered people in the Global South stayed uncovered because dissemination channels, warning authority, and response capacity did not exist, and a better model upstream changed none of that. Worse, AI's skill advantage is weakest on the tail events (peak cyclone intensity, gray-swan storms) that actually cause losses, and no one could ever isolate AI's marginal lives-saved from conventional NWP's, so the headline claim was unfalsifiable from the start.",
         "whatsBroken": "1) The chain conflates a forecast-skill achievement with a resilience achievement. S1-S3 (AI -> cheap skilful forecasts -> agency adoption) are technical and real, but the deaths-and-damage outcome is set by the last mile (S4->S5), which is institutional and AI-irrelevant. Documented disasters (Luxembourg 2021 NHESS 2026; Southern Africa Jan-2026) had accurate forecasts that failed at the procedural warning step. Confounder C1 is chain-negating. 2) Step 5's AI-specific lives-saved claim is not Speculative but unmeasured-and-near-unmeasurable: the AI-vs-NWP counterfactual is not isolable in field outcomes, governance independently predicts the outcome, and AI's skill edge is weakest on the loss-driving tail events. Downgrade Speculative -> None. 3) AI's headline skill (Strong) is averaged over routine targets; on the extreme intensities and gray-swan storms that drive losses, AI underpredicts and physics models still win (PNAS 2025, Science Advances 2025). 4) ERA5/ECMWF training circularity means 'AI beats NWP' is really 'AI cheaply distills NWP' -- AI has not removed dependence on the physics observation/assimilation backbone. 5) The chain's transformational ambition (resilience for the ~2B uncovered, predominantly Global-South flood- and cyclone-exposed populations) lives entirely in the non-AI sub-system; the AI sub-chain terminates in value for already-served rich-country met services.",
+        "earlyWarningIndicators": null,
         "whatsSalvageable": "The tiered structure is genuinely investable if framed honestly. The AI forecast layer (S1-S3) delivers Large impact for met services and commercial users -- real but already heavily funded, so low marginal leverage. The high-leverage, genuinely under-invested step is the last mile: EW4All dissemination (pillar 3) and response capacity (pillar 4) plus locally fine-tuned open models (Anemoi/Aurora) for African and SIDS met services, explicitly serving Global-South flood- and cyclone-exposed populations. A ~$100M-$500M philanthropic/development-bank pool here buys more avoided deaths per dollar than any additional global model -- and crucially it addresses the chain-negating confounder, not an evidence gap. A second, cheaper action targets the attribution confounder: a quasi-experimental (event-based difference-in-differences) evaluation isolating whether AIFS adoption changes warning OUTCOMES, not skill metrics. The investable story is the last mile, not the model.",
         "evidenceLevelBefore": "Speculative",
         "evidenceLevelAfter": "None",
@@ -19413,6 +20069,32 @@
         "reviewer": "skeptic-subagent",
         "preMortem": "Written from a hostile-domain-expert prior on the claim title before crediting the chain's framing. This harm chain fails to materialize as feared because the feared end-state (collapse of trust in science) is driven by forces that have nothing to do with AI: the only measured trust decline (Pew 87%->73%) is attributed to political polarization and COVID, and Republicans show both the steepest fall and the fastest recovery. AI fraud rides as a rhetorical rider on a polarization story it did not cause. Meanwhile the literature has always had fraud (paper mills predate LLMs), and the integrity apparatus -- peer review, retraction, image forensics, the STM Integrity Hub -- is scaling in lockstep, so visible self-correction may *reinforce* trust rather than erode it. The headline contamination numbers conflate legitimate AI language-polishing and better back-catalogue detection with genuine new fraud, inflating an AI-attributable harm that, once isolated, is far smaller than the alarm suggests. The chain measures a real contamination phenomenon and then asserts -- without any isolating evidence -- a trust-collapse it cannot connect to AI.",
         "whatsBroken": "1. THE TERMINAL LINK IS SEVERED, NOT WEAK (S4). The chain ends in 'eroded scientific trust,' but the only measured trust decline is attributed by Pew/PNAS to political polarization and COVID -- Republicans show the steepest drop AND the fastest recovery, a partisan signal AI fraud cannot explain. No study isolates an AI-fraud trust effect. The feared end-state is connected to the measured harm by assertion, not evidence. Step 4 stays Speculative; the harm-as-feared (trust collapse) is unestablished. 2. THE CHAIN-NEGATING DAMPER IS UNRESOLVED IN THE HARM'S FAVOR (C1). Scientific self-correction -- peer review, retraction, the STM Integrity Hub (~125k papers/mo, ~1k intercepts/mo), the detector industry -- may quarantine fraud faster than it accumulates, and visible correction can *raise* trust. Whether the apparatus scales faster than the fraud is unmeasured (detectors flag <50% of retracted papers), so the harm's propagation is not established to outrun its own correction. 3. THE FRONT IS OVER-COUNTED (C4, C5). The Strong-looking S2 numbers conflate AI-fabricated fraud with legitimate AI language-polishing (the 13.5% figure is mostly honest polishing) and with better back-catalogue detection (the retraction surge is partly more looking, not more fraud). The AI-fraud-attributable fraction is not isolated -- which is exactly why S2 keeps gap=1 despite Strong evidence on the phenomenon. Net: the chain reliably demonstrates CONTAMINATION (Large, achievable) but does not demonstrate the TRUST-COLLAPSE it is named for.",
+        "earlyWarningIndicators": [
+          {
+            "indicator": "AI-fraud-attributable retraction share",
+            "threshold": ">25% of annual retractions attributable to AI-fabricated (not language-polished) content",
+            "dataSource": "Retraction Watch Database; COPE retraction reason coding",
+            "currentStatus": "Retraction surge documented but AI-fabricated fraction not isolated (conflated with honest AI polishing); <50% of retracted papers flagged by detectors"
+          },
+          {
+            "indicator": "Integrity-screening intercept rate vs submission volume",
+            "threshold": "Intercepts/month falling as a share of flagged submissions (apparatus losing the race)",
+            "dataSource": "STM Integrity Hub monthly stats",
+            "currentStatus": "~125k papers/mo screened, ~1k intercepts/mo; whether screening scales faster than fraud is unmeasured"
+          },
+          {
+            "indicator": "Isolated AI-fraud effect on professional/public trust in science",
+            "threshold": "Any peer-reviewed study isolating an AI-fraud-attributable trust decline (net of polarization/COVID confounds)",
+            "dataSource": "Pew Research science-trust series; PNAS trust studies",
+            "currentStatus": "Zero studies isolate AI-fraud trust effect; measured decline attributed to political polarization and COVID"
+          },
+          {
+            "indicator": "Citations of known-fabricated papers in downstream work",
+            "threshold": "Rising count of citations to retracted/fabricated AI-generated papers in systematic reviews and guidelines",
+            "dataSource": "Scopus/Web of Science citation tracking of Retraction Watch entries",
+            "currentStatus": "Contamination demonstrated (Large, achievable); downstream-corruption magnitude not yet quantified"
+          }
+        ],
         "whatsSalvageable": "The front sub-chain S1->S2->S3 is a defensible, well-evidenced CONTAMINATION harm at Large achievable severity: AI cheapens fraud (Strong, demonstrated), contamination is measurably in the literature (Strong on the phenomenon), and it persists/propagates because detectors catch <50% of retracted work (Moderate). For a harm map, the investable insight is what most reduces the harm, and here it is strong and specific: scale the STM Integrity Hub into a universal, open, audited pre-publication provenance/screening layer AND fund an independent randomized evaluation of detector real-world catch rate (a genuine Needs-Evidence gap, well under $100M, not redundant with the generative-AI billions). That insight attacks the achievable harm at S2/S3/S4 simultaneously. What is NOT salvageable is the trust-erosion endpoint as a measured AI effect -- it should be reframed as the contamination harm plus a hypothesized, unmeasured trust risk, not a demonstrated one. Hence conditional, not pass: the harm is real and fundable to mitigate at the front, but the chain's stated terminal claim is counter-attributed.",
         "evidenceLevelBefore": "Speculative",
         "evidenceLevelAfter": "Speculative",
@@ -19822,6 +20504,7 @@
         "reviewer": "claude-opus-4-8 (skeptic pass, isolated stance)",
         "preMortem": "Assume total failure: a wiring diagram is not understanding. Connectomes are static snapshots that omit neuromodulation, dynamics, and plasticity, so \"function from wiring\" stalls — the fly connectome is a beautiful map that explains little behavior on its own. Scaling to the human brain (exabyte, orders beyond mouse cortex) hits EM-throughput, storage, and proofreading walls that AI segmentation only partly relieves. The human circuit-level-understanding endpoint stays a generation away.",
         "whatsBroken": "The endpoint breaks on two fronts. Step 4: a static connectome does not determine function — neuromodulation, dynamics, and plasticity are not in the wiring diagram, so \"circuit-level understanding\" from connectomics alone is an open problem, not a delivered result. Step 3: human connectomics is exabyte-class, orders of magnitude beyond the mouse-cortex cubic millimetre, and AI segmentation remains error-prone enough to need heavy human proofreading at petascale. The human-understanding terminal is a long-horizon aspiration, and reading the chain as \"AI will understand the human brain\" overclaims.",
+        "earlyWarningIndicators": null,
         "whatsSalvageable": "Step 1 is a landmark: AI segmentation made complete connectomes (FlyWire, MICrONS) real — a genuinely new observable that did not exist before, supporting the Major rating. Step 2 shows real function-from-structure inference at small scale. The fundable actions (AI proofreading toward human accuracy; petascale-to-exascale infrastructure; connectome+activity fusion) are specific and address the binding confounders, surviving Check 3 without collapsing to \"monitor\".",
         "evidenceLevelBefore": "Strong",
         "evidenceLevelAfter": "Speculative",
@@ -20135,6 +20818,7 @@
         "reviewer": "claude-opus-4-8 (skeptic pass, isolated stance)",
         "preMortem": "Assume total failure: there is no accessible new physics at LHC energies, so however sharp the search, anomaly detection finds nothing — AI cannot manufacture a signal nature does not provide. Simulation surrogates save compute but introduce fidelity/tail-mismodeling risks that physicists must validate against Geant4 anyway, capping the analysis value of the speedup. The \"new-physics sensitivity\" gain stays incremental and never converts into a discovery.",
         "whatsBroken": "The terminal claim breaks on a confounder AI cannot touch: model-independent ML searches have run for years and found NO new physics — BSM searches remain null, and nature may simply offer nothing at LHC energies. Anomaly detection also conflates \"statistically anomalous\" with \"new physics\" (backgrounds, look-elsewhere), and surrogate simulators carry tail-fidelity risk that must be cross-checked against Geant4, eroding the headline speedup for analysis use. So the chain delivers a sharper, cheaper search of the SAME question, not a discovery — Incremental, not Foundational.",
+        "earlyWarningIndicators": null,
         "whatsSalvageable": "Steps 1-2 are genuinely strong operational wins: ~10^5 simulation speedup is decisive for HL-LHC feasibility, and deployed model-independent anomaly detectors broaden search coverage. The fundable actions (surrogate-fidelity QA + standardized AD/background benchmarks) are specific, feasible within collaborations, and survive Check 3 without collapsing to \"monitor\". The Incremental rating is the honest ceiling: real acceleration of an existing search program.",
         "evidenceLevelBefore": "Strong",
         "evidenceLevelAfter": "Moderate",
@@ -20432,6 +21116,7 @@
         "reviewer": "skeptic-subagent",
         "preMortem": "Assume this mitigation completely fails to preserve trust. It failed because it is a detection-based defense against an adaptive generator: the same diffusion models that fabricate science strip the watermarks and rewrite the tortured phrases meant to catch them, so every detector edge is temporary and the mitigation decays at the threat's pace. It failed because it existed only on paper — data/code mandates and image screening were declared by a handful of elite publishers and ignored by the long tail, so 'detectable in principle' never became 'detected in practice' (~20% of mandated data statements ever hit a repository). And it failed at the finish line because nobody had shown that catching more fraud preserves trust rather than eroding it: a literature visibly full of retractions can read as 'science is rife with fraud,' so the mitigation may have optimized a visible integrity signal that was decoupled from — or even anticorrelated with — the warranted trust it claimed to protect.",
         "whatsBroken": "This is a detection-based mitigation against an adaptive adversary, and it breaks at three places no detection R&D can fix. (1) ARMS RACE (chain-negating): diffusion editing removes robust watermarks (arXiv:2510.05978) and AI detectors have poor positive predictive value (arXiv:2407.10308); every detector edge is temporary, so the mitigation decays at the threat's pace. Watermarks are removable; detectors lag. (2) ENFORCEMENT GAP (chain-negating): the mitigation exists on paper, not in practice — only ~20% of mandated PLOS data-availability statements point to a real repository (Federer 2018) and ecology journals adopting deposit policies asked no reviewer to check the data (arXiv:1810.13040). S4 ('mandates are actually enforced at scale') is rated Speculative because the direct evidence shows the opposite. (3) UNTESTED TERMINAL LINK (None): no study shows detection preserves trust, and a plausible opposite mechanism exists — visible retractions (~10,000 in 2023) can signal 'science is rife with fraud' and erode confidence; signaling trustworthiness may substitute for real integrity (Vazire & Holcombe PNAS 2020; PMC7211853). The headline promise rests entirely on this evidence-free, possibly-wrong-signed step. (4) THE INVESTABLE INSIGHT DUPLICATES EXISTING INFRASTRUCTURE: the proposed shared screening utility already exists at industry scale (STM Integrity Hub: 40 publishers, ~125k papers/mo, ~1k papermills/mo intercepted), so 'fund this' is largely already done; the residual gap is the non-commercial long tail (institutional-incentive problem) and the trust-measurement question (evidence problem) — neither is 'build a utility.' S1's Strong rating is a misleading anchor: standards existing is not the mitigation working.",
+        "earlyWarningIndicators": null,
         "whatsSalvageable": "The upstream integrity practices work where applied: registered reports demonstrably shift positive-result rates ~96%->~44% (S2, Moderate) and submission screening catches real image duplication ~3.9% of the time (S3, Moderate) — Large value for the meta-science community and readers of journals that actually preregister and screen. The 'do not fund another watermarking standard' conclusion is correct and survives review. The one genuinely fundable, non-duplicative action is an independent measurement program on the detection->trust link (does surfacing fraud preserve or erode warranted trust, and for whom?) — this targets the S5 evidence void that industry has no incentive to fill. Long-tail enforcement via funder/indexing compliance gates is directionally right but is an institutional-incentive problem (Promising — longer road), not a capital gap.",
         "evidenceLevelBefore": "None",
         "evidenceLevelAfter": "None",
@@ -20914,6 +21599,7 @@
         "reviewer": "claude-opus-4-8 (skeptic pass, isolated stance)",
         "preMortem": "Assume total failure: the foundation-model layer adds little over the atlas data plus simple baselines (PCA, HVG). Zero-shot benchmarks show FMs matched or beaten by trivial methods, and some apparent wins are leakage from pretraining datasets. Mechanistic disease/development claims require wet-lab causal validation the model cannot supply — the ATLAS does the discovering, not the AI. \"AI-discovered mechanism\" is never cleanly attributable, so the chain collapses into \"atlases are useful\", which is true but not an AI thesis.",
         "whatsBroken": "The AI thesis breaks at step 2: rigorous zero-shot benchmarks (Genome Biology 2025; \"one PCA still rules them all\") show these foundation models are frequently matched or beaten by PCA/HVG baselines, and some reported wins are pretraining-data leakage. If the FM does not beat trivial baselines, the chain is really an ATLAS thesis with AI bolted on, and the step-4 \"AI-discovered mechanism\" claim has no clean attribution. Investment is Heavy precisely where evidence is weakest — a classic over-investment-relative-to-evidence flag.",
+        "earlyWarningIndicators": null,
         "whatsSalvageable": "Step 1 is solid (models exist, scale, are useful tooling) and the atlas program (step 3) genuinely opens new cell-state and mechanism questions — supporting the Major discovery rating at the PROGRAM level, not the model level. The salvageable, fundable action is leak-free mechanism-relevant benchmarking + causal validation that would isolate (or refute) the FM marginal value — which is the real gap. That action survives Check 3 without collapsing to \"monitor\".",
         "evidenceLevelBefore": "Strong",
         "evidenceLevelAfter": "Speculative",
@@ -21211,6 +21897,7 @@
         "reviewer": "claude-opus-4-8 (skeptic pass, isolated stance)",
         "preMortem": "Assume total failure: SR never crosses from rediscovering known physics to autonomously discovering a genuinely new law. On real noisy/high-dimensional data its outputs are either rediscoveries, overfit compact fits no domain expert would call a \"law\", or so prior-dependent that the human supplies the physics and the AI supplies the search. The Foundational endpoint is a category error — laws of nature gain acceptance through theoretical embedding and experimental confirmation, not regression goodness-of-fit.",
         "whatsBroken": "The chain is built all-or-nothing toward a Foundational endpoint that has zero track record. Step 3 (genuinely-new vs rediscovery) is the load-bearing link and it is Speculative-to-None: every flagship SR result to date recovers KNOWN equations. Step 4 (foundational new models) has NO supporting evidence at all and should not be read as \"likely later\" — it is the hypothesis, not a finding. SR also degrades on exactly the data real discovery requires (noisy, high-dimensional, derivative/integral-laden), and its outputs need expert adjudication to separate law from coincidence. Calling the ToC Foundational would mislead; it is Major because the METHOD opens an equation-discovery direction, not because new laws exist.",
+        "earlyWarningIndicators": null,
         "whatsSalvageable": "Steps 1-2 are a defensible, fundable thesis: SR is a working interpretable-modeling tool with real domain wins (halo profiles, constitutive laws). The investable action is targeted — fund noisy-real-data new-equation benchmarks and domain pilots — and survives the stress test without collapsing to \"monitor\". Discovery rating Major (not Foundational) is the honest ceiling given current evidence.",
         "evidenceLevelBefore": "Strong",
         "evidenceLevelAfter": "Speculative",
@@ -21508,6 +22195,7 @@
         "reviewer": "skeptic-subagent",
         "preMortem": "Assume this chain delivered no measurable food-security improvement. It failed because it mistook an information problem for the actual problem. The food-insecure South African smallholder is not hungry for lack of agronomic advice — she is a subsistence-oriented net food-buyer who purchases up to ~90% of her food, lacks cash and credit to buy the inputs any advisory recommends, farms rain-fed land that drought caps regardless of timing advice, and never reliably accessed the smartphone-grade tool in the first place. The agritech capital and precision capability the chain points to as proof of feasibility were built for and absorbed by the ~40,000 commercial farms on the other side of SA's dual economy, not the ~2.3M smallholders the chain targets. So a +6% yield borrowed from market-participating farmers in Kenya and India — who were recruited precisely because they buy inputs and sell surplus — never materialised for SA's poorest, and even where a few kilograms more maize did grow, they were eaten or thinly sold and the household's food-security status did not move.",
         "whatsBroken": "1) The chain breaks at ACCESS (S2) for the population it targets. National connectivity headlines (~100% mobile, ~80% smartphone) describe the country, not the food-insecure subsistence smallholder, who uses SMS/radio, faces costly data, 14-29% slower rural internet, the ~2027 2G/3G shutdown, and low digital literacy. The advisory may never reach those who most need it — confirmed chain-negating. Downgrade S2 Speculative->None for the target population: the realised SA evidence that advisory reaches food-insecure subsistence farmers is absent. 2) The chain breaks HARDEST at yield->food-security (S5). 78-85% of surveyed Limpopo/Mpumalanga smallholders are food-insecure WHILE farming; they buy up to ~90% of their food and spend 60-80% of income on it, so food security is governed by income, market access, and prices — not own-farm yield. A +6% yield does not mechanically reduce hunger for a net-buyer. Confirmed chain-negating; the AI-specific food-security claim downgrades to None. 3) The Steps 3-4 evidence is DISTANT, not adjacent. The Beach et al. 2025 meta-analysis contains zero SA studies and recruits market-participating smallholders in Kenya/India/Uganda/Ghana/Ethiopia/Nigeria. The advisory->adoption->yield mechanism depends on the farmer having cash/credit to buy inputs and a market to sell surplus — exactly the condition SA's subsistence target fails (the recruitment-bias confounder). The transferability call is adjacent->distant; cap Speculative. 4) The dual agricultural economy is a validity modifier: SA's agritech capital, precision tools, and 'capability' sit with ~40,000 commercial farms, not the ~2.3M smallholders. 'SA has the capability' is true on the wrong side of the line. 5) Even Step 1's 'works technically' is conditional — Nuru field accuracy collapses to 13-37% on mild/early symptoms (the stage where action matters) and the validation is East-African cassava, not SA maize/vegetables; vendor claims (98%) far exceed independent field results (65%).",
+        "earlyWarningIndicators": null,
         "whatsSalvageable": "A genuinely fundable, SA-feasible action survives — but only when scoped tightly and bundled. The chain correctly identifies that the model/tool layer is over-served (commercial agritech >$500M) while two things are under-invested for the target population: SA causal evidence on the yield->FOOD-SECURITY link for subsistence farmers, and the access + input/credit wrap-around. The salvageable insight: fund a single SA RCT/quasi-experiment of an AI-advisory BUNDLE (advisory + input/credit access + drought-resilient guidance + integration into the <3,000-officer DALRRD extension system, using ICT to multiply officers across ~2.3M farmers) for emerging/smallholder farmers, with the PRIMARY endpoint being measured household food security, not yield — roughly R20-60M / $1-3M over ~3 seasons, with plausible DALRRD/DSI + development-bank co-funding. This addresses the actual breaks (access, credit, net-buyer market access) rather than re-confirming the foreign +6%. It is 'Promising - longer road,' not 'Ready to fund,' because the dominant blockers are infrastructure, market access, and institutional capacity. The narrow standalone win — a yield/income bump for the minority of emerging farmers who already market a surplus — is real but is not the food-insecure population the ToC names.",
         "evidenceLevelBefore": "Speculative",
         "evidenceLevelAfter": "None",
@@ -21954,6 +22642,7 @@
         "reviewer": "skeptic-subagent",
         "preMortem": "Assume this chain delivers no measurable AI-attributable economic value. It failed because it mistook an optimization tool for a capacity tool. Load-shedding is, by construction, demand exceeding available generation — a megawatt shortfall on a broken, aged coal fleet. AI forecasts demand and predicts faults more accurately, but a perfect forecast of a shortage adds zero megawatts to it; the binding constraint is physical generation capacity, spares, skills and governance, none of which AI provides. The thing that actually ended load-shedding (335 -> 83 -> ~12 cut-days, 2023->2025; 280 consecutive clear days by Feb 2026) was hands-on physical maintenance under the Generation Operational Recovery Plan plus ~6.1 GW of tax-rebate-driven rooftop solar, both fully in motion while Eskom's AI was still at ~200 pilots. The chain attributes to AI a recovery that non-AI levers demonstrably produced, and on any honest attribution test AI's share at the binding constraint rounds to noise.",
         "whatsBroken": "1) CATEGORY ERROR AT THE BINDING CONSTRAINT (chain-negating). Load-shedding is supply < demand; the binding constraint is physical generation capacity on a broken, aged coal fleet. AI demand-forecasting and load-shedding-scheduling tools re-allocate a shortage more precisely but add zero megawatts. The S2->S3 transition ('deployed AI materially reduces load-shedding') is not merely under-evidenced — the mechanism through which AI would reduce load-shedding does not exist for the dominant cause of load-shedding. Confounder C1 negates the step. 2) ATTRIBUTION TRAP. The real-world outcome the chain points to (335 -> 83 -> ~12 cut-days 2023->2025; 280 consecutive clear days by Feb 2026; EAF ~45-55% -> ~65%) was produced by the Generation Operational Recovery Plan (hands-on maintenance, OEM repairs) and ~6.1 GW of tax-rebate-driven rooftop solar (SAPVIA/National Treasury), with Eskom's AI at ~200 pilots throughout and Eskom itself attributing the recovery to physical maintenance, not AI. The chain borrows a real, large, well-evidenced economic outcome (S4) and silently attributes it to AI. 3) THE HEAVY CAPITAL IS ALL NON-AI AND CORRECTLY SO. R320bn Eskom infrastructure, R400bn grid expansion, $25bn transmission/ITP, ~6.1 GW private solar — all flowing to generation, transmission and self-supply, none to AI. The 'AI ends load-shedding' thesis is not an underinvested gap; it is correctly unfunded because it does not address the constraint. 4) SALVAGE NICHE IS GATED BY THE NEGLECT IT TARGETS. AI predictive maintenance needs dense sensor/condition data Eskom's old fleet often lacks (C4, reverse causality), and all performance evidence is from young, data-rich US/EU/China fleets (C5) — adjacent-to-distant transferability. So even the defensible niche is small, downstream, and pre-conditioned on non-AI sensorization and capital landing first. 5) END-STATE NOT AI-ATTRIBUTABLE. The counterfactual (same maintenance + same solar, no AI) yields the same outcome; no SA study isolates an AI-attributable load-shedding-hour or EAF effect, so recovered GDP cannot be attributed to AI.",
+        "earlyWarningIndicators": null,
         "whatsSalvageable": "A narrow, honest, NON-headline niche survives — but as 'Promising — longer road', not 'Ready to fund'. Two specific actions, both downstream of the binding constraint and pre-conditioned on it: (a) predictive-maintenance analytics embedded inside the Generation Operational Recovery Plan to squeeze a few EAF percentage points out of the existing coal fleet — feasible only after Eskom sensorizes the fleet and curates condition data (C4), and discounted because the evidence is foreign/adjacent (C5); and (b) DER/rooftop-solar orchestration (DERMS / virtual power plants) to integrate the ~6.1 GW already behind the meter, sharpening peak management. A focused R200m-R1bn in-country pool (Eskom capex slice + JET-P T&D envelope + DER software vendors) targeting these is higher-leverage than ANY 'AI demand forecasting' or 'load-shedding scheduling app' spend, because forecasting a shortage more accurately does not shrink it. This is a small efficiency add-on that pays off ONLY after the non-AI generation/transmission capital has done the real work — not a fundable substitute for capacity, and not investment-ready on the chain's stated terms.",
         "evidenceLevelBefore": "Speculative",
         "evidenceLevelAfter": "Speculative",
@@ -22383,6 +23072,7 @@
         "reviewer": "skeptic-subagent",
         "preMortem": "Assume this chain delivered no measurable biodiversity preservation attributable to AI. It failed because the project mistook a detection-capability achievement for an anti-poaching achievement. AI can reliably flag intrusions and gunshots, but the binding constraint on rhinos-killed is not detection — it is the poaching economy (poverty, transnational syndicates, ~US$20,000/kg horn demand) and a justice system that releases offenders on bail, none of which a sensor touches. The most rigorous study available proved this in advance: ~US$74M of reactive enforcement and detection across 11 Greater Kruger reserves over 7 years produced 700+ arrests and no statistically significant poaching reduction, while a cheap non-AI intervention (dehorning, 1.2% of budget) did the actual ~78% of the work. AI detection rode on the enforcement arm whose marginal effect was statistically indistinguishable from zero, and no controlled design ever isolated an AI-specific contribution from concurrent dehorning and patrol increases — so the population-scale claim was unfalsifiable in the project's favour and falsified against it.",
         "whatsBroken": "1) The chain mistakes a detection-capability achievement for an anti-poaching achievement. AI genuinely flags intrusions and gunshots (Step 1), but rhinos-killed is governed by the poaching economy and judicial failure, which a sensor does not touch. 2) The S2->S3 transition (interception -> fewer incidents) is not merely under-evidenced — it is EVIDENCED AGAINST. Kuiper et al. (Science 2025), a direct-geography multi-reserve quasi-experiment, found ~US$74M of reactive enforcement + detection (cameras included) + 700+ arrests produced NO statistically significant poaching reduction across 11 Greater Kruger reserves over 7 years, while dehorning — a non-AI intervention at 1.2% of budget — delivered the ~78% reduction. AI detection rides on the enforcement arm whose marginal effect is statistically indistinguishable from zero. 3) Step 1's 'Strong' rating conflates a fenced 1,200ha staged-intrusion pilot (Welgevonden, 86.1%, direct geography but tiny) and distant PAWS evidence (Uganda/Cambodia) with deployable operational performance across Kruger's ~2,000,000ha. Per transferability rules, distant PAWS evidence caps at Speculative and cannot lift the SA claim; false-positive rates at scale are an open caveat. These are capability demos, not poaching-outcome data. Downgrade Strong -> Moderate. 4) The headline reduction figures (ShotSpotter ~60%, Connected Conservation ~96%) are uncontrolled single-site vendor marketing claims with no counterfactual and no isolation of the AI component from concurrent dehorning/patrols — they belong to Investment Level, not Evidence Level. 5) Step 5 (durability) has NO AI-specific evidence (None) and is a validity modifier on the whole chain: gains are reversible because syndicates replace caught poachers and offenders walk on bail. 6) The achievable, AI-attributable impact is Small (cost-reducing surveillance that frees rangers), not the Moderate biodiversity-preservation impact the full chain claims — the lever that moves the outcome is non-AI.",
+        "earlyWarningIndicators": null,
         "whatsSalvageable": "AI's defensible, narrow role is cost-reducing wide-area surveillance that frees scarce rangers — a real but Small operational-efficiency win at Step 1, not a poaching-reduction lever in its own right. If a funder still wants to act, the two highest-leverage actions are NON-AI: (a) a rigorous ~US$1-3M difference-in-differences evaluation layered on the existing Greater Kruger panel that isolates the marginal poaching-reduction effect of AI detection deployed alongside dehorning and patrols — the single most valuable missing piece of evidence, which would either rescue or finally bury the Step 3 claim; and (b) ~US$5-20M targeted at the detection-to-prosecution pipeline (case-file management, syndicate-network analysis, judicial/witness-protection capacity), where the binding constraint actually sits, since arrests that do not convict do not deter. Both concede that AI is not the binding constraint; neither makes 'AI conservation monitoring' investable as a biodiversity-preservation thesis.",
         "evidenceLevelBefore": "Strong",
         "evidenceLevelAfter": "Moderate",
@@ -22877,6 +23567,7 @@
         "reviewer": "skeptic-subagent",
         "preMortem": "Written before adopting the chain narrative. This chain fails because it imported the wrong evidence to anchor its front end: the celebrated AI-tutoring results are English-medium math (Ghana Rori, India Mindspark) and Global-North English literacy, while the actual SA need is early-grade reading-for-meaning IN isiZulu/isiXhosa/Sepedi. The AI cannot competently read, generate, or assess in those languages today (~45% worse than English on AfroBench; isiZulu among the worst on generative tasks), so the mechanism the chain depends on does not yet exist — Step 2 is a true None, not a soft gap. Even if it existed, the poorest target learners (10% rural connectivity vs 66% urban) are the least likely to access it, so an effective tool would reach advantaged learners first and WIDEN the very inequality the chain promises to reduce. The endpoint — systemic inequality reduction — is structural, multi-causal, persists despite pro-poor spending, and cannot be attributed to any tutoring tool. The chain was always doomed because it has no usable evidence at either end of its critical path and a sign-flipping access confounder in the middle.",
         "whatsBroken": "The chain has no usable evidence anywhere on its critical path. (1) S1 transferability is mis-rated: the carried-in efficacy is English-medium MATH (Ghana Rori, India Mindspark) and Global-North English literacy — a different construct AND a different language from SA mother-tongue early-grade READING. Under the transferability rule this is DISTANT (capped Speculative), not adjacent; given the construct mismatch it carries effectively None for the actual SA literacy mechanism. The researcher's open question is resolved: the 'adjacent' call was too generous. (2) S2, the load-bearing weak link, is a genuine None: commercial LLMs are ~45% worse on African languages, isiZulu among the worst on generative tasks; tutoring-grade in-language capability does not exist today, so the global AI-tutoring evidence cannot transfer. (3) C2 access is sign-flipping: 10% rural vs 66% urban connectivity means a working tool reaches advantaged learners first and can WIDEN inequality — the chain's own endpoint is what its delivery structure most threatens. (4) S5 is structurally unattributable: systemic inequality is multi-causal and persists despite pro-poor spending; no method isolates a tutoring tool's contribution. There is no high-confidence sub-chain to retreat to, so the usual tiered-impact salvage is unavailable. achievable impact for the intended SA under-served beneficiary today is Small, not Moderate.",
+        "earlyWarningIndicators": null,
         "whatsSalvageable": "The diagnosis points to one defensible, SA-feasible action — but it is foundation-building, not deployment. The bottleneck is correctly located (in-language NLP capability + missing local efficacy evidence), and the adjacent-investment check confirms it is genuinely underinvested (<$100M in-country, ~$0 on tutoring efficacy). A funder should: (1) capitalize open, tutoring-grade isiZulu/isiXhosa/Sepedi corpora, speech, and models (SADiLaR-adjacent / UCT-consortium-adjacent) — the only path to lift S2 off None; and (2) fund ONE rigorous Funda-Wande/EGRS-style RCT of an in-language AI literacy tool in no-fee schools, measuring early-grade reading gains against an active control — the only artifact that converts S4 from Speculative to measured and tests the C5 construct-transfer question directly. Explicitly do NOT fund tutor deployment now. Because the primary gap is evidence + infrastructure (not a deploy-now chain), this is 'Promising thesis, weak chain', which does not meet the investment-ready bar.",
         "evidenceLevelBefore": "None",
         "evidenceLevelAfter": "None",
@@ -23419,6 +24110,7 @@
         "reviewer": "skeptic-subagent",
         "preMortem": "Written before crediting the chain's framing, from a hostile-domain-expert prior. This chain fails to deliver any measurable trust gain because it imports a mechanism that South African conditions sever. The e-government literature it leans on (China, Indonesia, US) works only because the effect runs through perceived integrity and reduced corruption — and in SA that mediator is exactly what state capture has destroyed: 92% of citizens say government fights corruption worst of 38 countries, and trust is gated by grand graft and impunity, not by counter queues. So a faster Home Affairs queue or a cleaner grant roll, even if delivered, cannot move the outcome the chain is named for. Worse, the operational middle never reliably runs: the Auditor-General declared the central state-IT agency (SITA) a systemic risk after 41 of 72 ICT projects worth R12.1bn failed, so the deployments that would generate the efficiency gains are gated by an institutional/procurement collapse that AI cannot touch. And the one genuinely strong-looking link — SARS — is marked by the agency itself, with no independent counterfactual, conflating AI's marginal effect with the broader post-state-capture rebuilding of enforcement. The chain measures (self-reportedly) real efficiency and then asserts a trust endpoint connected to it by an imported mechanism that does not hold here.",
         "whatsBroken": "1. THE TERMINAL LINK IS SEVERED, NOT WEAK (S5, None). The chain ends in 'citizen trust,' but every e-gov->trust study it cites works through a perceived-integrity/reduced-corruption mediator — the exact mediator SA state capture destroys. 92% of South Africans say government handles corruption worst of 38 Afrobarometer countries; trust is gated by grand graft and impunity, not counter queues. No SA study links service efficiency to institutional trust. The endpoint is connected to the efficiency front by an imported mechanism that does not transfer — assertion, not evidence. S5 stays None. 2. THE LOAD-BEARING STEP IS A NON-AI INSTITUTIONAL COLLAPSE (S4, None). 'State has the IT capacity to run this reliably' is not a sequential step — it is a validity condition gating all of S1-S3 — and it is documented to be failing: the Auditor-General declared SITA a systemic risk, 41/72 ICT projects worth R12.1bn failed, 54% exec vacancy, no permanent CIO 3+ years, R2bn irregular/wasteful. Better AI models do nothing for a broken procurement pipeline or a vacant C-suite. The chain's most depended-upon condition carries its worst evidence. 3. THE 'STRONG' FRONT IS AGENCY-MARKED HOMEWORK (S1-S3). Every efficiency and leakage figure — SARS's R444bn 'prevented outflows' and R304bn compliance revenue, SASSA's fraud cuts, Home Affairs' 66.7% turnaround — is reported by the deploying agency with no independent counterfactual. SARS's own source notes rand amounts are 'not attributed to AI/ML alone'; the gains also reflect a rebuilt post-state-capture SARS and economic recovery, so AI's marginal effect is not isolated. The pressure-test of Step 1 confirms the Moderate-with-gap rating holds and must NOT be upgraded. 4. THE BINDING SASSA VULNERABILITY WAS NON-AI (S2). The headline SRD fraud was exposed by two Stellenbosch students querying a public portal — the real flaw was weak identity verification/data hygiene, not absence of AI; biometrics may relocate, not eliminate, the fraud/exclusion trade-off across ~28M, risking wrongful exclusion of the desperate poor. Net: the chain reliably demonstrates (self-reportedly) some front-end EFFICIENCY, but does not demonstrate the TRUST outcome it is named for, and its operational middle is gated by a failing state-IT backbone.",
+        "earlyWarningIndicators": null,
         "whatsSalvageable": "Two things survive. First, S1 (SARS) is the chain's one defensible AI link at Moderate: risk-scoring, anomaly/fraud detection and automated assessment at SARS's data scale are genuinely AI-enabled, operate across millions of returns, and are locally generated (direct evidence-geography). Its value is real but bounded — a back-office fiscal-compliance gain for the fiscus and compliant taxpayers, attribution-confounded by SARS's broader rebuild, and explicitly NOT the citizen-trust outcome the chain claims. Second, and the actual investable story: independent in-country MEASUREMENT is a genuine, specific, under-$100M, near-unfunded Needs-Evidence gap. A R30m-R100m SA quasi-experimental programme (J-PAL Africa / Stellenbosch / UCT / Wits) that embeds counterfactual measurement into SASSA, Home Affairs and SARS deployments — isolating whether AI actually cuts leakage and queues, and whether any gain moves trust — PLUS hardening the identity-verification/data layer the SRD case exposed, is fundable and high-leverage precisely because billions flow to deployment and almost nothing to knowing whether it works. What is NOT salvageable is the trust endpoint as an achievable AI outcome: it is severed by state capture (a political-accountability problem), and the most likely result of the evaluation is confirming that efficiency does not move trust here. Hence conditional, not pass: the front is measurable and the measurement gap is fundable, but the chain's named terminal outcome is structurally blocked and the primary remaining blockers (state capture, SITA capacity) are policy/institutional — 'Promising — longer road,' not 'Ready to fund.'",
         "evidenceLevelBefore": "None",
         "evidenceLevelAfter": "None",
@@ -23961,6 +24653,7 @@
         "reviewer": "skeptic-subagent",
         "preMortem": "CHECK 0 (written before reading the chain narrative). This chain failed because it solved a problem that was not the binding constraint. AI-CAD made the front of the pipeline cheaper and faster while the deaths were occurring at the back of the pipeline, between a positive result and a started treatment. Flooding overstretched public clinics with more radiologically-suspicious cases — the very cases that link to care worst — produced a larger diagnosed-but-untreated cohort, not fewer deaths. The mortality endpoint was never measurable as an AI effect because it moved in lockstep with ART scale-up and GeneXpert, and the financing the plan depended on (PEPFAR-in-SA community linkage) was withdrawn before the screen-to-treat model could be built, so the linkage layer the whole thesis rested on never got funded. A hostile TB-programme expert would say: the algorithm was the one thing that already worked, and the project poured rigor into proving it again while the treatment-initiation system quietly collapsed.",
         "whatsBroken": "The chain breaks at S3 (linkage-to-care) and AI sits entirely upstream of the break — ai_changes_this at S3 is No. (1) Pre-treatment loss to follow-up is 11-50% in SA public clinics; 17% of those lost die, 69.7% within 30 days. Diagnosis does not equal treatment and does not equal survival. (2) The radiology-triage paradox is the sharpest failure: CXR-suggested cases — exactly what CAD generates — link to care at 75% vs 98% for microbiologically-confirmed cases, so scaling CAD can WIDEN the diagnosed-but-untreated gap rather than narrowing it. The research JSON rated S3 Speculative; on the strength of SA evidence that actively CONTRADICTS the linkage assumption for CAD-triaged cases, and given value_if_we_stop_here = No Value, S3 is downgraded to None — distant/contradicting local evidence, not merely thin evidence. (3) MISSED CONFOUNDER: the 2025 PEPFAR/USAID withdrawal (~$420M cut, 90% of USAID PEPFAR projects terminated, ~35,000 fewer TB treatments in 2025) guts the community-linkage financing channel the investable insight names — the plan as written proposes to fund linkage through a largely-dismantled pillar. (4) The S5 mortality endpoint is not attributable to AI: it moves with ART/GeneXpert/programme co-interventions and the supporting evidence is ecological and diagnostics-general, not AI-specific. (5) TRANSFERABILITY ERROR: S5 was tagged 'adjacent' (Sub-Saharan Africa). The evidence differs on a mechanism-critical condition — it is diagnostics-general, not AI-CAD-specific — so it does not bear on the local AI mechanism; it should be 'distant' (cap Speculative). The rating stays Speculative but the classification is corrected to be honest about why.",
+        "earlyWarningIndicators": null,
         "whatsSalvageable": "Only after the full critique: the detection front (S1 Strong, S2 Moderate) is genuinely strong and SA-validated — AI-CAD works in SA, is WHO-endorsed, and earns Strong with direct no-discount SA evidence; that is real and should not be re-litigated. The investable insight's DIRECTION is correct and rare: it refuses 'fund another study' and 'fund more detection', and instead relocates capital to the linkage/treatment-initiation step, citing the SA-proven LINKEDin model. That direction survives. What does NOT survive is the financing as written (PEPFAR-dependent) and the 'Ready to fund' framing: with the blocker now substantially institutional/fiscal and the main linkage funding channel withdrawn, this is 'Promising — longer road', fundable with patient, domestically-anchored capital that de-risks against the PEPFAR collapse. The corrected, salvageable insight: fund SA-domestically-financed (NDoH/Treasury + Global Fund Grant Cycle 7) integrated screen-to-treat — CAD + same-visit GeneXpert + active linkage/case-management + outcome tracking + local CAD threshold re-calibration — explicitly designed to replace collapsed PEPFAR linkage capacity and to generate the missing AI-to-treatment-initiation causal evidence.",
         "evidenceLevelBefore": "Speculative",
         "evidenceLevelAfter": "None",
@@ -24439,6 +25132,26 @@
         "reviewer": "skeptic-subagent",
         "preMortem": "Written from a hostile-domain-expert prior before crediting the chain's framing. This harm fails to materialize as feared because the forces that make SA's labour structure look automatable (cheap, abundant low-skill labour) are the same forces that SLOW automation: high capital cost, scarce technical skills, militant unions and chronic load-shedding all retard deployment, so the displacement is largely projected, not realized. The headline '35% / 5.7M jobs at risk' is a Frey-Osborne-style technical-automatability estimate, and the task-based literature (OECD: ~47% collapses to 9-14%) plus SA-specific studies (apparel, Southern Africa: 'negligible' net effect) show such occupation-level methods over-state displacement 3-5x. Worse for the chain, the single most-exposed sector it names — BPO/GBS — is empirically net-ADDING ~20,500 jobs in 2024 under a government-incentivised hybrid AI+human model, with AI documented as UPGRADING entry roles to oversight/QA rather than deleting them. And the terminal claim — that this measurably deepens national unemployment — has no attribution: SA's 31.4% rate is driven by chronic low growth, commodity cycles and branch-rationalisation, and no study isolates any AI share. The chain measures real deployment and real exposure, then asserts a national-unemployment harm it cannot connect to AI while its loudest sector contradicts it.",
         "whatsBroken": "1. THE STRONGEST SINGLE SOURCE CONTRADICTS THE CHAIN (S2, S4). The most-exposed sector the chain names — BPO/GBS — is net-ADDING ~20,500 jobs in 2024 (90% youth) under a government-incentivised hybrid AI+human model, with AI documented as UPGRADING entry roles to oversight/QA rather than deleting them. This direct-geography evidence negates both the displacement premise (S2) and the no-offset premise (S4) precisely where the chain claims its harm is sharpest. A harm chain whose loudest sector is a counter-example is not a demonstrated harm. 2. THE TERMINAL LINK IS SEVERED BY ATTRIBUTION, NOT MERELY WEAK (S5, None). 'Measurably deepens national unemployment' has zero attribution: SA's 31.4% rate is dominated by low growth, commodity cycles, skills mismatch and branch-rationalisation, and no study isolates any AI share. Bank cuts mix cost-cutting and weak GDP (FNB actually GREW). The feared end-state is connected to the deployment by assertion, not evidence. 3. THE EXPOSURE ANCHOR IS A METHOD ARTEFACT (S2, S3). The '35% / 5.7M jobs at risk' figure is a Frey-Osborne-style technical-automatability estimate; the OECD task-based literature cuts such figures from ~47% to 9-14%, and SA-specific automation studies (apparel, Southern Africa) find the net unemployment effect 'negligible.' Automatability measures what COULD be automated task-by-task, not realized job loss — it systematically over-states displacement. Net: the chain reliably demonstrates DEPLOYMENT (Moderate) and EXPOSURE concentration (Moderate, amplified by the 43.8% youth baseline), but does NOT demonstrate net DISPLACEMENT, failed OFFSET, or the NATIONAL-UNEMPLOYMENT deepening it is named for.",
+        "earlyWarningIndicators": [
+          {
+            "indicator": "Net BPO/GBS sector headcount, South Africa",
+            "threshold": "Sector turns net-negative on jobs (currently the chain's most-exposed sector is net-adding)",
+            "dataSource": "BPESA / GBS sector quarterly jobs reports",
+            "currentStatus": "Net-ADDING ~20,500 jobs in 2024 (90% youth); AI documented upgrading entry roles to oversight/QA — a counter-example to the displacement premise"
+          },
+          {
+            "indicator": "AI-attributable share of bank/mining job cuts",
+            "threshold": "Any credible attribution of >10% of sector job losses specifically to AI/automation (vs cost-cutting, weak GDP, branch rationalisation)",
+            "dataSource": "StatsSA QLFS; bank annual reports; Minerals Council SA",
+            "currentStatus": "Zero attribution isolated; FNB grew; cuts mix cost-cutting and weak GDP"
+          },
+          {
+            "indicator": "Task-based (not automatability) displacement estimate for SA",
+            "threshold": "OECD task-based SA estimate rising above ~14% realized exposure",
+            "dataSource": "OECD task-based automation studies; SA-specific (apparel, Southern Africa) automation research",
+            "currentStatus": "Frey-Osborne '35%/5.7M at risk' is a technical-automatability artefact; task-based literature cuts to 9-14%; SA studies find net effect 'negligible'"
+          }
+        ],
         "whatsSalvageable": "The defensible core is exposure-plus-amplification, not a realized causal harm. S1 (deployment, Moderate, direct) and S3 (exposure concentrated on low-skill, Black, youth workers against a 43.8% youth-unemployment baseline, Moderate) together establish that SA is unusually EXPOSED and that any realized displacement would be maximally SEVERE (near-zero re-absorption) — a genuine, well-evidenced exposure risk worth tracking. For a harm map the investable insight is what most reduces the harm, and here it is specific and fundable: fund longitudinal occupation-level net create-vs-destroy tracking inside mining/BPO/banking (Stats SA / HSRC panel — a genuine Needs-Evidence gap, effectively unfunded, well under $100M) PAIRED WITH targeted reskilling into the AI-augmented hybrid roles that the BPO evidence shows are actually being created. That attacks the harm whether or not displacement nets out, without forfeiting competitiveness. What is NOT salvageable is the chain's named endpoint — a measured, AI-attributable deepening of national unemployment — which is severed by attribution and contradicted by the BPO net-creation evidence. Reframe (per the researcher's open question): this is a Tier-1 ESTABLISHED-EXPOSURE risk plus a measurement gap, NOT a projected 5-step harm to a measured national-unemployment increment. Hence conditional, not pass.",
         "evidenceLevelBefore": "None",
         "evidenceLevelAfter": "None",
@@ -25480,6 +26193,21 @@
       "madeBy": "claude-opus-4-8",
       "tocId": null,
       "createdAt": "2026-06-14 00:42:54"
+    },
+    {
+      "id": 40,
+      "map": "ai-for-good-global",
+      "type": "normative-weight",
+      "decision": "Precautionary harm preset added (default OFF). When ON: thin-evidence Harm chains use wider probability bands (None=[0.20,0.45,0.80], Speculative=[0.35,0.55,0.85]) and take no downward transferability discount (multiplier clamped to >=1.0). Also added: required early-warning-indicators output on every Harm skeptical review, and a gross-harm/P90 exposure stat (sum of worst-case harm magnitudes, never netted against benefits). Filed precaution bands under parameters.category=other (key prefix harm-precaution.*) because the category CHECK constraint rejects a new harm-precaution category. Gross-harm uses |eiLow| (most-negative P10 = conservative worst-case tail) rather than the plan-snippet eiHigh, which for negative harm draws is the least-conservative quantile.",
+      "rationale": "David Q6 2026-06-13: \"how else can we be conservative with harms while acknowledging uncertainty?\" Symmetric treatment of thin-evidence harms is anti-conservative. AI-set, pending David review.",
+      "runnerUp": "Keep symmetric bands but document asymmetric consequence",
+      "confidence": "medium",
+      "reversalCondition": "David flips preset ON in the Weights Workbench once satisfied with indicator coverage; or reverts category filing if a dedicated harm-precaution parameter category is added to the schema.",
+      "reviewStatus": "pending",
+      "aggregateImpact": "medium",
+      "madeBy": "claude-opus-4-8",
+      "tocId": null,
+      "createdAt": "2026-06-14 00:52:30"
     }
   ],
   "parameters": [
@@ -25691,6 +26419,46 @@
       },
       "label": "AI-set, pending review",
       "description": "Context differs on a mechanism-critical condition; cap at Speculative.",
+      "rationale": null
+    },
+    {
+      "id": 17,
+      "map": null,
+      "category": "other",
+      "key": "harm-precaution.None",
+      "value": {
+        "low": 0.2,
+        "central": 0.45,
+        "high": 0.8
+      },
+      "label": "AI-set, pending review",
+      "description": "Precautionary None band for HARM chains: thin evidence does not exonerate a harm.",
+      "rationale": null
+    },
+    {
+      "id": 18,
+      "map": null,
+      "category": "other",
+      "key": "harm-precaution.Speculative",
+      "value": {
+        "low": 0.35,
+        "central": 0.55,
+        "high": 0.85
+      },
+      "label": "AI-set, pending review",
+      "description": "Precautionary Speculative band for HARM chains.",
+      "rationale": null
+    },
+    {
+      "id": 19,
+      "map": null,
+      "category": "other",
+      "key": "harm-precaution.discount_floor",
+      "value": {
+        "value": 1
+      },
+      "label": "AI-set, pending review",
+      "description": "Transferability multiplier floor for HARM probabilities (1.0 = harms are never discounted downward).",
       "rationale": null
     }
   ],

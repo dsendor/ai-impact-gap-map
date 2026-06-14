@@ -45,6 +45,23 @@ const transfer = {
   distant: P('transferability-discount', 'distant', { value: 0.55 }).value,
 };
 
+// Q6 conservative-harm preset (David 2026-06-13). OFF by default — the system-of-
+// record snapshot stays on the symmetric bands so reports are not silently
+// inflated. Enable with HARM_PRECAUTION=1 (or --harm-precaution). When ON, Harm
+// chains use wider precautionary bands for thin-evidence steps (None/Speculative)
+// and take no downward transferability discount (multiplier clamped to >= floor).
+const HARM_PRECAUTION_DEFAULT = false;
+const harmPrecaution =
+  process.env.HARM_PRECAUTION === '1' || args.includes('--harm-precaution') || HARM_PRECAUTION_DEFAULT;
+const harmBand = {
+  None: P('other', 'harm-precaution.None', { low: 0.2, central: 0.45, high: 0.8 }),
+  Speculative: P('other', 'harm-precaution.Speculative', { low: 0.35, central: 0.55, high: 0.85 }),
+};
+const harmDiscountFloor = P('other', 'harm-precaution.discount_floor', { value: 1.0 }).value ?? 1.0;
+if (harmPrecaution) {
+  console.warn('[aggregate] HARM PRECAUTION ENABLED — Harm chains use wider thin-evidence bands and no downward transferability discount (Q6).');
+}
+
 // --- sampling (mirror of aggregation.ts) -----------------------------------
 function tri(r, u) {
   const { low: a, central: c, high: b } = r;
@@ -107,12 +124,18 @@ for (const t of tocs) {
   const tocModel = impactModels[t.id] ?? null;
   const hasGroundUp = tocModel && GROUND_UP_FACTORS.every((f) => tocModel[f]);
   const impactMethod = hasGroundUp ? 'ground-up' : 'categorical';
+  const precaution = harmPrecaution && t.type === 'Harm';
   for (let i = 0; i < draws; i++) {
     let p = 1;
     for (let s = 0; s < steps.length; s++) {
-      let ps = tri(evidenceProb[steps[s].evidence_level ?? 'None'], rand());
+      const tier = steps[s].evidence_level ?? 'None';
+      const band = precaution && (tier === 'None' || tier === 'Speculative') ? harmBand[tier] : evidenceProb[tier];
+      let ps = tri(band, rand());
       const d = steps[s].transferability_discount;
-      if (d && transfer[d] != null) ps *= transfer[d];
+      if (d && transfer[d] != null) {
+        const m = precaution ? Math.max(transfer[d], harmDiscountFloor) : transfer[d];
+        ps *= m;
+      }
       stepArrs[s][i] = ps;
       p *= ps;
     }

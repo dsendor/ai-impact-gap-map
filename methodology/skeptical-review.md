@@ -38,6 +38,36 @@ Every skeptical review must produce two clearly labeled sections (written to `re
 1. **Skeptical Review: What's Broken** — pure critique, no hedging, no "on the other hand."
 2. **Skeptical Review: What's Salvageable (if anything)** — only after the critique is complete.
 
+For **Harm ToCs** (`type='Harm'`), a third section is **required** — see "Early-warning indicators" below.
+
+---
+
+### Early-warning indicators (Harm ToCs — required)
+
+A skeptical review of a **Harm** chain is incomplete without this section. The
+critique of a harm typically ends at "the terminal link is unevidenced" — but
+thin evidence does **not** exonerate a harm. The conservative posture is *"this
+could materialise; here is what we would watch to catch it early,"* never
+*"insufficient evidence to conclude harm, therefore no harm."*
+
+For each Harm chain, list **2–4 leading indicators** derived from the
+load-bearing **unevidenced** steps identified in "What's Broken." Each indicator
+answers: *what real-world signal would confirm this harm is beginning to
+materialise, and where would we read it?* Each is an object:
+
+```json
+{ "indicator": "<what to watch>",
+  "threshold": "<trigger condition that should escalate review>",
+  "data_source": "<specific org / publication / dataset that tracks it>",
+  "current_status": "<current known value or state, as of review>" }
+```
+
+Stored as a JSON array in `claims_qc.early_warning_indicators`. These are
+deliberately the *forward* counterpart of the *backward*-looking critique: the
+critique says the harm is not yet demonstrated; the indicators say what
+demonstration would look like, so a thin-evidence harm is monitored rather than
+dismissed.
+
 ---
 
 ## Three failure modes found
@@ -210,7 +240,7 @@ INSERT INTO claims_qc (
     confounder_completeness, investable_insight_stress_test, adjacent_investment_check,
     investment_level_sanity, investment_level_verification, capital_sources_annotation,
     end_state_feasibility, dag_built,
-    whats_broken, whats_salvageable,
+    whats_broken, early_warning_indicators, whats_salvageable,
     evidence_level_before, evidence_level_after, review_notes
 ) VALUES (
     ?, ?, ?,            -- toc_id, verdict ('pass'|'conditional'|'fail'), reviewer
@@ -218,7 +248,7 @@ INSERT INTO claims_qc (
     ?, ?, ?,            -- Check 2, 3, 3a
     ?, ?, ?,            -- Check 4, 4a, 4b
     ?, ?,              -- Check 5, Check 6 (dag_built 0/1)
-    ?, ?,              -- What's Broken, What's Salvageable
+    ?, ?, ?,           -- What's Broken, Early-warning indicators (JSON; Harm ToCs), What's Salvageable
     ?, ?, ?            -- evidence_level_before/after (named values), notes
 );
 
