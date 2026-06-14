@@ -109,6 +109,13 @@ cd app && npm run build                 # must pass before any commit touching a
 cd app && npx vercel deploy --target=preview   # preview deploy (NEVER --prod)
 ```
 
+## Deployment target
+
+- GitHub: `dsendor/ai-impact-gap-map` (the platform lives here; `ai-science-gap-map` is the working/research branch)
+- Vercel project: `ai-impact-gap-map` (Root Directory = `app/`)
+- Production: `ai-impact-gap-map.vercel.app` — **David's manual promotion step only**
+- Preview: `cd app && vercel deploy` (never `--prod`)
+
 ## Research tools
 
 `WebSearch` / `WebFetch` primary; `Task` sub-agents for parallel ToC research
