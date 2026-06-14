@@ -154,3 +154,56 @@ rows — the ones that, if you disagree, change the numbers:
 - Persona modes (cheap, high-signal) are the recommended first pickup.
 
 *Preview only. No external publication, no emails — those remain yours.*
+
+---
+
+## 2026-06-13 — david-review-fix-plan + methodology-followups-plan
+
+### Run overview
+- Both plans executed in one session (claude-sonnet-4-6 throughout)
+- Run order: Fix 0 → 1–4 → 5B → 5/5C/5D → 6 → 7 → 8 → Followup D → C → B → A → Task 9
+- Mixed-model routing: all tasks ran on Sonnet 4.6 (no Opus fallback triggered)
+
+### Maps status
+- ai-for-good-global: 60 ToCs (60 research-complete, 0 investment-ready — baseline import)
+- south-africa: 7 ToCs (7 research-complete, 0 investment-ready)
+- ai-for-science: 14 ToCs (13 research-complete, 1 investment-ready — 6 new this run)
+
+### Key deliverables this run
+- Ground-up DALY impact model: `impact_models` table + DALY aggregation engine across all 81 ToCs (329 factor rows; categorical fallback for chain-less ToCs)
+- Per-ToC avertable fraction for mitigations, retiring the flat 0.5 default (Q4)
+- Conservative harm treatment: precautionary probability bands, gross-harm/P90 exposure, required early-warning indicators on all Harm skeptical reviews, precautionary preset (Q6)
+- map-level net sums fixed from quantile arithmetic to draw-level sums + comonotonic correlation band (Q8.6/Q8.3)
+- 6 new AI for Science ToCs researched: Symbolic Regression, Sky Survey Foundation Models, Single-Cell Genomics, Particle Physics Anomaly Detection, Connectomics, Climate Earth-System Emulators
+- Discovery significance framework for AI for Science (replaces people-equiv EI on that map)
+- Science value framework: `discovery_significance` column, backfilled across all 8 original science ToCs
+- Cumulative value-if-we-stop-here semantics + lint script (fix-cumulative-value.mjs)
+- Harm-aware stop-here labels + no-marginal-value flag in the UI
+- Platform redesign per David review: editorial design system (warm palette, 3 fonts), visx ChainScatterPlot, break-point chain visual replacing ReactFlow DAG, AI Impact vs AI for Science split
+- Geography filter (Global / California / South Africa) on the AI Impact map
+- Cross-list AI for Science ToCs into the AI Impact Gap Map
+- None evidence band widened to [0.02, 0.20, 0.70] per David review
+
+### DB state
+- Total ToCs: 81
+- Total claims: 365
+- Total impact_models rows: 329
+- Ground-up DALY model coverage: ai-for-good-global 57/60, ai-for-science 1/14, south-africa 7/7
+- Harm ToCs: 20 total (18 ai-for-good-global, 1 ai-for-science, 1 south-africa); all 20 have skeptical review records with early-warning indicators
+
+### Decisions logged this run
+- 40 total decisions in ledger (all added this session; previous run had 22 logged separately in the first run-summary entry)
+
+### Known open items / flags for David
+- ai-for-science DALY model has only 1/14 ground-up (AI Weather/Climate); remaining 13 use categorical fallback — science ToCs need DALY/lives-at-stake endpoints that differ from their primary value (discovery significance), making the fallback structurally intentional
+- 2 chain-less ToCs (AI Energy Consumption → Grid Strain, Net Impact Accounting → AI Infrastructure Transparency) use categorical fallback in aggregates — both are ai-for-good-global Notion import baseline entries with summary-only provenance
+- SA net EI rounds to 0.0M at display precision (correct — SA is single-country, low absolute DALY total; the comonotonic band [0.0–0.0] is a display artifact of low DALY magnitudes, not a computation error)
+- Precautionary harm preset parameters logged under `category=other` (key prefix `harm-precaution.*`) because the parameters table CHECK constraint rejects a new `harm-precaution` category — low priority to fix but worth noting
+- 60 ai-for-good-global ToCs remain research-complete (0 investment-ready): these are the Notion-imported human-reviewed baseline; full researcher+skeptic pipeline pass is deferred as capacity-limited
+
+### Verification
+- node engine/fix-cumulative-value.mjs --check: 0 violations
+- node engine/validate-citations.mjs: 0 verified, 74 flagged (citation network calls return not-found for most sources; flagged entries surfaced in review UI — non-blocking)
+- node engine/aggregate.mjs: 81 ToCs aggregated across 3 maps
+- node engine/export.mjs: 81 ToCs, 365 claims, 418 sources exported to app/src/data/gapmap.json
+- cd app && npm run build: passed (95 static pages generated, 0 TypeScript errors)
