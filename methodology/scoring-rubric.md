@@ -66,6 +66,35 @@ A brief **quantitative estimate** with units, applied at the chain level. The go
 
 > Example: "~2M cancer deaths/year globally addressable" or "$100B+ redirectable if AI cuts drug development costs 50%".
 
+### Avertable fraction (Mitigation ToCs)
+
+`avertable_fraction` is the share of the addressed harm that a **successful**
+mitigation actually averts. It is distinct from the chain-success probability
+(which the aggregation engine already derives from per-step evidence levels):
+`avertable_fraction` answers "*if* this intervention works as designed, how much
+of the target harm is realistically neutralized?" — never 100%, because real
+mitigations are partial (detection has false negatives, audits reduce but do not
+eliminate disparate impact, retraining helps a minority of displaced workers,
+provenance watermarks are removable by the same models that forge the content).
+
+- **Where it lives:** stored in `impact_models` as a low/central/high range with a
+  `source` and `rationale`, keyed by `(toc_id, factor='avertable_fraction')`.
+- **How it is used:** for Mitigation ToCs the aggregation engine multiplies the
+  ground-up DALY estimate by a triangular draw from this range
+  (`engine/aggregate.mjs`).
+- **Fallback prior:** when no `avertable_fraction` row exists, the engine falls
+  back to the flat `normative-weight / type.Mitigation = 0.5` prior in the Weights
+  Workbench. `0.5` is a deliberately uninformative midpoint; populating a per-ToC
+  range supersedes it.
+- **Calibration:** ground the range in the ToC's `chain_narrative` and
+  `impact_estimate`, in published effect sizes for the intervention, or in
+  analogues from similar interventions (e.g. replication-crisis fixes, data-sharing
+  mandates, and image-forensics screening typically land in the **0.15–0.40**
+  range on honest compliance; provenance and detection are never perfect).
+
+See `methodology/impact-estimation.md` ("Mitigation modifier") for the formula and
+the DALY model this factor modulates.
+
 ### Value if we stop here
 
 A per-claim dimension capturing the **tiered impact** insight: what impact is delivered if the chain stops at this step and nothing downstream works? Shorter sub-chains often deliver significant impact even when the full chain is speculative.

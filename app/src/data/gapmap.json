@@ -1,10 +1,10 @@
 {
   "meta": {
-    "exportedAt": "2026-06-14T00:26:57.736Z",
+    "exportedAt": "2026-06-14T00:31:14.645Z",
     "tocCount": 81,
     "claimCount": 365,
     "sourceCount": 418,
-    "decisionCount": 32
+    "decisionCount": 33
   },
   "maps": [
     {
@@ -2041,7 +2041,15 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "avertable_fraction": {
+          "low": 0.1,
+          "central": 0.2,
+          "high": 0.35,
+          "unit": "share of harm averted",
+          "source": "GPU efficiency ~10x/generation, distillation 5-10x cost reduction; explicit Jevons-paradox rebound risk (cheaper compute -> more compute used) noted in ToC chain_narrative."
+        }
+      },
       "claims": [
         {
           "id": 188,
@@ -3552,7 +3560,15 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "avertable_fraction": {
+          "low": 0.15,
+          "central": 0.25,
+          "high": 0.4,
+          "unit": "share of harm averted",
+          "source": "Organizational AI-literacy/training analogous to cybersecurity training: demonstrably changes adoption patterns but bounded effect (ToC chain_narrative); no direct evidence of preserved institutional knowledge."
+        }
+      },
       "claims": [
         {
           "id": 255,
@@ -6218,7 +6234,15 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "avertable_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.4,
+          "unit": "share of harm averted",
+          "source": "Anecdotal Wharton/Stanford reports of AI-literate students performing better; no RCTs; behavioral transfer outside classroom unproven (ToC chain_narrative)."
+        }
+      },
       "claims": [
         {
           "id": 148,
@@ -6847,7 +6871,15 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "avertable_fraction": {
+          "low": 0.2,
+          "central": 0.35,
+          "high": 0.55,
+          "unit": "share of harm averted",
+          "source": "Universities shifting to oral exams/process portfolios/in-class demonstration; no evidence redesigned formats reliably measure competence in AI-available contexts (ToC chain_narrative)."
+        }
+      },
       "claims": [
         {
           "id": 164,
@@ -7024,7 +7056,15 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "avertable_fraction": {
+          "low": 0.15,
+          "central": 0.25,
+          "high": 0.4,
+          "unit": "share of harm averted",
+          "source": "NYC Local Law 144 bias-audit analogue: audits surface and reduce disparate impact but do not eliminate it; no educational AI system has been audited->bias reduced->equity improved (terminal evidence None, ToC chain_narrative)."
+        }
+      },
       "claims": [
         {
           "id": 146,
@@ -8967,7 +9007,15 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "avertable_fraction": {
+          "low": 0.15,
+          "central": 0.25,
+          "high": 0.4,
+          "unit": "share of harm averted",
+          "source": "Healthcare AI bias audits: 223+ FDA-approved AI devices; emerging FDA/EU AI Act frameworks not consistently enforced; almost no closed-loop bias-reduction evidence (ToC chain_narrative)."
+        }
+      },
       "claims": [
         {
           "id": 236,
@@ -12757,7 +12805,15 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "avertable_fraction": {
+          "low": 0.05,
+          "central": 0.1,
+          "high": 0.2,
+          "unit": "share of harm averted",
+          "source": "Meta-analyses of historical retraining: modest +5-10% employment effects (Card/Kluve/Weber 2018 ALMP meta-analysis); program completion 10-30% (ToC chain_narrative)."
+        }
+      },
       "claims": [
         {
           "id": 211,
@@ -13179,7 +13235,15 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "avertable_fraction": {
+          "low": 0.2,
+          "central": 0.35,
+          "high": 0.5,
+          "unit": "share of harm averted",
+          "source": "Image forensics tools ~85-90% accuracy (Proofig/ImageTwin); ToC impact_estimate cites catching \"even 50%\" of fabricated content. No single tool covers all fabrication types simultaneously."
+        }
+      },
       "claims": [
         {
           "id": 224,
@@ -18341,7 +18405,15 @@
         },
         "createdAt": "2026-06-11 01:14:06"
       },
-      "impactModel": null,
+      "impactModel": {
+        "avertable_fraction": {
+          "low": 0.15,
+          "central": 0.25,
+          "high": 0.4,
+          "unit": "share of harm averted",
+          "source": "Analogue: registered reports shift positive-result rates 96%->44% (Scheel et al. 2021); data-availability statements ~20% point to real repository (Federer et al.); image screening catches ~4% of submissions (Bik/Proofig). Provenance != perfect detection — watermarks removable by generating diffusion models."
+        }
+      },
       "claims": [
         {
           "id": 33,
@@ -23007,6 +23079,21 @@
       "madeBy": "claude-opus-4-8",
       "tocId": null,
       "createdAt": "2026-06-13 23:49:55"
+    },
+    {
+      "id": 33,
+      "map": null,
+      "type": "normative-weight",
+      "decision": "Per-ToC avertable_fraction set for researched/anchored Mitigation ToCs (low/central/high share of harm averted): ToC8 provenance-standards 0.15/0.25/0.40; ToC51 AI-integrity-tools 0.20/0.35/0.50; ToC48 workforce-retraining 0.05/0.10/0.20; ToC61 assessment-redesign 0.20/0.35/0.55; ToC62 AI-literacy-learning 0.10/0.25/0.40; ToC44 AI-literacy-institutional 0.15/0.25/0.40; ToC66 bias-auditing-education 0.15/0.25/0.40; ToC71 bias-audit-healthcare 0.15/0.25/0.40; ToC56 efficiency-standards 0.10/0.20/0.35. ToC36 (net-impact-accounting, indirect accounting-only) remains on the 0.5 flat fallback prior — no clear harm-aversion anchor.",
+      "rationale": "Methodology followups Task C. Ranges grounded in each ToC chain_narrative/impact_estimate and intervention analogues (registered reports, NYC LL144 bias audits, ALMP retraining meta-analyses, image-forensics accuracy, Jevons rebound). Replaces the flat 0.5 prior for 9 of 10 Mitigation ToCs. AI-set, pending David review.",
+      "runnerUp": "0.5 flat fallback for all Mitigation ToCs",
+      "confidence": "medium",
+      "reversalCondition": "David reviews per-ToC avertable_fraction ranges in the Workbench; new RCT/audit effect-size evidence for any intervention shifts its range.",
+      "reviewStatus": "pending",
+      "aggregateImpact": "low",
+      "madeBy": "claude-opus-4-8",
+      "tocId": null,
+      "createdAt": "2026-06-14 00:31:09"
     }
   ],
   "parameters": [
