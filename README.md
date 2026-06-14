@@ -1,7 +1,15 @@
-# AI for Science Gap Map
+# AI Impact + Science Gap Map
 
-A queryable gap map for AI-for-Science theories of change, built and maintained by Claude Code.
+Multi-map, interactive platform for AI theories of change (ToCs). Identifies where AI applications are genuinely high-leverage and under-invested.
 
-**Overview and methodology:** [Rebuild Plan — AI for Science Gap Map in Claude Code](https://www.notion.so/Rebuild-Plan-AI-for-Science-Gap-Map-in-Claude-Code-041d8d14d83c43539417f9176563a780)
+**Three map instances:**
+1. **AI Impact Gap Map** (global + California + South Africa) — `/explore`
+2. **AI for Science Gap Map** — `/ai-for-science`
 
-See `CLAUDE.md` for how to run a research batch.
+**Repo layout:**
+- `engine/` — Node.js scripts (SQLite → JSON export, citation validation, aggregation)
+- `db/` — SQLite schema + migrations + gap_map.sqlite (system of record)
+- `app/` — Next.js platform (deployed with Root Directory = `app/`)
+- `methodology/` — Research protocol docs
+
+**Deploy:** Vercel, Root Directory = `app/`. Preview-only until David promotes.
