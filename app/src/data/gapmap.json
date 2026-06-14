@@ -1,10 +1,10 @@
 {
   "meta": {
-    "exportedAt": "2026-06-14T00:36:19.643Z",
+    "exportedAt": "2026-06-14T00:37:52.686Z",
     "tocCount": 81,
     "claimCount": 365,
     "sourceCount": 418,
-    "decisionCount": 34
+    "decisionCount": 35
   },
   "maps": [
     {
@@ -5892,7 +5892,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 260000000,
+          "central": 617000000,
+          "high": 877000000,
+          "unit": "out-of-school/below-proficiency children",
+          "source": "UNESCO: ~260M out of school, ~617M lack min proficiency"
+        },
+        "baseline_burden_rate": {
+          "low": 0.8,
+          "central": 0.9,
+          "high": 1,
+          "unit": "fraction lacking quality education",
+          "source": "Near-total educational deprivation in target group"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.12,
+          "unit": "dimensionless fraction",
+          "source": "Eneza/M-Shule serve millions via SMS but proficiency-outcome link moderate; conservative"
+        },
+        "adoption_fraction": {
+          "low": 0.05,
+          "central": 0.12,
+          "high": 0.3,
+          "unit": "deployment reach fraction",
+          "source": "LMIC device/connectivity limits (3.7B offline)"
+        },
+        "dalys_per_event": {
+          "low": 0.05,
+          "central": 0.1,
+          "high": 0.25,
+          "unit": "DALY-equiv per learner-yr",
+          "source": "Learning-gain wellbeing proxy"
+        }
+      },
       "claims": [
         {
           "id": 135,
@@ -6046,55 +6082,55 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.011486103919918944,
-          "central": 0.027732495279574353,
-          "high": 0.055475674031587124,
+          "low": 0.011256260955700282,
+          "central": 0.027774566114813284,
+          "high": 0.055134796354027925,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.08508562519572646
+              "varianceShare": 0.0873090324819869
             },
             {
               "step": 2,
-              "varianceShare": 0.18313307976581147
+              "varianceShare": 0.18533396356456158
             },
             {
               "step": 3,
-              "varianceShare": 0.18086329291313924
+              "varianceShare": 0.18406246558750394
             },
             {
               "step": 4,
-              "varianceShare": 0.5509180021253228
+              "varianceShare": 0.5432945383659477
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 4115345.9236263856,
-          "central": 11809172.923660493,
-          "high": 28791541.4999446,
+          "low": 4646.457180535719,
+          "central": 15415.39012537345,
+          "high": 45935.97557032535,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.08508562519572646
+              "varianceShare": 0.0873090324819869
             },
             {
               "step": 2,
-              "varianceShare": 0.18313307976581147
+              "varianceShare": 0.18533396356456158
             },
             {
               "step": 3,
-              "varianceShare": 0.18086329291313924
+              "varianceShare": 0.18406246558750394
             },
             {
               "step": 4,
-              "varianceShare": 0.5509180021253228
+              "varianceShare": 0.5432945383659477
             }
           ]
         }
@@ -6135,7 +6171,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 1000000000,
+          "central": 1600000000,
+          "high": 1600000000,
+          "unit": "students globally",
+          "source": "~1.6B students could receive more frequent feedback (UNESCO)"
+        },
+        "baseline_burden_rate": {
+          "low": 0.3,
+          "central": 0.5,
+          "high": 0.7,
+          "unit": "fraction feedback-deprived",
+          "source": "~69M teacher shortage; teachers spend 30-40% on grading -> feedback scarcity"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.12,
+          "unit": "dimensionless fraction",
+          "source": "Speed advantage inherent but learning-gain link moderate; conservative"
+        },
+        "adoption_fraction": {
+          "low": 0.05,
+          "central": 0.15,
+          "high": 0.3,
+          "unit": "deployment reach fraction",
+          "source": "Global AI-assessment penetration"
+        },
+        "dalys_per_event": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.1,
+          "unit": "DALY-equiv per student-yr",
+          "source": "Smaller learning-gain proxy (feedback speed vs full tutoring)"
+        }
+      },
       "claims": [
         {
           "id": 137,
@@ -6272,55 +6344,55 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.15771242633582874,
-          "central": 0.2001744487517369,
-          "high": 0.25096446857485816,
+          "low": 0.157131866144948,
+          "central": 0.20029638003070238,
+          "high": 0.25040202361807473,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.28847751290997087
+              "varianceShare": 0.2905149846224209
             },
             {
               "step": 2,
-              "varianceShare": 0.13487839144819064
+              "varianceShare": 0.1327203630686795
             },
             {
               "step": 3,
-              "varianceShare": 0.29142838560829726
+              "varianceShare": 0.28819639574601796
             },
             {
               "step": 4,
-              "varianceShare": 0.2852157100335412
+              "varianceShare": 0.28856825656288165
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 4460701.32194243,
-          "central": 8717455.822543897,
-          "high": 15551398.179098045,
+          "low": 30636.69227863479,
+          "central": 70801.00321320276,
+          "high": 154581.36346533097,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.28847751290997087
+              "varianceShare": 0.2905149846224209
             },
             {
               "step": 2,
-              "varianceShare": 0.13487839144819064
+              "varianceShare": 0.1327203630686795
             },
             {
               "step": 3,
-              "varianceShare": 0.29142838560829726
+              "varianceShare": 0.28819639574601796
             },
             {
               "step": 4,
-              "varianceShare": 0.2852157100335412
+              "varianceShare": 0.28856825656288165
             }
           ]
         }
@@ -6361,7 +6433,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 160000000,
+          "central": 400000000,
+          "high": 800000000,
+          "unit": "students at dependency risk",
+          "source": ">=10% of ~1.6B students (impact_estimate); range to 50%"
+        },
+        "baseline_burden_rate": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.5,
+          "unit": "fraction developing dependency",
+          "source": "Calculator-dependency analogue; productive-failure theory (Bjork 1994)"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.12,
+          "unit": "dimensionless fraction",
+          "source": "Cognitive-science grounded but population-outcome unmeasured; conservative"
+        },
+        "adoption_fraction": {
+          "low": 0.3,
+          "central": 0.5,
+          "high": 0.7,
+          "unit": "realization fraction",
+          "source": "AI tool adoption already high among students"
+        },
+        "dalys_per_event": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.15,
+          "unit": "DALY-equiv per student",
+          "source": "Reduced workforce readiness/adaptability (wellbeing proxy)"
+        }
+      },
       "claims": [
         {
           "id": 142,
@@ -6440,47 +6548,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.04040841092751264,
-          "central": 0.06367251774194464,
-          "high": 0.09728372938502207,
+          "low": 0.040152150369658766,
+          "central": 0.0637295092876698,
+          "high": 0.0968053155469187,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.3329147698952209
+              "varianceShare": 0.33238282071776654
             },
             {
               "step": 2,
-              "varianceShare": 0.3379562576369353
+              "varianceShare": 0.33386788870152984
             },
             {
               "step": 3,
-              "varianceShare": 0.32912897246784384
+              "varianceShare": 0.3337492905807037
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": -5444050.876564651,
-          "central": -2740546.8289811313,
-          "high": -1274976.9015635122,
+          "low": -40481.82252189804,
+          "central": -15193.031573232502,
+          "high": -5370.126289909631,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.3329147698952209
+              "varianceShare": 0.33238282071776654
             },
             {
               "step": 2,
-              "varianceShare": 0.3379562576369353
+              "varianceShare": 0.33386788870152984
             },
             {
               "step": 3,
-              "varianceShare": 0.32912897246784384
+              "varianceShare": 0.3337492905807037
             }
           ]
         }
@@ -6528,6 +6636,41 @@
           "high": 0.4,
           "unit": "share of harm averted",
           "source": "Anecdotal Wharton/Stanford reports of AI-literate students performing better; no RCTs; behavioral transfer outside classroom unproven (ToC chain_narrative)."
+        },
+        "addressable_population": {
+          "low": 110000000,
+          "central": 220000000,
+          "high": 220000000,
+          "unit": "higher-ed students",
+          "source": "~220M higher-ed students globally; reaching 50% target"
+        },
+        "baseline_burden_rate": {
+          "low": 0.3,
+          "central": 0.45,
+          "high": 0.6,
+          "unit": "fraction at dishonest-use risk",
+          "source": "AI cheating adoption 30-60% (ToC68)"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.03,
+          "central": 0.08,
+          "high": 0.15,
+          "unit": "dimensionless fraction",
+          "source": "Entirely speculative behavioral transfer; conservative"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.5,
+          "unit": "deployment reach fraction",
+          "source": "Curriculum reach (target 50% of higher ed)"
+        },
+        "dalys_per_event": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.12,
+          "unit": "DALY-equiv per student-yr",
+          "source": "Learning-integrity wellbeing proxy"
         }
       },
       "claims": [
@@ -6625,47 +6768,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.03916579086790009,
-          "central": 0.06321274060032539,
-          "high": 0.09614480481353282,
+          "low": 0.03986312973391478,
+          "central": 0.06346193301121385,
+          "high": 0.09733282896336552,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.33750308302240273
+              "varianceShare": 0.33148149963388995
             },
             {
               "step": 2,
-              "varianceShare": 0.3345412285963451
+              "varianceShare": 0.3367426339960424
             },
             {
               "step": 3,
-              "varianceShare": 0.3279556883812521
+              "varianceShare": 0.33177586637006773
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 635975.470810989,
-          "central": 1363545.6135943267,
-          "high": 2695104.1781747276,
+          "low": 625.0707539442475,
+          "central": 1687.7865110060188,
+          "high": 4241.428684753587,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.33750308302240273
+              "varianceShare": 0.33148149963388995
             },
             {
               "step": 2,
-              "varianceShare": 0.3345412285963451
+              "varianceShare": 0.3367426339960424
             },
             {
               "step": 3,
-              "varianceShare": 0.3279556883812521
+              "varianceShare": 0.33177586637006773
             }
           ]
         }
@@ -6706,7 +6849,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 1000000000,
+          "central": 1600000000,
+          "high": 1600000000,
+          "unit": "students globally",
+          "source": "~1.6B primary/secondary students (Bloom 2-sigma democratization)"
+        },
+        "baseline_burden_rate": {
+          "low": 0.4,
+          "central": 0.6,
+          "high": 0.8,
+          "unit": "fraction below personalized-instruction access",
+          "source": "Most students lack 1-on-1 tutoring (Bloom 2-sigma problem)"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.05,
+          "central": 0.12,
+          "high": 0.25,
+          "unit": "dimensionless fraction",
+          "source": "AI tutors deliver 0.2-0.6 SD gains (meta-analyses); fraction of outcome attributable"
+        },
+        "adoption_fraction": {
+          "low": 0.05,
+          "central": 0.15,
+          "high": 0.35,
+          "unit": "deployment reach fraction",
+          "source": "Near-zero marginal cost but device/access limits"
+        },
+        "dalys_per_event": {
+          "low": 0.05,
+          "central": 0.1,
+          "high": 0.25,
+          "unit": "DALY-equiv per student-yr",
+          "source": "Learning-gain wellbeing proxy (strong 2-sigma upside)"
+        }
+      },
       "claims": [
         {
           "id": 131,
@@ -6901,63 +7080,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.038165493145920236,
-          "central": 0.057928828774907425,
-          "high": 0.08545574386812661,
+          "low": 0.037965012063525386,
+          "central": 0.05761955044075673,
+          "high": 0.08532614826960166,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.14788624870030903
+              "varianceShare": 0.14958992453442835
             },
             {
               "step": 2,
-              "varianceShare": 0.14752736947739611
+              "varianceShare": 0.14548493661704362
             },
             {
               "step": 3,
-              "varianceShare": 0.3203549877007652
+              "varianceShare": 0.31758300120893734
             },
             {
               "step": 4,
-              "varianceShare": 0.3171569454033814
+              "varianceShare": 0.3173182260421226
             },
             {
               "step": 5,
-              "varianceShare": 0.06707444871814822
+              "varianceShare": 0.07002391159746792
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 11900121.061901763,
-          "central": 24851613.235051658,
-          "high": 48881132.25224287,
+          "low": 56820.45756746045,
+          "central": 140133.40523303277,
+          "high": 327089.200090933,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.14788624870030903
+              "varianceShare": 0.14958992453442835
             },
             {
               "step": 2,
-              "varianceShare": 0.14752736947739611
+              "varianceShare": 0.14548493661704362
             },
             {
               "step": 3,
-              "varianceShare": 0.3203549877007652
+              "varianceShare": 0.31758300120893734
             },
             {
               "step": 4,
-              "varianceShare": 0.3171569454033814
+              "varianceShare": 0.3173182260421226
             },
             {
               "step": 5,
-              "varianceShare": 0.06707444871814822
+              "varianceShare": 0.07002391159746792
             }
           ]
         }
@@ -6998,7 +7177,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 10000000,
+          "central": 50000000,
+          "high": 100000000,
+          "unit": "students under AI placement/yr",
+          "source": "Millions annually subject to AI-assisted placement (tracking, gifted, admissions)"
+        },
+        "baseline_burden_rate": {
+          "low": 0.1,
+          "central": 0.2,
+          "high": 0.35,
+          "unit": "fraction from underrepresented groups",
+          "source": "Share subject to disparate AES/placement bias"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.12,
+          "unit": "dimensionless fraction",
+          "source": "Compounding-tracking mechanism from traditional tracking; AI-bias attributable slice"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.45,
+          "unit": "deployment reach fraction",
+          "source": "AI placement-tool penetration"
+        },
+        "dalys_per_event": {
+          "low": 0.05,
+          "central": 0.15,
+          "high": 0.4,
+          "unit": "DALY-equiv per student",
+          "source": "Lower-opportunity tracking -> reduced lifetime outcomes (wellbeing proxy)"
+        }
+      },
       "claims": [
         {
           "id": 150,
@@ -7077,47 +7292,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.040016754066534946,
-          "central": 0.06349004636308948,
-          "high": 0.09750807392872994,
+          "low": 0.04036009286676057,
+          "central": 0.06419700640848248,
+          "high": 0.09771421904475462,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.3356907273620498
+              "varianceShare": 0.332586118393403
             },
             {
               "step": 2,
-              "varianceShare": 0.3386223982403299
+              "varianceShare": 0.3372478707976691
             },
             {
               "step": 3,
-              "varianceShare": 0.32568687439762023
+              "varianceShare": 0.33016601080892793
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": -5430509.7288200995,
-          "central": -2773343.3572548404,
-          "high": -1263943.4024074157,
+          "low": -5430.475060977681,
+          "central": -1953.6345932478105,
+          "high": -642.6131364527602,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.3356907273620498
+              "varianceShare": 0.332586118393403
             },
             {
               "step": 2,
-              "varianceShare": 0.3386223982403299
+              "varianceShare": 0.3372478707976691
             },
             {
               "step": 3,
-              "varianceShare": 0.32568687439762023
+              "varianceShare": 0.33016601080892793
             }
           ]
         }
@@ -7165,6 +7380,41 @@
           "high": 0.55,
           "unit": "share of harm averted",
           "source": "Universities shifting to oral exams/process portfolios/in-class demonstration; no evidence redesigned formats reliably measure competence in AI-available contexts (ToC chain_narrative)."
+        },
+        "addressable_population": {
+          "low": 1000000000,
+          "central": 1600000000,
+          "high": 1620000000,
+          "unit": "students at credential-integrity risk",
+          "source": "~1.6B students, ~220M higher ed (credentialing function at risk)"
+        },
+        "baseline_burden_rate": {
+          "low": 0.3,
+          "central": 0.45,
+          "high": 0.6,
+          "unit": "fraction exposed to AI-cheating norm shift",
+          "source": "AI cheating adoption 30-60% within 2 years (ToC68 anchor)"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.05,
+          "central": 0.1,
+          "high": 0.2,
+          "unit": "dimensionless fraction",
+          "source": "Share of credential harm attributable to assessment-integrity collapse"
+        },
+        "adoption_fraction": {
+          "low": 0.05,
+          "central": 0.15,
+          "high": 0.3,
+          "unit": "deployment reach fraction",
+          "source": "Instructor capacity, institutional inertia, resource inequality limit scaling"
+        },
+        "dalys_per_event": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.12,
+          "unit": "DALY-equiv per student-yr",
+          "source": "Credential-integrity wellbeing proxy"
         }
       },
       "claims": [
@@ -7262,47 +7512,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.0652237962849634,
-          "central": 0.09842068479329165,
-          "high": 0.14426007946157127,
+          "low": 0.06535271038354144,
+          "central": 0.09820309916813212,
+          "high": 0.14394390599380233,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.18894433615633188
+              "varianceShare": 0.18898075214800858
             },
             {
               "step": 2,
-              "varianceShare": 0.40588813659250944
+              "varianceShare": 0.4034400488928287
             },
             {
               "step": 3,
-              "varianceShare": 0.4051675272511587
+              "varianceShare": 0.4075791989591627
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 10076907.504602015,
-          "central": 21197283.657743257,
-          "high": 41251499.763689354,
+          "low": 9586.511530447542,
+          "central": 23641.05822791165,
+          "high": 56115.74070040458,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.18894433615633188
+              "varianceShare": 0.18898075214800858
             },
             {
               "step": 2,
-              "varianceShare": 0.40588813659250944
+              "varianceShare": 0.4034400488928287
             },
             {
               "step": 3,
-              "varianceShare": 0.4051675272511587
+              "varianceShare": 0.4075791989591627
             }
           ]
         }
@@ -7350,6 +7600,41 @@
           "high": 0.4,
           "unit": "share of harm averted",
           "source": "NYC Local Law 144 bias-audit analogue: audits surface and reduce disparate impact but do not eliminate it; no educational AI system has been audited->bias reduced->equity improved (terminal evidence None, ToC chain_narrative)."
+        },
+        "addressable_population": {
+          "low": 100000000,
+          "central": 300000000,
+          "high": 500000000,
+          "unit": "students under high-stakes AI",
+          "source": "Hundreds of millions under AI grading/placement/admissions"
+        },
+        "baseline_burden_rate": {
+          "low": 0.1,
+          "central": 0.2,
+          "high": 0.35,
+          "unit": "fraction from underrepresented groups",
+          "source": "Share at disparate-impact risk"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.12,
+          "unit": "dimensionless fraction",
+          "source": "Same AI-bias attributable slice as ToC64"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.45,
+          "unit": "deployment reach fraction",
+          "source": "Audit-mandate reach (terminal evidence None)"
+        },
+        "dalys_per_event": {
+          "low": 0.05,
+          "central": 0.15,
+          "high": 0.4,
+          "unit": "DALY-equiv per student",
+          "source": "Disparity-averted wellbeing proxy (mirrors ToC64)"
         }
       },
       "claims": [
@@ -7447,47 +7732,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.01682384662977305,
-          "central": 0.04035511090476793,
-          "high": 0.08085341722166736,
+          "low": 0.016891870750976833,
+          "central": 0.04049812564477381,
+          "high": 0.08025819197539123,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.19807564154447133
+              "varianceShare": 0.19969013471151775
             },
             {
               "step": 2,
-              "varianceShare": 0.20236066650938347
+              "varianceShare": 0.20353886359535445
             },
             {
               "step": 3,
-              "varianceShare": 0.5995636919461451
+              "varianceShare": 0.5967710016931279
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 292718.02018503495,
-          "central": 850411.401591071,
-          "high": 2074525.172715031,
+          "low": 481.3959824324528,
+          "central": 1754.2509363542854,
+          "high": 5768.558250994567,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.19807564154447133
+              "varianceShare": 0.19969013471151775
             },
             {
               "step": 2,
-              "varianceShare": 0.20236066650938347
+              "varianceShare": 0.20353886359535445
             },
             {
               "step": 3,
-              "varianceShare": 0.5995636919461451
+              "varianceShare": 0.5967710016931279
             }
           ]
         }
@@ -7528,7 +7813,43 @@
         "California"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 3000000,
+          "central": 4000000,
+          "high": 5800000,
+          "unit": "CA K-12 students",
+          "source": "~5.8M CA K-12; ~60% free/reduced lunch; ~1.1M English Learners (achievement-gap target)"
+        },
+        "baseline_burden_rate": {
+          "low": 0.3,
+          "central": 0.45,
+          "high": 0.6,
+          "unit": "fraction below proficiency",
+          "source": "CAASPP 2024-25 persistent gaps; large shares below math/ELA proficiency"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.03,
+          "central": 0.08,
+          "high": 0.18,
+          "unit": "dimensionless fraction",
+          "source": "AI tutoring meta-analyses 0.2-0.6 SD; share of gap closable"
+        },
+        "adoption_fraction": {
+          "low": 0.1,
+          "central": 0.25,
+          "high": 0.45,
+          "unit": "deployment reach fraction",
+          "source": "CITE-approved CA AI tutoring rollout; LAUSD court-mandated tutoring"
+        },
+        "dalys_per_event": {
+          "low": 0.05,
+          "central": 0.1,
+          "high": 0.2,
+          "unit": "DALY-equiv per student-yr",
+          "source": "Learning-gain wellbeing proxy"
+        }
+      },
       "claims": [
         {
           "id": 300,
@@ -7740,63 +8061,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.04756399313068621,
-          "central": 0.07153050415064768,
-          "high": 0.1032288147353247,
+          "low": 0.047021715929898705,
+          "central": 0.07134234154131075,
+          "high": 0.10309683474053329,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.07466195642613774
+              "varianceShare": 0.0744695750113607
             },
             {
               "step": 2,
-              "varianceShare": 0.16271375462182452
+              "varianceShare": 0.1617094734273371
             },
             {
               "step": 3,
-              "varianceShare": 0.3408412072457343
+              "varianceShare": 0.34099560447844884
             },
             {
               "step": 4,
-              "varianceShare": 0.3459139005267008
+              "varianceShare": 0.3484781422289896
             },
             {
               "step": 5,
-              "varianceShare": 0.07586918117960273
+              "varianceShare": 0.07434720485386373
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 1482749.9205870267,
-          "central": 3080408.526913995,
-          "high": 5915820.090314121,
+          "low": 154.1809387431952,
+          "central": 351.78340243370525,
+          "high": 781.5957401946381,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.07466195642613774
+              "varianceShare": 0.0744695750113607
             },
             {
               "step": 2,
-              "varianceShare": 0.16271375462182452
+              "varianceShare": 0.1617094734273371
             },
             {
               "step": 3,
-              "varianceShare": 0.3408412072457343
+              "varianceShare": 0.34099560447844884
             },
             {
               "step": 4,
-              "varianceShare": 0.3459139005267008
+              "varianceShare": 0.3484781422289896
             },
             {
               "step": 5,
-              "varianceShare": 0.07586918117960273
+              "varianceShare": 0.07434720485386373
             }
           ]
         }
@@ -7837,7 +8158,43 @@
         "Global"
       ],
       "skepticalReview": null,
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 200000000,
+          "central": 1000000000,
+          "high": 1620000000,
+          "unit": "students at credential-devaluation risk",
+          "source": "~1.6B students, ~220M higher ed; credential signal at risk"
+        },
+        "baseline_burden_rate": {
+          "low": 0.3,
+          "central": 0.45,
+          "high": 0.6,
+          "unit": "fraction in normalized-cheating cohort",
+          "source": "AI cheating 30-60% adoption within 2yr; Turnitin 11% AI-flagged"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.12,
+          "unit": "dimensionless fraction",
+          "source": "Detection ineffective + norm shift; credential-devaluation attributable slice"
+        },
+        "adoption_fraction": {
+          "low": 0.3,
+          "central": 0.5,
+          "high": 0.7,
+          "unit": "realization fraction",
+          "source": "Norm shift outpaces institutional adaptation"
+        },
+        "dalys_per_event": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.15,
+          "unit": "DALY-equiv per student",
+          "source": "Credential-signal loss -> education-to-employment friction (wellbeing proxy)"
+        }
+      },
       "claims": [
         {
           "id": 161,
@@ -7933,47 +8290,47 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.06548893094243861,
-          "central": 0.09923504683016414,
-          "high": 0.14247843185552025,
+          "low": 0.06679491023264389,
+          "central": 0.09942515519946665,
+          "high": 0.14176127511133985,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.18972495999469477
+              "varianceShare": 0.18718480354627137
             },
             {
               "step": 2,
-              "varianceShare": 0.4047550884440344
+              "varianceShare": 0.40235359483919986
             },
             {
               "step": 3,
-              "varianceShare": 0.40551995156127074
+              "varianceShare": 0.4104616016145289
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": -81882568.94645068,
-          "central": -42958792.705905065,
-          "high": -20442760.68483945,
+          "low": -195170.90515183986,
+          "central": -80165.10602058255,
+          "high": -29876.228241497603,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.18972495999469477
+              "varianceShare": 0.18718480354627137
             },
             {
               "step": 2,
-              "varianceShare": 0.4047550884440344
+              "varianceShare": 0.40235359483919986
             },
             {
               "step": 3,
-              "varianceShare": 0.40551995156127074
+              "varianceShare": 0.4104616016145289
             }
           ]
         }
@@ -21424,7 +21781,43 @@
         },
         "createdAt": "2026-06-11 01:35:04"
       },
-      "impactModel": null,
+      "impactModel": {
+        "addressable_population": {
+          "low": 9000000,
+          "central": 10000000,
+          "high": 13000000,
+          "unit": "SA public-school learners",
+          "source": "~13M SA public-school learners; ~75-80% in no-fee quintile 1-3 schools (target)"
+        },
+        "baseline_burden_rate": {
+          "low": 0.78,
+          "central": 0.81,
+          "high": 0.81,
+          "unit": "fraction not reading for meaning",
+          "source": "PIRLS 2021: 81% of Grade 4 cannot read for meaning; 2030 Reading Panel ~80% Grade 3"
+        },
+        "ai_attributable_fraction": {
+          "low": 0.02,
+          "central": 0.05,
+          "high": 0.12,
+          "unit": "dimensionless fraction",
+          "source": "Reduced-inequality endpoint unattributable to single intervention; conservative learning-gain share"
+        },
+        "adoption_fraction": {
+          "low": 0.05,
+          "central": 0.15,
+          "high": 0.3,
+          "unit": "deployment reach fraction",
+          "source": "Device/connectivity limits in quintile 1-3 schools"
+        },
+        "dalys_per_event": {
+          "low": 0.05,
+          "central": 0.1,
+          "high": 0.2,
+          "unit": "DALY-equiv per learner-yr",
+          "source": "Learning-gain wellbeing proxy: literacy gain -> lifetime QoL/earnings"
+        }
+      },
       "claims": [
         {
           "id": 51,
@@ -21812,63 +22205,63 @@
       "aggregates": [
         {
           "metric": "chain-success-probability",
-          "low": 0.0011953667551538364,
-          "central": 0.0038595970367206363,
-          "high": 0.010261104322129542,
+          "low": 0.0011617243679640928,
+          "central": 0.0038854366894062204,
+          "high": 0.010357781489830829,
           "unit": "probability",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.07585966910377114
+              "varianceShare": 0.07711589349276829
             },
             {
               "step": 2,
-              "varianceShare": 0.34856960838767026
+              "varianceShare": 0.34081780932669165
             },
             {
               "step": 3,
-              "varianceShare": 0.11613246799178582
+              "varianceShare": 0.11563524672918551
             },
             {
               "step": 4,
-              "varianceShare": 0.11604506355337472
+              "varianceShare": 0.12009606469320311
             },
             {
               "step": 5,
-              "varianceShare": 0.34339319096339815
+              "varianceShare": 0.34633498575815147
             }
           ]
         },
         {
           "metric": "expected-impact-index",
-          "low": 44627.84779362775,
-          "central": 162329.77247560874,
-          "high": 504319.64948977606,
+          "low": 8.782611557086003,
+          "central": 35.190719531421266,
+          "high": 116.56909149443675,
           "unit": "people-equiv",
           "method": "monte-carlo-10000",
           "paramsHash": "default",
           "sensitivity": [
             {
               "step": 1,
-              "varianceShare": 0.07585966910377114
+              "varianceShare": 0.07711589349276829
             },
             {
               "step": 2,
-              "varianceShare": 0.34856960838767026
+              "varianceShare": 0.34081780932669165
             },
             {
               "step": 3,
-              "varianceShare": 0.11613246799178582
+              "varianceShare": 0.11563524672918551
             },
             {
               "step": 4,
-              "varianceShare": 0.11604506355337472
+              "varianceShare": 0.12009606469320311
             },
             {
               "step": 5,
-              "varianceShare": 0.34339319096339815
+              "varianceShare": 0.34633498575815147
             }
           ]
         }
@@ -23827,6 +24220,21 @@
       "madeBy": "claude-opus-4-8",
       "tocId": null,
       "createdAt": "2026-06-14 00:34:30"
+    },
+    {
+      "id": 35,
+      "map": null,
+      "type": "investment-quantification",
+      "decision": "Ground-up DALY model populated for 9 Climate/Energy ToCs (11,31,32,34,55,56,57,58,59). CO2-denominated ToCs (32,55,56,57,58,59) use dalys_per_event = mortality cost of carbon (Bressler 2021, Nat Commun: 2.26e-4 deaths/tCO2) x ~30 DALYs/death = 6.8e-3 DALYs/tonne. CA hazard ToCs (31 earthquake, 34 wildfire) use annualized casualty rates; SA grid (11) uses an economic->QoL proxy.",
+      "rationale": "Climate/Energy DALY batch. CA single-state ToCs (11,31,32,34) compute modest on the mortality-DALY lens (10^2-10^3 DALYs/yr) because their headline scale is economic/property loss ($40B wildfire, R2.8tn load-shedding), a deliberate understatement of economic ToCs by the health-DALY model. Global climate ToCs land 10k-560k DALYs/yr consistent with Large/Transformational.",
+      "runnerUp": "Categorical impact_scale fallback",
+      "confidence": "medium",
+      "reversalCondition": "David reviews CO2->DALY conversion constant and CA economic-ToC understatement; updated SCC-mortality or grid-emission-factor data shifts ranges.",
+      "reviewStatus": "pending",
+      "aggregateImpact": "high",
+      "madeBy": "claude-opus-4-8",
+      "tocId": null,
+      "createdAt": "2026-06-14 00:36:31"
     }
   ],
   "parameters": [
@@ -24065,9 +24473,9 @@
     {
       "map": "ai-for-good-global",
       "metric": "net-expected-impact",
-      "low": -43498911.425314024,
-      "central": 47054328.79839157,
-      "high": 132360013.63309823,
+      "low": -59994592.872899085,
+      "central": 18998882.82719785,
+      "high": 93142729.61157694,
       "unit": "people-equiv",
       "method": "draw-sum-10000",
       "sensitivity": null
@@ -24075,9 +24483,9 @@
     {
       "map": "ai-for-good-global",
       "metric": "net-expected-impact-comonotonic",
-      "low": -285205881.9020618,
-      "central": 29464763.069045633,
-      "high": 396194086.56048286,
+      "low": -225551404.0103845,
+      "central": 6224027.685550226,
+      "high": 274573371.30794954,
       "unit": "people-equiv",
       "method": "draw-sum-comonotonic-10000",
       "sensitivity": null
@@ -24085,9 +24493,9 @@
     {
       "map": "south-africa",
       "metric": "net-expected-impact",
-      "low": -301890.8505047048,
-      "central": 335127.6079605047,
-      "high": 964926.6928471623,
+      "low": -484639.3577526872,
+      "central": 127745.45717927741,
+      "high": 643995.5254249421,
       "unit": "people-equiv",
       "method": "draw-sum-10000",
       "sensitivity": null
@@ -24095,9 +24503,9 @@
     {
       "map": "south-africa",
       "metric": "net-expected-impact-comonotonic",
-      "low": -774801.7130049622,
-      "central": 229413.9386005989,
-      "high": 1547751.9816297079,
+      "low": -819420.7781870328,
+      "central": 67119.35684452154,
+      "high": 1043548.9012314263,
       "unit": "people-equiv",
       "method": "draw-sum-comonotonic-10000",
       "sensitivity": null
@@ -24288,9 +24696,9 @@
       "map": "ai-for-good-global",
       "metric": "net-expected-impact",
       "date": "2026-06-14",
-      "low": -43498911.425314024,
-      "central": 47054328.79839157,
-      "high": 132360013.63309823,
+      "low": -59994592.872899085,
+      "central": 18998882.82719785,
+      "high": 93142729.61157694,
       "unit": "people-equiv"
     },
     {
@@ -24315,9 +24723,9 @@
       "map": "south-africa",
       "metric": "net-expected-impact",
       "date": "2026-06-14",
-      "low": -301890.8505047048,
-      "central": 335127.6079605047,
-      "high": 964926.6928471623,
+      "low": -484639.3577526872,
+      "central": 127745.45717927741,
+      "high": 643995.5254249421,
       "unit": "people-equiv"
     }
   ]
