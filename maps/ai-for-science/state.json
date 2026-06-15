@@ -1,0 +1,15 @@
+{
+  "map": "ai-for-science",
+  "phase": "phase-1-methodology",
+  "status": "in-progress",
+  "tocs": {
+    "78": { "name": "Symbolic Regression / AI Theory Discovery", "status": "aggregated", "discovery_significance": "Major", "skeptic_verdict": "conditional" },
+    "79": { "name": "AI Foundation Models for Sky Surveys", "status": "aggregated", "discovery_significance": "Major", "skeptic_verdict": "pass" },
+    "80": { "name": "Single-Cell & Genomic Foundation Models", "status": "aggregated", "discovery_significance": "Major", "skeptic_verdict": "conditional" },
+    "81": { "name": "ML Anomaly Detection + Simulation Surrogates in Particle Physics", "status": "aggregated", "discovery_significance": "Incremental", "skeptic_verdict": "pass" },
+    "82": { "name": "Connectomics + Neural Foundation Models", "status": "aggregated", "discovery_significance": "Major", "skeptic_verdict": "conditional" },
+    "83": { "name": "AI Climate/Earth-System Emulators (process understanding)", "status": "aggregated", "discovery_significance": "Major", "skeptic_verdict": "conditional" }
+  },
+  "notes": "State machine: phase-0-scaffold \u2192 phase-1-methodology \u2192 research \u2192 review \u2192 aggregate \u2192 shipped. Each ToC: pending \u2192 screened \u2192 researching \u2192 researched \u2192 reviewing \u2192 reviewed \u2192 aggregated | BLOCKED | EXCLUDED-RISK. Task 8 (david-review-fix-plan): backfilled discovery_significance for 8 existing science ToCs; screened 6 new seeds (all PASS, none EXCLUDED-RISK); researched + skeptically reviewed all 6 new ToCs (ids 78-83).",
+  "updated_at": "2026-06-13T00:00:00+00:00"
+}

@@ -1,0 +1,45 @@
+# Funder brief — AI-Generated Research Fraud → Polluted Literature → Eroded Scientific Trust
+
+*AI for Science · Scientific Research · Harm · status: research-complete*
+
+**Chain-success probability:** 16% (P10–P90: 12%–21%)
+**Expected impact:** −7.0M people-equivalent/yr (−12.7M – −3.5M)
+**Impact scale:** Large (achievable: Large)
+**Weakest link:** Speculative · **Primary gap:** Needs Evidence
+
+## The chain
+
+This HARM chain claims that LLMs have driven the marginal cost of producing plausible fake papers, fabricated data, and fake peer reviews toward zero, that this fraudulent output is measurably entering the published literature, that polluted literature wastes resources and corrupts downstream science, and that the accumulation erodes public and professional trust in science. Evidence is strongest at the front of the chain: AI-assisted text is demonstrably pervasive (>=13.5% of 2024 abstracts), retractions and paper-mill output are surging on hard counts, and detection markers (tortured phrases, 'as an AI language model' artifacts, ~147k hallucinated citations) are documented. The chain weakens at the back: the causal link from polluted literature to a measurable, AI-attributable decline in scientific trust is largely unmeasured — trust in scientists declined post-2019, but surveys attribute this mainly to politicization and the pandemic, not to AI fraud. The key tension is that science's own self-correction machinery (peer review, retraction, replication, and a fast-growing detection industry) may absorb the shock, turning this into a costly arms race rather than a trust collapse.
+
+## Steps
+
+| Step | Claim | Evidence | Value if we stop here | AI changes this? |
+|---|---|---|---|---|
+| 1 | LLMs drive the marginal cost of producing plausible fake papers, fabricated data, fake citations, and fake peer reviews toward zero, enabling industrial-scale fraud production. | Strong | Low (HARMED: honest authors and reviewers whose finite time competes against a flood of cheap fake submissions. Perverse beneficiaries (who profit from the harm): paper mills, metrics-gaming authors, predatory operations. Severity if we stop at S1 is Low -- a cheap-capability premise that has not yet, on its own, contaminated anything.) | Yes |
+| 2 | Cheap AI-generated and AI-assisted fraudulent content measurably enters the published scientific literature at scale. | Strong | Large (HARMED: readers, meta-analysts and systematic reviewers who ingest polluted literature; journals and publishers bearing cleanup costs (Wiley est. $35-40M on the Hindawi paper-mill cleanup). Severity if we stop at S2 is Large -- the shared evidence commons is measurably contaminated, affecting the ~10M+ research community and downstream public.) | Yes |
+| 3 | Polluted literature corrupts downstream science — wasting reviewer/editorial resources, contaminating meta-analyses and clinical evidence, and misdirecting research effort. | Moderate | Large (HARMED: meta-analysts, clinicians and patients relying on synthesized evidence, funders financing follow-on work built on fake results, and journals spending on cleanup. Severity if we stop at S3 is Large -- contaminated work persists and seeds downstream evidence because detectors catch <50% of retracted papers.) | Partially |
+| 4 | Accumulating literature pollution measurably erodes public and professional trust in science. | Speculative | Low (HARMED (asserted, not established): the general public's ability to trust scientific consensus, the scientific community's reputation/funding, and evidence-based policymaking. But the harmed-party claim at S4 is hypothetical: the measured trust decline is attributed to political polarization and COVID, not AI fraud, so the AI-attributable severity here is Low/unestablished -- possibly zero, possibly positive if visible self-correction reinforces trust.) | Partially |
+
+## The ask
+
+For this harm map, the highest-leverage action is what most REDUCES the harm: fund a universal, open, audited pre-publication provenance and screening layer -- scale the STM Integrity Hub (already ~125k papers/month across ~40 publishers, ~1,000 paper-mill intercepts/month) into cross-publisher universal adoption -- PAIRED WITH an independent randomized evaluation of detectors' real-world catch rate (a genuine Needs-Evidence gap: current detectors flag <50% of retracted papers). A coordinated $20-100M philanthropic + publisher-consortium investment attacks the achievable contamination harm at the point of submission, where it conditions downstream pollution and (if any) trust effects simultaneously. Note the boundary: this mitigates the well-evidenced CONTAMINATION harm; it does not rescue the chain's named trust-collapse endpoint, which is counter-attributed (Pew/PNAS assign the trust decline to politicization and COVID, not AI fraud) and remains unmeasured.
+
+Generative AI has made fake science cheap to mass-produce and the published record is visibly contaminated -- >10,000 retractions in 2023, ~147,000 hallucinated citations in 2025. That contamination harm is Large and well-evidenced at the front of the chain (S1-S3), and a modest coordinated investment in shared, open, pre-publication detection and provenance infrastructure -- plus an honest randomized evaluation of whether today's detectors actually work (they catch <50% of retracted papers) -- would most directly reduce it. The chain's named endpoint, eroded trust in science, is NOT established: the measured trust decline is attributed to political polarization and COVID, not AI fraud, and visible self-correction may reinforce trust. Fund the contamination mitigation, which is the harm-reduction lever; treat trust collapse as a hypothesized, unmeasured risk rather than a demonstrated outcome.
+
+## What the skeptical review found
+
+> 1. THE TERMINAL LINK IS SEVERED, NOT WEAK (S4). The chain ends in 'eroded scientific trust,' but the only measured trust decline is attributed by Pew/PNAS to political polarization and COVID -- Republicans show the steepest drop AND the fastest recovery, a partisan signal AI fraud cannot explain. No study isolates an AI-fraud trust effect. The feared end-state is connected to the measured harm by assertion, not evidence. Step 4 stays Speculative; the harm-as-feared (trust collapse) is unestablished. 2. THE CHAIN-NEGATING DAMPER IS UNRESOLVED IN THE HARM'S FAVOR (C1). Scientific self-correction -- peer review, retraction, the STM Integrity Hub (~125k papers/mo, ~1k intercepts/mo), the detector industry -- may quarantine fraud faster than it accumulates, and visible correction can *raise* trust. Whether the apparatus scales faster than the fraud is unmeasured (detectors flag <50% of retracted papers), so the harm's propagation is not established to outrun its own correction. 3. THE FRONT IS OVER-COUNTED (C4, C5). The Strong-looking S2 numbers conflate AI-fabricated fraud with legitimate AI language-polishing (the 13.5% figure is mostly honest polishing) and with better back-catalogue detection (the retraction surge is partly more looking, not more fraud). The AI-fraud-attributable fraction is not isolated -- which is exactly why S2 keeps gap=1 despite Strong evidence on the phenomenon. Net: the chain reliably demonstrates CONTAMINATION (Large, achievable) but does not demonstrate the TRUST-COLLAPSE it is named for.
+
+## Sources
+
+- [The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search](https://arxiv.org/pdf/2504.08066)
+- [AI tools combat paper mill fraud in scientific publishing as peer review system struggles](https://www.chemistryworld.com/features/ai-tools-tackle-paper-mill-fraud-overwhelming-peer-review/4022253.article)
+- [Hindawi reveals process for retracting more than 8,000 paper mill articles](https://retractionwatch.com/2023/12/19/hindawi-reveals-process-for-retracting-more-than-8000-paper-mill-articles/)
+- [Delving into LLM-assisted writing in biomedical publications through excess vocabulary](https://www.science.org/doi/10.1126/sciadv.adt3813)
+- [AI-generated fake citations are flooding scientific literature across publications, scientists warn](https://phys.org/news/2026-05-ai-generated-fake-citations-scientific.html)
+- [Tortured phrases: A dubious writing style emerging in science](https://arxiv.org/abs/2107.06751)
+- [AI unreliable in identifying retracted research papers, says study](https://retractionwatch.com/2025/11/19/ai-unreliable-identifying-retracted-research-papers-study/)
+- [Confabulated references in the age of AI: contamination of the biomedical scientific literature](https://www.explorationpub.com/Journals/em/Article/1001385)
+- [Trends in US public confidence in science and opportunities for progress](https://www.pnas.org/doi/10.1073/pnas.2319488121)
+- [The Erosion of Public Trust and Accountability in Science due to Scientific Misconduct](https://nationalmatters.org/2024/05/28/the-erosion-of-public-trust-and-accountability-in-science-due-to-scientific-misconduct/)
+- [AI-Generated Scientific Papers: Crisis? What Crisis?](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12810629/)

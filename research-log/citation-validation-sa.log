@@ -1,0 +1,111 @@
+Validating 109 source(s)...
+  [FLAG] #1 crossref/metadata-mismatch — High-performance automated abstract screening with large language model ensemble
+  [FLAG] #2 all/not-found — Fabricated citations: an audit across 2.5 million biomedical papers
+  [PASS] #6 url-check/verified — MIT disavows doctoral student's paper on AI productivity benefits
+  [FLAG] #10 crossref/metadata-mismatch — How accurately can one predict drug binding modes using AlphaFold models?
+  [FLAG] #12 crossref/metadata-mismatch — AI Meets IPF: Taking an AI-Designed Drug from Target Discovery to Phase IIa (Ren
+  [FLAG] #16 crossref/metadata-mismatch — Artificial Intelligence in Small-Molecule Drug Discovery: A Critical Review of M
+  [FLAG] #24 crossref/metadata-mismatch — New analysis raises doubts over autonomous lab's materials discoveries
+  [FLAG] #27 arxiv/metadata-mismatch — Evaluating Sakana's AI Scientist for Autonomous Research: Wishful Thinking or an
+  [FLAG] #28 crossref/metadata-mismatch — High-performance automated abstract screening with large language model ensemble
+  [FLAG] #29 all/not-found — Fabricated citations: an audit across 2.5 million biomedical papers
+  [FLAG] #46 all/not-found — Resolving the Interconnection Queue Bottleneck Along with Transmission Expansion
+  [FLAG] #48 all/not-found — Grid connection barriers to renewable energy deployment in the United States (Sc
+  [FLAG] #57 all/not-found — AI's math problem: FrontierMath benchmark shows how far technology still has to 
+  [FLAG] #64 crossref/metadata-mismatch — How accurately can one predict drug binding modes using AlphaFold models?
+  [FLAG] #66 crossref/metadata-mismatch — AI Meets IPF: Taking an AI-Designed Drug from Target Discovery to Phase IIa (Ren
+  [FLAG] #70 crossref/metadata-mismatch — Artificial Intelligence in Small-Molecule Drug Discovery: A Critical Review of M
+  [FLAG] #87 arxiv/metadata-mismatch — Probabilistic weather forecasting with machine learning (GenCast)
+  [FLAG] #109 all/not-found — The Erosion of Public Trust and Accountability in Science due to Scientific Misc
+  [PASS] #111 url-check/verified — AI-Driven Predictive Maintenance: The Future of Reliability in Power Plants
+  [PASS] #112 crossref/verified — Enhancing Electricity Load Forecasting with Machine Learning and Deep Learning
+  [PASS] #113 url-check/verified — Automated Machine Learning for Short-term Electric Load Forecasting
+  [PASS] #114 url-check/verified — Eskom bets on AI to build self-healing grid and boost energy security
+  [FLAG] #115 all/not-found — UP, Eskom, and SANEDI harness AI to transform South Africa's energy future
+  [PASS] #116 url-check/verified — Loadshedding remains suspended as investments in the generation recovery plan co
+  [PASS] #117 url-check/verified — Eskom report says SA's rooftop solar generation doubled in two years
+  [FLAG] #118 all/not-found — Report into Eskom coal fleet: 'Fixation on EAF is a dead end'
+  [PASS] #119 url-check/verified — Reflections on load-shedding and potential GDP (SARB Occasional Bulletin)
+  [FLAG] #120 all/not-found — Reforming South Africa's electricity sector — OECD Economic Surveys: South Afric
+  [FLAG] #121 all/not-found — South Africa's load shedding crisis costs economy R2.8 trillion in 2023
+  [PASS] #122 crossref/verified — Exploring the Impact of Artificial Intelligence in Advancing Smart Learning in E
+  [PASS] #123 arxiv/verified — Effective and Scalable Math Support: Evidence on the Impact of an AI Tutor on Ma
+  [PASS] #124 arxiv/verified — AI tutoring can safely and effectively support students: An exploratory RCT in U
+  [PASS] #125 arxiv/verified — AfroBench: How Good are Large Language Models on African Languages?
+  [PASS] #126 arxiv/verified — Geographical Distance Is The New Hyperparameter: Finding the Optimal Pre-trained
+  [PASS] #127 url-check/verified — SADiLaR Activities and Projects
+  [PASS] #128 url-check/verified — UCT researchers join national effort to build AI tools for African languages
+  [PASS] #129 url-check/verified — Digital divide in South Africa (overview of access statistics)
+  [PASS] #130 url-check/verified — Measuring, assessing and redressing digital inequality and data injustice on the
+  [PASS] #131 url-check/verified — The digital divide at three disadvantaged secondary schools in Gauteng, South Af
+  [PASS] #132 url-check/verified — Impact evaluation of Funda Wande in-service teacher coaching intervention: Findi
+  [PASS] #133 url-check/verified — Learning gaps by socio-economic status and gender in South Africa (Policy Brief,
+  [PASS] #134 crossref/verified — A systematic review of the effectiveness of reading comprehension interventions 
+  [PASS] #135 url-check/verified — The Persistence of South African Educational Inequalities: The Need for Understa
+  [FLAG] #136 all/not-found — Inequalities and education in South Africa: A scoping review
+  [PASS] #137 url-check/verified — PIRLS 2021 Overview of Key Findings (Zenex Foundation / Centre for Evaluation & 
+  [PASS] #138 crossref/verified — Computer-aided detection of tuberculosis from chest radiographs in a tuberculosi
+  [FLAG] #139 crossref/metadata-mismatch — Performance of CAD4TB artificial intelligence technology in TB screening program
+  [PASS] #140 crossref/verified — Clinical evaluation of computer-aided digital x-ray detection of pulmonary tuber
+  [PASS] #141 url-check/verified — Effectiveness and cost-effectiveness of community-based TB screening algorithms 
+  [PASS] #142 crossref/verified — Subclinical tuberculosis linkage to care and completion of treatment following c
+  [PASS] #143 crossref/verified — Investigating linkage to care between hospitals and primary care clinics for peo
+  [PASS] #144 crossref/verified — Reducing Initial Loss to Follow-up Among People With Bacteriologically Confirmed
+  [PASS] #145 crossref/verified — Early mortality in tuberculosis patients initially lost to follow up following d
+  [FLAG] #146 crossref/metadata-mismatch — Early Outcomes Of Decentralized Care for Rifampicin-Resistant Tuberculosis in Jo
+  [FLAG] #147 crossref/metadata-mismatch — The contribution of TB rapid diagnostic testing in reducing TB-related mortality
+  [PASS] #148 crossref/verified — Mortality during tuberculosis treatment in South Africa using an 8-year analysis
+  [PASS] #149 url-check/verified — 56 000 TB deaths in SA in 2023, according to WHO
+  [PASS] #150 crossref/verified — Accuracy of a Smartphone-Based Object Detection Model, PlantVillage Nuru, in Ide
+  [PASS] #151 crossref/verified — Challenges and opportunities in smallholder agriculture digitization in South Af
+  [PASS] #152 url-check/verified — Utilisation of Digital Technologies by Smallholder Farmers in South Africa
+  [PASS] #153 crossref/verified — Bridging the digital divide: exploring the challenges and solutions for digital 
+  [PASS] #154 crossref/verified — Meta-analysis of the impacts of digital information interventions on agricultura
+  [PASS] #155 url-check/verified — The Struggles of Smallholder Farmers in South African Agricultural Value Chains
+  [PASS] #156 crossref/verified — Meta-analysis of the impacts of digital information interventions on agricultura
+  [PASS] #157 url-check/verified — The determinants of crop productivity and its effect on food and nutrition secur
+  [PASS] #158 crossref/verified — Effect of market participation on the food and nutrition security status of the 
+  [PASS] #159 url-check/verified — Smallholder farmers, agricultural sustainability and global food security
+  [PASS] #160 url-check/verified — SARS doubles down on AI, machine learning after revenue gains
+  [PASS] #161 url-check/verified — SARS crosses R2tn as AI reshapes tax collection
+  [PASS] #162 url-check/verified — Compliance efforts of SARS bear fruit and underpin the positive revenue results
+  [PASS] #163 url-check/verified — We discovered massive fraud in SASSA's SRD system
+  [PASS] #164 url-check/verified — SASSA to bring in biometrics for all grant applications from September
+  [FLAG] #165 all/not-found — 210,000 social grant beneficiaries flagged for not disclosing income
+  [FLAG] #166 all/not-found — Sassa underspent R4bn on SRD grants, says Auditor General
+  [FLAG] #167 all/not-found — Changes for 'unbearably long queues' at Home Affairs in South Africa
+  [PASS] #168 url-check/verified — Schreiber's big five fixes: can Home Affairs' five-point plan resolve SA's immig
+  [PASS] #169 url-check/verified — Branch Appointment Booking System (BABS)
+  [FLAG] #170 all/not-found — State IT agency in trouble (Auditor-General declares SITA a systemic risk)
+  [PASS] #171 url-check/verified — State spends billions but IT systems still failing
+  [PASS] #172 url-check/verified — SITA Governance and Performance Failures Put State IT Infrastructure at Risk
+  [PASS] #173 url-check/verified — South Africans see corruption as a national priority, give government worst scor
+  [PASS] #174 url-check/verified — South Africans' trust in state institutions and political parties reaches new lo
+  [FLAG] #175 all/not-found — How does e-government use affect citizens' trust in government? Empirical eviden
+  [PASS] #176 url-check/verified — Are mining robots putting mining jobs at risk?
+  [PASS] #177 url-check/verified — Artificial Intelligence in the South African Financial Sector
+  [PASS] #178 url-check/verified — Conversational AI For Business Process Outsource Centres – Speaking South Africa
+  [FLAG] #179 all/not-found — South Africa’s big banks quietly cut over 7,000 jobs
+  [FLAG] #180 all/not-found — How South Africa’s Mining Automation Push is Creating Safer, High-Tech Jobs
+  [FLAG] #181 all/not-found — Major banks closing down and shrinking branches in South Africa
+  [PASS] #182 url-check/verified — Many jobs in South Africa could soon be automated, and the country isn’t prepare
+  [PASS] #183 url-check/verified — South Africa’s Youth and the Labour Market in Q1 2026 (QLFS)
+  [PASS] #184 url-check/verified — Will automation kill South African jobs? No, say new studies
+  [PASS] #185 url-check/verified — South Africa’s Global Business Services Sector boomed in 2024, Creating Thousand
+  [PASS] #186 url-check/verified — Why is South Africa in desperate need of new skills?
+  [PASS] #187 url-check/verified — Quarterly Labour Force Survey, Q4 2025
+  [PASS] #188 url-check/verified — South Africa Unemployment Rate
+  [PASS] #189 crossref/verified — Timely poacher detection and localization using sentinel animal movement
+  [FLAG] #190 arxiv/metadata-mismatch — Deploying PAWS: Field Optimization of the Protection Assistant for Wildlife Secu
+  [PASS] #191 url-check/verified — ShotSpotter helps reduce rhino poaching in Kruger National Park (gunshot localis
+  [PASS] #192 url-check/verified — Tech alone won't stop poaching, but it's changing how rangers work (Mongabay)
+  [PASS] #193 url-check/verified — Rangers Use Artificial Intelligence to Fight Poachers (PAWS field results, Natio
+  [PASS] #194 crossref/verified — Dehorning reduces rhino poaching (Kuiper et al.)
+  [FLAG] #195 all/not-found — Dimension Data and Cisco take Connected Conservation anti-poaching technology in
+  [PASS] #196 url-check/verified — Kruger National Park records a 37% decrease in rhino poaching (DFFE/SANParks sta
+  [FLAG] #197 all/not-found — 16% decline in rhino poaching shows impact of anti-poaching and anti-trafficking
+  [PASS] #198 crossref/verified — Dehorning reduces rhino poaching — displacement and recovery caveats (Kuiper et 
+  [FLAG] #199 crossref/metadata-mismatch — What drives commercial poaching? From poverty to economic inequality
+  [PASS] #200 url-check/verified — Rhino-poaching suspect, repeatedly freed on bail, shot dead in South Africa (Mon
+  [PASS] #201 url-check/verified — Rhino poaching in South Africa: organised crime and economic opportunity driving
+Done: 72 verified, 37 flagged.

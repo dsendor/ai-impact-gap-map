@@ -1,0 +1,23 @@
+# Map instance: AI for Good Global (priority 3 — capacity permitting)
+id: ai-for-good-global
+name: AI for Good Global
+priority: 3
+geography: Global
+domain_scope:
+  - Healthcare
+  - Education
+  - Climate/Energy
+  - Scientific Research
+  - Labor/Employment
+  - Cross-Domain
+description: >
+  Broad refresh of the ~42 existing human-reviewed ToCs. Baseline imported from
+  validation/notion-export.json (or Notion MCP); evidence and investment levels
+  refreshed; divergence diff produced against David's human-reviewed rows.
+  Fresh research only for thin Cross-Domain ToCs.
+
+baseline_import: validation/notion-export.json
+divergence_diff: true   # every refreshed row diffs against the human-reviewed baseline
+
+exclusions: methodology/exclusions.md
+transferability: not-applicable

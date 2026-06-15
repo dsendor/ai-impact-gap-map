@@ -1,41 +1,38 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# Environment
+.env
+.mcp.json
 
-# dependencies
-/node_modules
-/.pnp
-.pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
+# SQLite WAL/SHM temp files (the .sqlite itself is committed)
+db/*.sqlite-wal
+db/*.sqlite-shm
 
-# testing
-/coverage
+# Research run source caches
+research-log/sources/
 
-# next.js
-/.next/
-/out/
+# Reference rows are managed out-of-band, not tracked in the repo
+evaluation/reference-rows.json
+evaluation/runs/
 
-# production
-/build
+# Site build output
+site/dist/
+site/.astro/
+exports/dist/
 
-# misc
+# Node
+node_modules/
+.pnp/
+.yarn/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS
 .DS_Store
-*.pem
 
-# debug
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnpm-debug.log*
-
-# env files (can opt-in for committing if needed)
-.env*
-
-# vercel
+# Editor
+.vscode/settings.json
+*.swp
 .vercel
-
-# typescript
-*.tsbuildinfo
-next-env.d.ts
+.playwright-mcp/
